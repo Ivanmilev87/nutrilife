@@ -1,5 +1,5 @@
 const ALL_PRODUCTS_DATA = {
-  "generated_at": "2026-12-14T04:09:04.503601Z",
+  "generated_at": "2026-12-14T05:22:43.860712Z",
   "total_products": 63065,
   "products": [
     {
@@ -158689,11 +158689,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 0.73,
           "old_price": null,
           "discount_pct": null
+        },
+        {
+          "date": "2026-12-14",
+          "store": "T-Market",
+          "price": 1.15,
+          "price_eur": 0.59,
+          "old_price": 1.43,
+          "discount_pct": 20
         }
       ],
       "lowest_price": 1.15,
       "lowest_price_date": "2026-05-16",
-      "avg_price": 1.34
+      "avg_price": 1.29
     },
     {
       "name": "Кисело мляко РАЛИЦА 2% 400 гр.",
@@ -457976,11 +457984,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 3.95,
           "old_price": null,
           "discount_pct": null
+        },
+        {
+          "date": "2026-12-14",
+          "store": "T-Market",
+          "price": 5.85,
+          "price_eur": 2.99,
+          "old_price": 7.73,
+          "discount_pct": 24
         }
       ],
-      "lowest_price": 6.18,
-      "lowest_price_date": "2026-04-20",
-      "avg_price": 6.96
+      "lowest_price": 5.85,
+      "lowest_price_date": "2026-12-14",
+      "avg_price": 6.59
     },
     {
       "name": "Вино ТЪРГОВИЩЕ Сов. Блан 12% 750мл",
@@ -458021,11 +458037,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 3.95,
           "old_price": null,
           "discount_pct": null
+        },
+        {
+          "date": "2026-12-14",
+          "store": "T-Market",
+          "price": 5.85,
+          "price_eur": 2.99,
+          "old_price": 7.73,
+          "discount_pct": 24
         }
       ],
-      "lowest_price": 6.18,
-      "lowest_price_date": "2026-04-20",
-      "avg_price": 6.96
+      "lowest_price": 5.85,
+      "lowest_price_date": "2026-12-14",
+      "avg_price": 6.59
     },
     {
       "name": "Вино ТЪРГОВИЩЕ Шардоне, 750 мл.",
@@ -458534,11 +458558,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 4.01,
           "old_price": null,
           "discount_pct": null
+        },
+        {
+          "date": "2026-12-14",
+          "store": "T-Market",
+          "price": 5.85,
+          "price_eur": 2.99,
+          "old_price": 7.84,
+          "discount_pct": 25
         }
       ],
-      "lowest_price": 6.28,
-      "lowest_price_date": "2026-04-20",
-      "avg_price": 7.2
+      "lowest_price": 5.85,
+      "lowest_price_date": "2026-12-14",
+      "avg_price": 6.93
     },
     {
       "name": "Червено вино KARIBU Ruby Cabernet & Shiraz ЮАР 750 мл",
@@ -464838,11 +464870,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 4.49,
           "old_price": null,
           "discount_pct": null
+        },
+        {
+          "date": "2026-12-14",
+          "store": "T-Market",
+          "price": 6.83,
+          "price_eur": 3.49,
+          "old_price": 8.78,
+          "discount_pct": 22
         }
       ],
-      "lowest_price": 7.02,
-      "lowest_price_date": "2026-04-20",
-      "avg_price": 8.09
+      "lowest_price": 6.83,
+      "lowest_price_date": "2026-12-14",
+      "avg_price": 7.84
     },
     {
       "name": "Зърнена закуска NESTLÉ® LION®  400g",
@@ -737562,11 +737602,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 0.77,
           "old_price": null,
           "discount_pct": null
+        },
+        {
+          "date": "2026-12-14",
+          "store": "T-Market",
+          "price": 1.27,
+          "price_eur": 0.65,
+          "old_price": 1.51,
+          "discount_pct": 16
         }
       ],
-      "lowest_price": 1.28,
-      "lowest_price_date": "2026-05-16",
-      "avg_price": 1.4
+      "lowest_price": 1.27,
+      "lowest_price_date": "2026-12-14",
+      "avg_price": 1.35
     },
     {
       "name": "Кисело мляко БУЛГАРЧЕ 3.6% 400гр",
@@ -743144,11 +743192,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 6.69,
           "old_price": 22.2,
           "discount_pct": 41
+        },
+        {
+          "date": "2026-12-14",
+          "store": "T-Market",
+          "price": 22.2,
+          "price_eur": 11.35,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 13.08,
       "lowest_price_date": "2026-05-16",
-      "avg_price": 17.87
+      "avg_price": 18.48
     },
     {
       "name": "Краве сирене САЯНА ЗНП 700гр",
@@ -770117,11 +770173,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 5.62,
           "old_price": null,
           "discount_pct": null
+        },
+        {
+          "date": "2026-12-14",
+          "store": "T-Market",
+          "price": 6.59,
+          "price_eur": 3.37,
+          "old_price": 10.99,
+          "discount_pct": 40
         }
       ],
-      "lowest_price": 6.83,
-      "lowest_price_date": "2026-05-16",
-      "avg_price": 8.91
+      "lowest_price": 6.59,
+      "lowest_price_date": "2026-12-14",
+      "avg_price": 8.14
     },
     {
       "name": "Паста за зъби PARODONTAX UltraClean 75мл",
@@ -770178,11 +770242,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 5.62,
           "old_price": null,
           "discount_pct": null
+        },
+        {
+          "date": "2026-12-14",
+          "store": "T-Market",
+          "price": 6.59,
+          "price_eur": 3.37,
+          "old_price": 10.99,
+          "discount_pct": 40
         }
       ],
       "lowest_price": 6.43,
       "lowest_price_date": "2026-11-09",
-      "avg_price": 8.81
+      "avg_price": 8.37
     },
     {
       "name": "Паста за зъби SENSODYNE Whitening 75мл",
@@ -770255,11 +770327,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 5.62,
           "old_price": null,
           "discount_pct": null
+        },
+        {
+          "date": "2026-12-14",
+          "store": "T-Market",
+          "price": 6.59,
+          "price_eur": 3.37,
+          "old_price": 10.99,
+          "discount_pct": 40
         }
       ],
       "lowest_price": 6.43,
       "lowest_price_date": "2026-11-09",
-      "avg_price": 8.78
+      "avg_price": 8.46
     },
     {
       "name": "Лютеница BULCONS Първомай домашна 510гр",
@@ -771047,11 +771127,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 3.95,
           "old_price": null,
           "discount_pct": null
+        },
+        {
+          "date": "2026-12-14",
+          "store": "T-Market",
+          "price": 5.85,
+          "price_eur": 2.99,
+          "old_price": 7.73,
+          "discount_pct": 24
         }
       ],
-      "lowest_price": 6.24,
-      "lowest_price_date": "2026-10-22",
-      "avg_price": 7.23
+      "lowest_price": 5.85,
+      "lowest_price_date": "2026-12-14",
+      "avg_price": 6.89
     },
     {
       "name": "Препарат за съдове FAIRY Pom&Oran 900мл",
@@ -772158,11 +772246,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 4.73,
           "old_price": null,
           "discount_pct": null
+        },
+        {
+          "date": "2026-12-14",
+          "store": "T-Market",
+          "price": 6.94,
+          "price_eur": 3.55,
+          "old_price": 9.25,
+          "discount_pct": 25
         }
       ],
-      "lowest_price": 9.25,
-      "lowest_price_date": "2026-05-16",
-      "avg_price": 9.25
+      "lowest_price": 6.94,
+      "lowest_price_date": "2026-12-14",
+      "avg_price": 8.1
     },
     {
       "name": "Тоалетна хартия ZEBRA White 4пл 8бр",
@@ -772195,11 +772291,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 4.73,
           "old_price": null,
           "discount_pct": null
+        },
+        {
+          "date": "2026-12-14",
+          "store": "T-Market",
+          "price": 6.94,
+          "price_eur": 3.55,
+          "old_price": 9.25,
+          "discount_pct": 25
         }
       ],
-      "lowest_price": 9.25,
-      "lowest_price_date": "2026-05-16",
-      "avg_price": 9.25
+      "lowest_price": 6.94,
+      "lowest_price_date": "2026-12-14",
+      "avg_price": 8.1
     },
     {
       "name": "Лютеница DERONI староселска едросмл520гр",
@@ -772476,11 +772580,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 6.44,
           "old_price": null,
           "discount_pct": null
+        },
+        {
+          "date": "2026-12-14",
+          "store": "T-Market",
+          "price": 7.55,
+          "price_eur": 3.86,
+          "old_price": 12.6,
+          "discount_pct": 40
         }
       ],
-      "lowest_price": 9.76,
-      "lowest_price_date": "2026-05-16",
-      "avg_price": 11.18
+      "lowest_price": 7.55,
+      "lowest_price_date": "2026-12-14",
+      "avg_price": 9.97
     },
     {
       "name": "Паста за зъби SENSODYNE Rep&Prot Wh 75мл",
@@ -772537,11 +772649,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 7.51,
           "old_price": null,
           "discount_pct": null
+        },
+        {
+          "date": "2026-12-14",
+          "store": "T-Market",
+          "price": 8.82,
+          "price_eur": 4.51,
+          "old_price": 14.69,
+          "discount_pct": 40
         }
       ],
       "lowest_price": 8.31,
       "lowest_price_date": "2026-11-09",
-      "avg_price": 11.86
+      "avg_price": 11.25
     },
     {
       "name": "Паста за зъби ELMEX Sensitive Prof. 75мл",
@@ -772786,11 +772906,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 5.62,
           "old_price": null,
           "discount_pct": null
+        },
+        {
+          "date": "2026-12-14",
+          "store": "T-Market",
+          "price": 6.59,
+          "price_eur": 3.37,
+          "old_price": 10.99,
+          "discount_pct": 40
         }
       ],
       "lowest_price": 6.43,
       "lowest_price_date": "2026-11-24",
-      "avg_price": 9.47
+      "avg_price": 8.75
     },
     {
       "name": "Вино CYCLE tri sauv.bl. & sem. & 750мл",
@@ -773064,11 +773192,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 7.74,
           "old_price": null,
           "discount_pct": null
+        },
+        {
+          "date": "2026-12-14",
+          "store": "T-Market",
+          "price": 12.11,
+          "price_eur": 6.19,
+          "old_price": 15.14,
+          "discount_pct": 20
         }
       ],
       "lowest_price": 11.72,
       "lowest_price_date": "2026-05-16",
-      "avg_price": 13.53
+      "avg_price": 13.24
     },
     {
       "name": "Вино MIDALIDARE 42/25 Совиньон Блан750мл",
@@ -773499,11 +773635,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 6.44,
           "old_price": null,
           "discount_pct": null
+        },
+        {
+          "date": "2026-12-14",
+          "store": "T-Market",
+          "price": 7.55,
+          "price_eur": 3.86,
+          "old_price": 12.6,
+          "discount_pct": 40
         }
       ],
-      "lowest_price": 12.6,
-      "lowest_price_date": "2026-05-16",
-      "avg_price": 12.6
+      "lowest_price": 7.55,
+      "lowest_price_date": "2026-12-14",
+      "avg_price": 10.07
     },
     {
       "name": "Колбас KEN ХАМБУРГСКИ нас.кг",
@@ -773674,11 +773818,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 8.92,
           "old_price": null,
           "discount_pct": null
+        },
+        {
+          "date": "2026-12-14",
+          "store": "T-Market",
+          "price": 13.96,
+          "price_eur": 7.14,
+          "old_price": 17.45,
+          "discount_pct": 20
         }
       ],
       "lowest_price": 13.5,
       "lowest_price_date": "2026-05-16",
-      "avg_price": 15.59
+      "avg_price": 15.26
     },
     {
       "name": "Ракия ДЯДОВА УСУКАНИЦА грозд. 40% 700 мл",
@@ -2466092,11 +2466244,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 1.44,
           "old_price": null,
           "discount_pct": null
+        },
+        {
+          "date": "2026-12-14",
+          "store": "T-Market",
+          "price": 2.39,
+          "price_eur": 1.22,
+          "old_price": 2.82,
+          "discount_pct": 15
         }
       ],
       "lowest_price": 2.33,
       "lowest_price_date": "2026-11-24",
-      "avg_price": 2.66
+      "avg_price": 2.59
     },
     {
       "name": "Кроасан 7DAYSSuperDouble ван.&вишна 110г",
@@ -2602296,11 +2602456,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 5.11,
           "old_price": null,
           "discount_pct": null
+        },
+        {
+          "date": "2026-12-14",
+          "store": "T-Market",
+          "price": 6.0,
+          "price_eur": 3.07,
+          "old_price": 9.99,
+          "discount_pct": 40
         }
       ],
-      "lowest_price": 9.99,
-      "lowest_price_date": "2026-12-08",
-      "avg_price": 9.99
+      "lowest_price": 6.0,
+      "lowest_price_date": "2026-12-14",
+      "avg_price": 8.0
     },
     {
       "name": "Паста за зъби SENSODYNE ClinicWhite 75мл",
@@ -2602333,11 +2602501,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 7.51,
           "old_price": null,
           "discount_pct": null
+        },
+        {
+          "date": "2026-12-14",
+          "store": "T-Market",
+          "price": 8.82,
+          "price_eur": 4.51,
+          "old_price": 14.69,
+          "discount_pct": 40
         }
       ],
-      "lowest_price": 14.69,
-      "lowest_price_date": "2026-12-08",
-      "avg_price": 14.69
+      "lowest_price": 8.82,
+      "lowest_price_date": "2026-12-14",
+      "avg_price": 11.75
     },
     {
       "name": "Derby Газирирана напитка различни вкусове",

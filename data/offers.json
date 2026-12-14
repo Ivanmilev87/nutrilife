@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T04:09:06.425188Z",
+  "generated_at": "2026-12-14T05:22:46.447052Z",
   "store_last_scraped": {
     "Billa": "2026-12-12",
     "Dar": "2026-12-12",
@@ -9,10 +9,10 @@
     "T-Market": "2026-12-14"
   },
   "unavailable_stores": [],
-  "content_hash": "851cbca750423a7e295fd5eb4a0a2463",
+  "content_hash": "b6438e82c58ec2c30f1e541d583b8890",
   "total_offers": 3632,
-  "promo_offers": 1101,
-  "assortment_offers": 2531,
+  "promo_offers": 1121,
+  "assortment_offers": 2511,
   "stores": [
     "Billa",
     "Dar",
@@ -8220,6 +8220,95 @@
     {
       "store": "T-Market",
       "address": null,
+      "new_price": 1.15,
+      "new_price_eur": 0.59,
+      "old_price": 1.43,
+      "old_price_eur": 0.73,
+      "discount_pct": 20,
+      "valid_from": "2026-12-14",
+      "valid_until": "2027-01-10",
+      "price_per_kg": 2.88,
+      "price_per_kg_eur": 1.47,
+      "source_type": "promo",
+      "available_stores": [
+        "T-Market"
+      ],
+      "store_prices": [
+        {
+          "store": "T-Market",
+          "price": 1.15,
+          "price_eur": 0.59,
+          "old_price": 1.43,
+          "old_price_eur": 0.73,
+          "discount_pct": 20,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "T-Market",
+      "best_price": 1.15,
+      "comparison_count": 1,
+      "product_id": "tmarket-кисело-мляко-иоанна-2-400-г-400g",
+      "weight_grams": 400,
+      "weight_raw": "400 г",
+      "name": "Кисело мляко ЙОАННА 2% 400 г",
+      "image": "https://tmarketonline.bg/cdn/img/products/53305/kiselo-mlako-joanna-2--400-g-67b8e1dd9320c.jpeg?width=600&height=600&v=1777590024",
+      "category": "dairy",
+      "emoji": "🥛",
+      "health_score": 7,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": true,
+      "is_high_protein": true,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "diet_tags": [
+        "high_protein",
+        "vegetarian",
+        "budget"
+      ],
+      "macros": {
+        "kcal": 61,
+        "p": 3.5,
+        "f": 3.3,
+        "c": 4.7
+      },
+      "avg_price": 1.29,
+      "lowest_price": 1.15,
+      "lowest_price_date": "2026-05-16",
+      "price_history": [
+        [
+          "2026-04-20",
+          1.43,
+          null,
+          null
+        ],
+        [
+          "2026-05-16",
+          1.15,
+          1.43,
+          20
+        ],
+        [
+          "2026-10-22",
+          1.43,
+          null,
+          null
+        ],
+        [
+          "2026-12-14",
+          1.15,
+          1.43,
+          20
+        ]
+      ],
+      "price_seen_count": 4,
+      "price_signal": "buy"
+    },
+    {
+      "store": "T-Market",
+      "address": null,
       "new_price": 1.21,
       "new_price_eur": 0.62,
       "old_price": null,
@@ -8291,6 +8380,89 @@
       ],
       "price_seen_count": 2,
       "price_signal": "normal"
+    },
+    {
+      "store": "T-Market",
+      "address": null,
+      "new_price": 1.27,
+      "new_price_eur": 0.65,
+      "old_price": 1.51,
+      "old_price_eur": 0.77,
+      "discount_pct": 16,
+      "valid_from": "2026-12-14",
+      "valid_until": "2027-01-10",
+      "price_per_kg": 3.17,
+      "price_per_kg_eur": 1.62,
+      "source_type": "promo",
+      "available_stores": [
+        "T-Market"
+      ],
+      "store_prices": [
+        {
+          "store": "T-Market",
+          "price": 1.27,
+          "price_eur": 0.65,
+          "old_price": 1.51,
+          "old_price_eur": 0.77,
+          "discount_pct": 16,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "T-Market",
+      "best_price": 1.27,
+      "comparison_count": 1,
+      "product_id": "tmarket-кисело-мляко-иоанна-3-6-400-г-400g-2",
+      "weight_grams": 400,
+      "weight_raw": "400 г",
+      "name": "Кисело мляко ЙОАННА 3.6% 400 г",
+      "image": "https://tmarketonline.bg/cdn/img/products/53305/kiselo-mlako-joanna-2--400-g-67b8e1dd9320c.jpeg?width=1920&height=1920&v=1777590024",
+      "category": "dairy",
+      "emoji": "🥛",
+      "health_score": 7,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": true,
+      "is_high_protein": true,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "diet_tags": [
+        "high_protein",
+        "vegetarian",
+        "budget"
+      ],
+      "macros": {
+        "kcal": 61,
+        "p": 3.5,
+        "f": 3.3,
+        "c": 4.7
+      },
+      "avg_price": 1.35,
+      "lowest_price": 1.27,
+      "lowest_price_date": "2026-12-14",
+      "price_history": [
+        [
+          "2026-05-16",
+          1.28,
+          1.51,
+          15
+        ],
+        [
+          "2026-10-22",
+          1.51,
+          null,
+          null
+        ],
+        [
+          "2026-12-14",
+          1.27,
+          1.51,
+          16
+        ]
+      ],
+      "price_seen_count": 3,
+      "price_signal": "buy"
     },
     {
       "store": "T-Market",
@@ -8673,89 +8845,6 @@
       "best_price_store": "T-Market",
       "best_price": 1.43,
       "comparison_count": 1,
-      "product_id": "tmarket-кисело-мляко-иоанна-2-400-г-400g",
-      "weight_grams": 400,
-      "weight_raw": "400 г",
-      "name": "Кисело мляко ЙОАННА 2% 400 г",
-      "image": "https://tmarketonline.bg/cdn/img/products/53305/kiselo-mlako-joanna-2--400-g-67b8e1dd9320c.jpeg?width=600&height=600&v=1777590024",
-      "category": "dairy",
-      "emoji": "🥛",
-      "health_score": 7,
-      "is_food": true,
-      "is_junk": false,
-      "is_healthy": true,
-      "is_high_protein": true,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "diet_tags": [
-        "high_protein",
-        "vegetarian",
-        "budget"
-      ],
-      "macros": {
-        "kcal": 61,
-        "p": 3.5,
-        "f": 3.3,
-        "c": 4.7
-      },
-      "avg_price": 1.34,
-      "lowest_price": 1.15,
-      "lowest_price_date": "2026-05-16",
-      "price_history": [
-        [
-          "2026-04-20",
-          1.43,
-          null,
-          null
-        ],
-        [
-          "2026-05-16",
-          1.15,
-          1.43,
-          20
-        ],
-        [
-          "2026-10-22",
-          1.43,
-          null,
-          null
-        ]
-      ],
-      "price_seen_count": 3,
-      "price_signal": "normal"
-    },
-    {
-      "store": "T-Market",
-      "address": null,
-      "new_price": 1.43,
-      "new_price_eur": 0.73,
-      "old_price": null,
-      "old_price_eur": null,
-      "discount_pct": null,
-      "valid_from": null,
-      "valid_until": null,
-      "price_per_kg": 3.58,
-      "price_per_kg_eur": 1.83,
-      "source_type": "assortment",
-      "available_stores": [
-        "T-Market"
-      ],
-      "store_prices": [
-        {
-          "store": "T-Market",
-          "price": 1.43,
-          "price_eur": 0.73,
-          "old_price": null,
-          "old_price_eur": null,
-          "discount_pct": null,
-          "source_type": "assortment"
-        }
-      ],
-      "best_price_store": "T-Market",
-      "best_price": 1.43,
-      "comparison_count": 1,
       "product_id": "tmarket-кисело-мляко-верея-2-400гр-400g",
       "weight_grams": 400,
       "weight_raw": "400гр",
@@ -8972,83 +9061,6 @@
       ],
       "price_seen_count": 5,
       "price_signal": "wait"
-    },
-    {
-      "store": "T-Market",
-      "address": null,
-      "new_price": 1.51,
-      "new_price_eur": 0.77,
-      "old_price": null,
-      "old_price_eur": null,
-      "discount_pct": null,
-      "valid_from": null,
-      "valid_until": null,
-      "price_per_kg": 3.78,
-      "price_per_kg_eur": 1.93,
-      "source_type": "assortment",
-      "available_stores": [
-        "T-Market"
-      ],
-      "store_prices": [
-        {
-          "store": "T-Market",
-          "price": 1.51,
-          "price_eur": 0.77,
-          "old_price": null,
-          "old_price_eur": null,
-          "discount_pct": null,
-          "source_type": "assortment"
-        }
-      ],
-      "best_price_store": "T-Market",
-      "best_price": 1.51,
-      "comparison_count": 1,
-      "product_id": "tmarket-кисело-мляко-иоанна-3-6-400-г-400g-2",
-      "weight_grams": 400,
-      "weight_raw": "400 г",
-      "name": "Кисело мляко ЙОАННА 3.6% 400 г",
-      "image": "https://tmarketonline.bg/cdn/img/products/53305/kiselo-mlako-joanna-2--400-g-67b8e1dd9320c.jpeg?width=1920&height=1920&v=1777590024",
-      "category": "dairy",
-      "emoji": "🥛",
-      "health_score": 7,
-      "is_food": true,
-      "is_junk": false,
-      "is_healthy": true,
-      "is_high_protein": true,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "diet_tags": [
-        "high_protein",
-        "vegetarian",
-        "budget"
-      ],
-      "macros": {
-        "kcal": 61,
-        "p": 3.5,
-        "f": 3.3,
-        "c": 4.7
-      },
-      "avg_price": 1.4,
-      "lowest_price": 1.28,
-      "lowest_price_date": "2026-05-16",
-      "price_history": [
-        [
-          "2026-05-16",
-          1.28,
-          1.51,
-          15
-        ],
-        [
-          "2026-10-22",
-          1.51,
-          null,
-          null
-        ]
-      ],
-      "price_seen_count": 2,
-      "price_signal": "normal"
     },
     {
       "store": "T-Market",
@@ -16829,104 +16841,6 @@
     {
       "store": "T-Market",
       "address": null,
-      "new_price": 13.08,
-      "new_price_eur": 6.69,
-      "old_price": 22.2,
-      "old_price_eur": 11.35,
-      "discount_pct": 41,
-      "valid_from": "2026-12-10",
-      "valid_until": "2026-12-13",
-      "price_per_kg": 13.08,
-      "price_per_kg_eur": 6.69,
-      "source_type": "promo",
-      "available_stores": [
-        "T-Market"
-      ],
-      "store_prices": [
-        {
-          "store": "T-Market",
-          "price": 13.08,
-          "price_eur": 6.69,
-          "old_price": 22.2,
-          "old_price_eur": 11.35,
-          "discount_pct": 41,
-          "source_type": "promo"
-        }
-      ],
-      "best_price_store": "T-Market",
-      "best_price": 13.08,
-      "comparison_count": 1,
-      "product_id": "tmarket-краве-сирене-елена-вак-кг",
-      "name": "*Краве сирене ЕЛЕНА вак, кг",
-      "image": "https://kaufland.media.schwarz/is/image/schwarz/304_3800201452489_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
-      "category": "dairy",
-      "emoji": "🥛",
-      "health_score": 7,
-      "is_food": true,
-      "is_junk": false,
-      "is_healthy": true,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": true,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "diet_tags": [
-        "keto",
-        "vegetarian"
-      ],
-      "macros": {
-        "kcal": 264,
-        "p": 14,
-        "f": 22,
-        "c": 2
-      },
-      "avg_price": 17.87,
-      "lowest_price": 13.08,
-      "lowest_price_date": "2026-05-16",
-      "price_history": [
-        [
-          "2026-05-16",
-          13.08,
-          20.24,
-          35
-        ],
-        [
-          "2026-10-22",
-          18.87,
-          22.2,
-          15
-        ],
-        [
-          "2026-11-09",
-          22.2,
-          null,
-          null
-        ],
-        [
-          "2026-12-07",
-          17.76,
-          22.2,
-          20
-        ],
-        [
-          "2026-12-08",
-          22.2,
-          null,
-          null
-        ],
-        [
-          "2026-12-12",
-          13.08,
-          22.2,
-          41
-        ]
-      ],
-      "price_seen_count": 6,
-      "price_signal": "buy"
-    },
-    {
-      "store": "T-Market",
-      "address": null,
       "new_price": 13.67,
       "new_price_eur": 6.99,
       "old_price": null,
@@ -18505,6 +18419,110 @@
       ],
       "price_seen_count": 1,
       "price_signal": "buy"
+    },
+    {
+      "store": "T-Market",
+      "address": null,
+      "new_price": 22.2,
+      "new_price_eur": 11.35,
+      "old_price": null,
+      "old_price_eur": null,
+      "discount_pct": null,
+      "valid_from": null,
+      "valid_until": null,
+      "price_per_kg": 22.2,
+      "price_per_kg_eur": 11.35,
+      "source_type": "assortment",
+      "available_stores": [
+        "T-Market"
+      ],
+      "store_prices": [
+        {
+          "store": "T-Market",
+          "price": 22.2,
+          "price_eur": 11.35,
+          "old_price": null,
+          "old_price_eur": null,
+          "discount_pct": null,
+          "source_type": "assortment"
+        }
+      ],
+      "best_price_store": "T-Market",
+      "best_price": 22.2,
+      "comparison_count": 1,
+      "product_id": "tmarket-краве-сирене-елена-вак-кг",
+      "name": "*Краве сирене ЕЛЕНА вак, кг",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/304_3800201452489_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "dairy",
+      "emoji": "🥛",
+      "health_score": 7,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": true,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": true,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "diet_tags": [
+        "keto",
+        "vegetarian"
+      ],
+      "macros": {
+        "kcal": 264,
+        "p": 14,
+        "f": 22,
+        "c": 2
+      },
+      "avg_price": 18.48,
+      "lowest_price": 13.08,
+      "lowest_price_date": "2026-05-16",
+      "price_history": [
+        [
+          "2026-05-16",
+          13.08,
+          20.24,
+          35
+        ],
+        [
+          "2026-10-22",
+          18.87,
+          22.2,
+          15
+        ],
+        [
+          "2026-11-09",
+          22.2,
+          null,
+          null
+        ],
+        [
+          "2026-12-07",
+          17.76,
+          22.2,
+          20
+        ],
+        [
+          "2026-12-08",
+          22.2,
+          null,
+          null
+        ],
+        [
+          "2026-12-12",
+          13.08,
+          22.2,
+          41
+        ],
+        [
+          "2026-12-14",
+          22.2,
+          null,
+          null
+        ]
+      ],
+      "price_seen_count": 7,
+      "price_signal": "wait"
     },
     {
       "store": "Kaufland",
@@ -21737,6 +21755,93 @@
     {
       "store": "T-Market",
       "address": null,
+      "new_price": 2.39,
+      "new_price_eur": 1.22,
+      "old_price": 2.82,
+      "old_price_eur": 1.44,
+      "discount_pct": 15,
+      "valid_from": "2026-12-14",
+      "valid_until": "2027-01-10",
+      "price_per_kg": 4.78,
+      "price_per_kg_eur": 2.44,
+      "source_type": "promo",
+      "available_stores": [
+        "T-Market"
+      ],
+      "store_prices": [
+        {
+          "store": "T-Market",
+          "price": 2.39,
+          "price_eur": 1.22,
+          "old_price": 2.82,
+          "old_price_eur": 1.44,
+          "discount_pct": 15,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "T-Market",
+      "best_price": 2.39,
+      "comparison_count": 1,
+      "product_id": "tmarket-хляб-златна-добруджа-ръжен-тостер-500г-500g",
+      "weight_grams": 500,
+      "weight_raw": "500г",
+      "name": "Хляб ЗЛАТНА ДОБРУДЖА ръжен тостер 500г",
+      "image": "https://tmarketonline.bg/cdn/img/products/50117/hlab-dobrudza-optima-linija-500-gr-67c6beb88a475.png?width=1920&height=1920&v=1777590012",
+      "category": "bread",
+      "emoji": "🍞",
+      "health_score": 6,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": true,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "diet_tags": [
+        "budget"
+      ],
+      "macros": {
+        "kcal": 265,
+        "p": 9,
+        "f": 3.2,
+        "c": 49
+      },
+      "avg_price": 2.59,
+      "lowest_price": 2.33,
+      "lowest_price_date": "2026-11-24",
+      "price_history": [
+        [
+          "2026-10-22",
+          2.82,
+          null,
+          null
+        ],
+        [
+          "2026-11-24",
+          2.33,
+          2.82,
+          17
+        ],
+        [
+          "2026-12-07",
+          2.82,
+          null,
+          null
+        ],
+        [
+          "2026-12-14",
+          2.39,
+          2.82,
+          15
+        ]
+      ],
+      "price_seen_count": 4,
+      "price_signal": "buy"
+    },
+    {
+      "store": "T-Market",
+      "address": null,
       "new_price": 2.41,
       "new_price_eur": 1.23,
       "old_price": null,
@@ -22119,87 +22224,6 @@
         ]
       ],
       "price_seen_count": 2,
-      "price_signal": "normal"
-    },
-    {
-      "store": "T-Market",
-      "address": null,
-      "new_price": 2.82,
-      "new_price_eur": 1.44,
-      "old_price": null,
-      "old_price_eur": null,
-      "discount_pct": null,
-      "valid_from": null,
-      "valid_until": null,
-      "price_per_kg": 5.64,
-      "price_per_kg_eur": 2.88,
-      "source_type": "assortment",
-      "available_stores": [
-        "T-Market"
-      ],
-      "store_prices": [
-        {
-          "store": "T-Market",
-          "price": 2.82,
-          "price_eur": 1.44,
-          "old_price": null,
-          "old_price_eur": null,
-          "discount_pct": null,
-          "source_type": "assortment"
-        }
-      ],
-      "best_price_store": "T-Market",
-      "best_price": 2.82,
-      "comparison_count": 1,
-      "product_id": "tmarket-хляб-златна-добруджа-ръжен-тостер-500г-500g",
-      "weight_grams": 500,
-      "weight_raw": "500г",
-      "name": "Хляб ЗЛАТНА ДОБРУДЖА ръжен тостер 500г",
-      "image": "https://tmarketonline.bg/cdn/img/products/50117/hlab-dobrudza-optima-linija-500-gr-67c6beb88a475.png?width=1920&height=1920&v=1777590012",
-      "category": "bread",
-      "emoji": "🍞",
-      "health_score": 6,
-      "is_food": true,
-      "is_junk": false,
-      "is_healthy": true,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "diet_tags": [
-        "budget"
-      ],
-      "macros": {
-        "kcal": 265,
-        "p": 9,
-        "f": 3.2,
-        "c": 49
-      },
-      "avg_price": 2.66,
-      "lowest_price": 2.33,
-      "lowest_price_date": "2026-11-24",
-      "price_history": [
-        [
-          "2026-10-22",
-          2.82,
-          null,
-          null
-        ],
-        [
-          "2026-11-24",
-          2.33,
-          2.82,
-          17
-        ],
-        [
-          "2026-12-07",
-          2.82,
-          null,
-          null
-        ]
-      ],
-      "price_seen_count": 3,
       "price_signal": "normal"
     },
     {
@@ -61011,6 +61035,308 @@
     {
       "store": "T-Market",
       "address": null,
+      "new_price": 5.85,
+      "new_price_eur": 2.99,
+      "old_price": 7.73,
+      "old_price_eur": 3.95,
+      "discount_pct": 24,
+      "valid_from": "2026-12-14",
+      "valid_until": "2027-01-10",
+      "price_per_kg": 7.8,
+      "price_per_kg_eur": 3.99,
+      "source_type": "promo",
+      "available_stores": [
+        "T-Market"
+      ],
+      "store_prices": [
+        {
+          "store": "T-Market",
+          "price": 5.85,
+          "price_eur": 2.99,
+          "old_price": 7.73,
+          "old_price_eur": 3.95,
+          "discount_pct": 24,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "T-Market",
+      "best_price": 5.85,
+      "comparison_count": 1,
+      "product_id": "tmarket-вино-търговище-мускат-750мл-750g",
+      "weight_grams": 750,
+      "weight_raw": "750мл",
+      "name": "Вино ТЪРГОВИЩЕ мускат 750мл",
+      "image": "https://tmarketonline.bg/cdn/img/products/48572/vino-targovise-muskat-750ml-62975edc11277.jpeg?width=600&height=600&v=1777589956",
+      "category": "drinks",
+      "emoji": "🍺",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "avg_price": 6.59,
+      "lowest_price": 5.85,
+      "lowest_price_date": "2026-12-14",
+      "price_history": [
+        [
+          "2026-04-20",
+          6.18,
+          7.73,
+          20
+        ],
+        [
+          "2026-05-07",
+          7.73,
+          null,
+          null
+        ],
+        [
+          "2026-12-14",
+          5.85,
+          7.73,
+          24
+        ]
+      ],
+      "price_seen_count": 3,
+      "price_signal": "buy"
+    },
+    {
+      "store": "T-Market",
+      "address": null,
+      "new_price": 5.85,
+      "new_price_eur": 2.99,
+      "old_price": 7.73,
+      "old_price_eur": 3.95,
+      "discount_pct": 24,
+      "valid_from": "2026-12-14",
+      "valid_until": "2027-01-10",
+      "price_per_kg": 7.8,
+      "price_per_kg_eur": 3.99,
+      "source_type": "promo",
+      "available_stores": [
+        "T-Market"
+      ],
+      "store_prices": [
+        {
+          "store": "T-Market",
+          "price": 5.85,
+          "price_eur": 2.99,
+          "old_price": 7.73,
+          "old_price_eur": 3.95,
+          "discount_pct": 24,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "T-Market",
+      "best_price": 5.85,
+      "comparison_count": 1,
+      "product_id": "tmarket-вино-търговище-шардоне-12-750мл-750g",
+      "weight_grams": 750,
+      "weight_raw": "750мл",
+      "name": "Вино ТЪРГОВИЩЕ Шардоне 12% 750мл",
+      "image": "https://tmarketonline.bg/cdn/img/products/48567/vino-targovise-sardone-3l-62975c6fe3077.jpeg?width=1920&height=1920&v=1777589956",
+      "category": "drinks",
+      "emoji": "🍺",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "avg_price": 6.89,
+      "lowest_price": 5.85,
+      "lowest_price_date": "2026-12-14",
+      "price_history": [
+        [
+          "2026-05-16",
+          7.73,
+          null,
+          null
+        ],
+        [
+          "2026-10-22",
+          6.24,
+          7.73,
+          19
+        ],
+        [
+          "2026-11-09",
+          7.73,
+          null,
+          null
+        ],
+        [
+          "2026-12-14",
+          5.85,
+          7.73,
+          24
+        ]
+      ],
+      "price_seen_count": 4,
+      "price_signal": "buy"
+    },
+    {
+      "store": "T-Market",
+      "address": null,
+      "new_price": 5.85,
+      "new_price_eur": 2.99,
+      "old_price": 7.73,
+      "old_price_eur": 3.95,
+      "discount_pct": 24,
+      "valid_from": "2026-12-14",
+      "valid_until": "2027-01-10",
+      "price_per_kg": 7.8,
+      "price_per_kg_eur": 3.99,
+      "source_type": "promo",
+      "available_stores": [
+        "T-Market"
+      ],
+      "store_prices": [
+        {
+          "store": "T-Market",
+          "price": 5.85,
+          "price_eur": 2.99,
+          "old_price": 7.73,
+          "old_price_eur": 3.95,
+          "discount_pct": 24,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "T-Market",
+      "best_price": 5.85,
+      "comparison_count": 1,
+      "product_id": "tmarket-вино-търговище-сов-блан-12-750мл-750g",
+      "weight_grams": 750,
+      "weight_raw": "750мл",
+      "name": "Вино ТЪРГОВИЩЕ Сов. Блан 12% 750мл",
+      "image": "https://tmarketonline.bg/cdn/img/products/48562/vino-targovise-sov--blan-12--750ml-62975a7eb4f5a.jpeg?width=600&height=600&v=1777589953",
+      "category": "drinks",
+      "emoji": "🍺",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "avg_price": 6.59,
+      "lowest_price": 5.85,
+      "lowest_price_date": "2026-12-14",
+      "price_history": [
+        [
+          "2026-04-20",
+          6.18,
+          7.73,
+          20
+        ],
+        [
+          "2026-05-07",
+          7.73,
+          null,
+          null
+        ],
+        [
+          "2026-12-14",
+          5.85,
+          7.73,
+          24
+        ]
+      ],
+      "price_seen_count": 3,
+      "price_signal": "buy"
+    },
+    {
+      "store": "T-Market",
+      "address": null,
+      "new_price": 5.85,
+      "new_price_eur": 2.99,
+      "old_price": 7.84,
+      "old_price_eur": 4.01,
+      "discount_pct": 25,
+      "valid_from": "2026-12-14",
+      "valid_until": "2027-01-10",
+      "price_per_kg": 7.8,
+      "price_per_kg_eur": 3.99,
+      "source_type": "promo",
+      "available_stores": [
+        "T-Market"
+      ],
+      "store_prices": [
+        {
+          "store": "T-Market",
+          "price": 5.85,
+          "price_eur": 2.99,
+          "old_price": 7.84,
+          "old_price_eur": 4.01,
+          "discount_pct": 25,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "T-Market",
+      "best_price": 5.85,
+      "comparison_count": 1,
+      "product_id": "tmarket-вино-търговище-мерло-рез-12-750мл-750g",
+      "weight_grams": 750,
+      "weight_raw": "750мл",
+      "name": "Вино ТЪРГОВИЩЕ Мерло Рез. 12% 750мл",
+      "image": "https://tmarketonline.bg/cdn/img/products/48564/vino-targovise-merlo-rez--12--750ml-62975b6fbb3e9.jpeg?width=600&height=600&v=1777589953",
+      "category": "drinks",
+      "emoji": "🍺",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "avg_price": 6.93,
+      "lowest_price": 5.85,
+      "lowest_price_date": "2026-12-14",
+      "price_history": [
+        [
+          "2026-04-20",
+          6.28,
+          7.84,
+          20
+        ],
+        [
+          "2026-05-07",
+          7.84,
+          null,
+          null
+        ],
+        [
+          "2026-10-22",
+          6.83,
+          7.84,
+          13
+        ],
+        [
+          "2026-11-09",
+          7.84,
+          null,
+          null
+        ],
+        [
+          "2026-12-14",
+          5.85,
+          7.84,
+          25
+        ]
+      ],
+      "price_seen_count": 5,
+      "price_signal": "buy"
+    },
+    {
+      "store": "T-Market",
+      "address": null,
       "new_price": 5.97,
       "new_price_eur": 3.05,
       "old_price": 7.45,
@@ -61773,6 +62099,71 @@
         ]
       ],
       "price_seen_count": 1,
+      "price_signal": "buy"
+    },
+    {
+      "store": "T-Market",
+      "address": null,
+      "new_price": 6.0,
+      "new_price_eur": 3.07,
+      "old_price": 9.99,
+      "old_price_eur": 5.11,
+      "discount_pct": 40,
+      "valid_from": "2026-12-14",
+      "valid_until": "2027-01-10",
+      "price_per_kg": 80.0,
+      "price_per_kg_eur": 40.9,
+      "source_type": "promo",
+      "available_stores": [
+        "T-Market"
+      ],
+      "store_prices": [
+        {
+          "store": "T-Market",
+          "price": 6.0,
+          "price_eur": 3.07,
+          "old_price": 9.99,
+          "old_price_eur": 5.11,
+          "discount_pct": 40,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "T-Market",
+      "best_price": 6.0,
+      "comparison_count": 1,
+      "product_id": "tmarket-паста-за-зъби-sensodyne-clinic-rep-75мл-75g",
+      "weight_grams": 75,
+      "weight_raw": "75мл",
+      "name": "Паста за зъби SENSODYNE Clinic Rep 75мл",
+      "image": "https://glovo.dhmedia.io/image/global-catalog-glovo/nv-global-catalog/xe/d9cadecf-87b7-48a9-879d-462c6cff2aac.png",
+      "category": "hygiene",
+      "emoji": "🧴",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": true,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": true,
+      "avg_price": 8.0,
+      "lowest_price": 6.0,
+      "lowest_price_date": "2026-12-14",
+      "price_history": [
+        [
+          "2026-12-08",
+          9.99,
+          null,
+          null
+        ],
+        [
+          "2026-12-14",
+          6.0,
+          9.99,
+          40
+        ]
+      ],
+      "price_seen_count": 2,
       "price_signal": "buy"
     },
     {
@@ -63367,6 +63758,332 @@
       "price_signal": "buy"
     },
     {
+      "store": "T-Market",
+      "address": null,
+      "new_price": 6.59,
+      "new_price_eur": 3.37,
+      "old_price": 10.99,
+      "old_price_eur": 5.62,
+      "discount_pct": 40,
+      "valid_from": "2026-12-14",
+      "valid_until": "2027-01-10",
+      "price_per_kg": 87.87,
+      "price_per_kg_eur": 44.93,
+      "source_type": "promo",
+      "available_stores": [
+        "T-Market"
+      ],
+      "store_prices": [
+        {
+          "store": "T-Market",
+          "price": 6.59,
+          "price_eur": 3.37,
+          "old_price": 10.99,
+          "old_price_eur": 5.62,
+          "discount_pct": 40,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "T-Market",
+      "best_price": 6.59,
+      "comparison_count": 1,
+      "product_id": "tmarket-паста-за-зъби-parodontax-classic-75мл-75g",
+      "weight_grams": 75,
+      "weight_raw": "75мл",
+      "name": "Паста за зъби PARODONTAX Classic 75мл",
+      "image": "https://tmarketonline.bg/cdn/img/products/48493/pasta-za-zabi-parodontax-classic-75ml-627ea70e5a71e.jpeg?width=1920&height=1920&v=1777589951",
+      "category": "hygiene",
+      "emoji": "🧴",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": true,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": true,
+      "avg_price": 8.14,
+      "lowest_price": 6.59,
+      "lowest_price_date": "2026-12-14",
+      "price_history": [
+        [
+          "2026-05-16",
+          6.83,
+          10.99,
+          38
+        ],
+        [
+          "2026-10-22",
+          10.99,
+          null,
+          null
+        ],
+        [
+          "2026-12-14",
+          6.59,
+          10.99,
+          40
+        ]
+      ],
+      "price_seen_count": 3,
+      "price_signal": "buy"
+    },
+    {
+      "store": "T-Market",
+      "address": null,
+      "new_price": 6.59,
+      "new_price_eur": 3.37,
+      "old_price": 10.99,
+      "old_price_eur": 5.62,
+      "discount_pct": 40,
+      "valid_from": "2026-12-14",
+      "valid_until": "2027-01-10",
+      "price_per_kg": 87.87,
+      "price_per_kg_eur": 44.93,
+      "source_type": "promo",
+      "available_stores": [
+        "T-Market"
+      ],
+      "store_prices": [
+        {
+          "store": "T-Market",
+          "price": 6.59,
+          "price_eur": 3.37,
+          "old_price": 10.99,
+          "old_price_eur": 5.62,
+          "discount_pct": 40,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "T-Market",
+      "best_price": 6.59,
+      "comparison_count": 1,
+      "product_id": "tmarket-паста-за-зъби-parodontax-ultraclean-75мл-75g",
+      "weight_grams": 75,
+      "weight_raw": "75мл",
+      "name": "Паста за зъби PARODONTAX UltraClean 75мл",
+      "image": "https://tmarketonline.bg/cdn/img/products/47677/pasta-za-zabi-parodontax-fluoride-75ml-image_6164b21074a34.jpeg?width=1920&height=1920&v=1777589946",
+      "category": "hygiene",
+      "emoji": "🧴",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": true,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": true,
+      "avg_price": 8.37,
+      "lowest_price": 6.43,
+      "lowest_price_date": "2026-11-09",
+      "price_history": [
+        [
+          "2026-05-16",
+          6.83,
+          10.99,
+          38
+        ],
+        [
+          "2026-10-22",
+          10.99,
+          null,
+          null
+        ],
+        [
+          "2026-11-09",
+          6.43,
+          10.99,
+          41
+        ],
+        [
+          "2026-11-16",
+          10.99,
+          null,
+          null
+        ],
+        [
+          "2026-12-14",
+          6.59,
+          10.99,
+          40
+        ]
+      ],
+      "price_seen_count": 5,
+      "price_signal": "buy"
+    },
+    {
+      "store": "T-Market",
+      "address": null,
+      "new_price": 6.59,
+      "new_price_eur": 3.37,
+      "old_price": 10.99,
+      "old_price_eur": 5.62,
+      "discount_pct": 40,
+      "valid_from": "2026-12-14",
+      "valid_until": "2027-01-10",
+      "price_per_kg": 87.87,
+      "price_per_kg_eur": 44.93,
+      "source_type": "promo",
+      "available_stores": [
+        "T-Market"
+      ],
+      "store_prices": [
+        {
+          "store": "T-Market",
+          "price": 6.59,
+          "price_eur": 3.37,
+          "old_price": 10.99,
+          "old_price_eur": 5.62,
+          "discount_pct": 40,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "T-Market",
+      "best_price": 6.59,
+      "comparison_count": 1,
+      "product_id": "tmarket-паста-sensodyne-advance-clean-75мл-75g",
+      "weight_grams": 75,
+      "weight_raw": "75мл",
+      "name": "Паста SENSODYNE ADVANCE CLEAN 75мл",
+      "image": "https://tmarketonline.bg/cdn/img/products/46890/pasta-sensodyne-advance-clean-75ml-image_6077ff18107a5.jpeg?width=1920&height=1920&v=1777589938",
+      "category": "other",
+      "emoji": "🛒",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": true,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "avg_price": 8.75,
+      "lowest_price": 6.43,
+      "lowest_price_date": "2026-11-24",
+      "price_history": [
+        [
+          "2026-05-16",
+          10.99,
+          null,
+          null
+        ],
+        [
+          "2026-11-24",
+          6.43,
+          10.99,
+          41
+        ],
+        [
+          "2026-12-07",
+          10.99,
+          null,
+          null
+        ],
+        [
+          "2026-12-14",
+          6.59,
+          10.99,
+          40
+        ]
+      ],
+      "price_seen_count": 4,
+      "price_signal": "buy"
+    },
+    {
+      "store": "T-Market",
+      "address": null,
+      "new_price": 6.59,
+      "new_price_eur": 3.37,
+      "old_price": 10.99,
+      "old_price_eur": 5.62,
+      "discount_pct": 40,
+      "valid_from": "2026-12-14",
+      "valid_until": "2027-01-10",
+      "price_per_kg": 87.87,
+      "price_per_kg_eur": 44.93,
+      "source_type": "promo",
+      "available_stores": [
+        "T-Market"
+      ],
+      "store_prices": [
+        {
+          "store": "T-Market",
+          "price": 6.59,
+          "price_eur": 3.37,
+          "old_price": 10.99,
+          "old_price_eur": 5.62,
+          "discount_pct": 40,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "T-Market",
+      "best_price": 6.59,
+      "comparison_count": 1,
+      "product_id": "tmarket-паста-за-зъби-sensodyne-whitening-75мл-75g",
+      "weight_grams": 75,
+      "weight_raw": "75мл",
+      "name": "Паста за зъби SENSODYNE Whitening 75мл",
+      "image": "https://tmarketonline.bg/cdn/img/products/39268/pasta-za-zabi-sensodyne-whitening-75-ml-image_5ea2c91c049cb.png?width=1920&height=1920&v=1778508616",
+      "category": "hygiene",
+      "emoji": "🧴",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": true,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": true,
+      "avg_price": 8.46,
+      "lowest_price": 6.43,
+      "lowest_price_date": "2026-11-09",
+      "price_history": [
+        [
+          "2026-05-16",
+          6.83,
+          10.99,
+          38
+        ],
+        [
+          "2026-10-22",
+          10.99,
+          null,
+          null
+        ],
+        [
+          "2026-11-09",
+          6.43,
+          10.99,
+          41
+        ],
+        [
+          "2026-11-16",
+          10.99,
+          null,
+          null
+        ],
+        [
+          "2026-11-24",
+          6.43,
+          10.99,
+          41
+        ],
+        [
+          "2026-12-07",
+          10.99,
+          null,
+          null
+        ],
+        [
+          "2026-12-14",
+          6.59,
+          10.99,
+          40
+        ]
+      ],
+      "price_seen_count": 7,
+      "price_signal": "buy"
+    },
+    {
       "store": "Kaufland",
       "address": null,
       "new_price": 6.61,
@@ -63970,6 +64687,215 @@
         ]
       ],
       "price_seen_count": 1,
+      "price_signal": "buy"
+    },
+    {
+      "store": "T-Market",
+      "address": null,
+      "new_price": 6.83,
+      "new_price_eur": 3.49,
+      "old_price": 8.78,
+      "old_price_eur": 4.49,
+      "discount_pct": 22,
+      "valid_from": "2026-12-14",
+      "valid_until": "2027-01-10",
+      "price_per_kg": 9.11,
+      "price_per_kg_eur": 4.66,
+      "source_type": "promo",
+      "available_stores": [
+        "T-Market"
+      ],
+      "store_prices": [
+        {
+          "store": "T-Market",
+          "price": 6.83,
+          "price_eur": 3.49,
+          "old_price": 8.78,
+          "old_price_eur": 4.49,
+          "discount_pct": 22,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "T-Market",
+      "best_price": 6.83,
+      "comparison_count": 1,
+      "product_id": "tmarket-вино-търговище-траминер-12-750мл-750g",
+      "weight_grams": 750,
+      "weight_raw": "750мл",
+      "name": "Вино ТЪРГОВИЩЕ траминер 12% 750мл",
+      "image": "https://tmarketonline.bg/cdn/img/products/48566/vino-targovise-traminer-12--750ml-62975c231ab2e.jpeg?width=600&height=600&v=1777589956",
+      "category": "drinks",
+      "emoji": "🍺",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "avg_price": 7.84,
+      "lowest_price": 6.83,
+      "lowest_price_date": "2026-12-14",
+      "price_history": [
+        [
+          "2026-04-20",
+          7.02,
+          8.78,
+          20
+        ],
+        [
+          "2026-05-07",
+          8.78,
+          null,
+          null
+        ],
+        [
+          "2026-10-22",
+          7.8,
+          8.78,
+          11
+        ],
+        [
+          "2026-11-09",
+          8.78,
+          null,
+          null
+        ],
+        [
+          "2026-12-14",
+          6.83,
+          8.78,
+          22
+        ]
+      ],
+      "price_seen_count": 5,
+      "price_signal": "buy"
+    },
+    {
+      "store": "T-Market",
+      "address": null,
+      "new_price": 6.94,
+      "new_price_eur": 3.55,
+      "old_price": 9.25,
+      "old_price_eur": 4.73,
+      "discount_pct": 25,
+      "valid_from": "2026-12-14",
+      "valid_until": "2027-01-10",
+      "price_per_kg": null,
+      "price_per_kg_eur": null,
+      "source_type": "promo",
+      "available_stores": [
+        "T-Market"
+      ],
+      "store_prices": [
+        {
+          "store": "T-Market",
+          "price": 6.94,
+          "price_eur": 3.55,
+          "old_price": 9.25,
+          "old_price_eur": 4.73,
+          "discount_pct": 25,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "T-Market",
+      "best_price": 6.94,
+      "comparison_count": 1,
+      "product_id": "tmarket-тоалетна-хартия-zebra-perfume-4пл-8бр",
+      "name": "Тоалетна хартия ZEBRA Perfume 4пл 8бр",
+      "image": "https://tmarketonline.bg/cdn/img/products/51253/toaletna-hartia-zebra-perfume-4pl-8br-64818d08e615c.jpeg?width=1920&height=1920&v=1777589978",
+      "category": "hygiene",
+      "emoji": "🧴",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": true,
+      "avg_price": 8.1,
+      "lowest_price": 6.94,
+      "lowest_price_date": "2026-12-14",
+      "price_history": [
+        [
+          "2026-05-16",
+          9.25,
+          null,
+          null
+        ],
+        [
+          "2026-12-14",
+          6.94,
+          9.25,
+          25
+        ]
+      ],
+      "price_seen_count": 2,
+      "price_signal": "buy"
+    },
+    {
+      "store": "T-Market",
+      "address": null,
+      "new_price": 6.94,
+      "new_price_eur": 3.55,
+      "old_price": 9.25,
+      "old_price_eur": 4.73,
+      "discount_pct": 25,
+      "valid_from": "2026-12-14",
+      "valid_until": "2027-01-10",
+      "price_per_kg": null,
+      "price_per_kg_eur": null,
+      "source_type": "promo",
+      "available_stores": [
+        "T-Market"
+      ],
+      "store_prices": [
+        {
+          "store": "T-Market",
+          "price": 6.94,
+          "price_eur": 3.55,
+          "old_price": 9.25,
+          "old_price_eur": 4.73,
+          "discount_pct": 25,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "T-Market",
+      "best_price": 6.94,
+      "comparison_count": 1,
+      "product_id": "tmarket-тоалетна-хартия-zebra-white-4пл-8бр",
+      "name": "Тоалетна хартия ZEBRA White 4пл 8бр",
+      "image": "https://tmarketonline.bg/cdn/img/products/51254/toaletna-hartia-zebra-white-4pl-8br-64818dcf234ca.jpeg?width=1920&height=1920&v=1777589978",
+      "category": "hygiene",
+      "emoji": "🧴",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": true,
+      "avg_price": 8.1,
+      "lowest_price": 6.94,
+      "lowest_price_date": "2026-12-14",
+      "price_history": [
+        [
+          "2026-05-16",
+          9.25,
+          null,
+          null
+        ],
+        [
+          "2026-12-14",
+          6.94,
+          9.25,
+          25
+        ]
+      ],
+      "price_seen_count": 2,
       "price_signal": "buy"
     },
     {
@@ -65832,6 +66758,142 @@
       "price_signal": "buy"
     },
     {
+      "store": "T-Market",
+      "address": null,
+      "new_price": 7.55,
+      "new_price_eur": 3.86,
+      "old_price": 12.6,
+      "old_price_eur": 6.44,
+      "discount_pct": 40,
+      "valid_from": "2026-12-14",
+      "valid_until": "2027-01-10",
+      "price_per_kg": 100.67,
+      "price_per_kg_eur": 51.47,
+      "source_type": "promo",
+      "available_stores": [
+        "T-Market"
+      ],
+      "store_prices": [
+        {
+          "store": "T-Market",
+          "price": 7.55,
+          "price_eur": 3.86,
+          "old_price": 12.6,
+          "old_price_eur": 6.44,
+          "discount_pct": 40,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "T-Market",
+      "best_price": 7.55,
+      "comparison_count": 1,
+      "product_id": "tmarket-паста-за-зъби-parodontax-compprot-75мл-75g",
+      "weight_grams": 75,
+      "weight_raw": "75мл",
+      "name": "Паста за зъби PARODONTAX CompProt 75мл",
+      "image": "https://tmarketonline.bg/cdn/img/products/47676/pasta-za-zabi-parodontax-compprot-75ml-image_6164b1954238c.png?width=1920&height=1920&v=1777589946",
+      "category": "hygiene",
+      "emoji": "🧴",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": true,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": true,
+      "avg_price": 10.07,
+      "lowest_price": 7.55,
+      "lowest_price_date": "2026-12-14",
+      "price_history": [
+        [
+          "2026-05-16",
+          12.6,
+          null,
+          null
+        ],
+        [
+          "2026-12-14",
+          7.55,
+          12.6,
+          40
+        ]
+      ],
+      "price_seen_count": 2,
+      "price_signal": "buy"
+    },
+    {
+      "store": "T-Market",
+      "address": null,
+      "new_price": 7.55,
+      "new_price_eur": 3.86,
+      "old_price": 12.6,
+      "old_price_eur": 6.44,
+      "discount_pct": 40,
+      "valid_from": "2026-12-14",
+      "valid_until": "2027-01-10",
+      "price_per_kg": 100.67,
+      "price_per_kg_eur": 51.47,
+      "source_type": "promo",
+      "available_stores": [
+        "T-Market"
+      ],
+      "store_prices": [
+        {
+          "store": "T-Market",
+          "price": 7.55,
+          "price_eur": 3.86,
+          "old_price": 12.6,
+          "old_price_eur": 6.44,
+          "discount_pct": 40,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "T-Market",
+      "best_price": 7.55,
+      "comparison_count": 1,
+      "product_id": "tmarket-паста-зъби-parodontax-active-repair-75мл-75g",
+      "weight_grams": 75,
+      "weight_raw": "75мл",
+      "name": "Паста зъби PARODONTAX Active Repair 75мл",
+      "image": "https://cdn.metro-group.com/bg/bg_pim_338518001001_02.png?format=jpg&quality=80&dpi=72",
+      "category": "other",
+      "emoji": "🛒",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": true,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "avg_price": 9.97,
+      "lowest_price": 7.55,
+      "lowest_price_date": "2026-12-14",
+      "price_history": [
+        [
+          "2026-05-16",
+          9.76,
+          12.6,
+          23
+        ],
+        [
+          "2026-10-22",
+          12.6,
+          null,
+          null
+        ],
+        [
+          "2026-12-14",
+          7.55,
+          12.6,
+          40
+        ]
+      ],
+      "price_seen_count": 3,
+      "price_signal": "buy"
+    },
+    {
       "store": "Kaufland",
       "address": null,
       "new_price": 7.67,
@@ -65893,207 +66955,6 @@
       ],
       "price_seen_count": 2,
       "price_signal": "buy"
-    },
-    {
-      "store": "T-Market",
-      "address": null,
-      "new_price": 7.73,
-      "new_price_eur": 3.95,
-      "old_price": null,
-      "old_price_eur": null,
-      "discount_pct": null,
-      "valid_from": null,
-      "valid_until": null,
-      "price_per_kg": 10.31,
-      "price_per_kg_eur": 5.27,
-      "source_type": "assortment",
-      "available_stores": [
-        "T-Market"
-      ],
-      "store_prices": [
-        {
-          "store": "T-Market",
-          "price": 7.73,
-          "price_eur": 3.95,
-          "old_price": null,
-          "old_price_eur": null,
-          "discount_pct": null,
-          "source_type": "assortment"
-        }
-      ],
-      "best_price_store": "T-Market",
-      "best_price": 7.73,
-      "comparison_count": 1,
-      "product_id": "tmarket-вино-търговище-мускат-750мл-750g",
-      "weight_grams": 750,
-      "weight_raw": "750мл",
-      "name": "Вино ТЪРГОВИЩЕ мускат 750мл",
-      "image": "https://tmarketonline.bg/cdn/img/products/48572/vino-targovise-muskat-750ml-62975edc11277.jpeg?width=600&height=600&v=1777589956",
-      "category": "drinks",
-      "emoji": "🍺",
-      "is_food": false,
-      "is_junk": false,
-      "is_healthy": false,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "avg_price": 6.96,
-      "lowest_price": 6.18,
-      "lowest_price_date": "2026-04-20",
-      "price_history": [
-        [
-          "2026-04-20",
-          6.18,
-          7.73,
-          20
-        ],
-        [
-          "2026-05-07",
-          7.73,
-          null,
-          null
-        ]
-      ],
-      "price_seen_count": 2,
-      "price_signal": "wait"
-    },
-    {
-      "store": "T-Market",
-      "address": null,
-      "new_price": 7.73,
-      "new_price_eur": 3.95,
-      "old_price": null,
-      "old_price_eur": null,
-      "discount_pct": null,
-      "valid_from": null,
-      "valid_until": null,
-      "price_per_kg": 10.31,
-      "price_per_kg_eur": 5.27,
-      "source_type": "assortment",
-      "available_stores": [
-        "T-Market"
-      ],
-      "store_prices": [
-        {
-          "store": "T-Market",
-          "price": 7.73,
-          "price_eur": 3.95,
-          "old_price": null,
-          "old_price_eur": null,
-          "discount_pct": null,
-          "source_type": "assortment"
-        }
-      ],
-      "best_price_store": "T-Market",
-      "best_price": 7.73,
-      "comparison_count": 1,
-      "product_id": "tmarket-вино-търговище-шардоне-12-750мл-750g",
-      "weight_grams": 750,
-      "weight_raw": "750мл",
-      "name": "Вино ТЪРГОВИЩЕ Шардоне 12% 750мл",
-      "image": "https://tmarketonline.bg/cdn/img/products/48567/vino-targovise-sardone-3l-62975c6fe3077.jpeg?width=1920&height=1920&v=1777589956",
-      "category": "drinks",
-      "emoji": "🍺",
-      "is_food": false,
-      "is_junk": false,
-      "is_healthy": false,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "avg_price": 7.23,
-      "lowest_price": 6.24,
-      "lowest_price_date": "2026-10-22",
-      "price_history": [
-        [
-          "2026-05-16",
-          7.73,
-          null,
-          null
-        ],
-        [
-          "2026-10-22",
-          6.24,
-          7.73,
-          19
-        ],
-        [
-          "2026-11-09",
-          7.73,
-          null,
-          null
-        ]
-      ],
-      "price_seen_count": 3,
-      "price_signal": "normal"
-    },
-    {
-      "store": "T-Market",
-      "address": null,
-      "new_price": 7.73,
-      "new_price_eur": 3.95,
-      "old_price": null,
-      "old_price_eur": null,
-      "discount_pct": null,
-      "valid_from": null,
-      "valid_until": null,
-      "price_per_kg": 10.31,
-      "price_per_kg_eur": 5.27,
-      "source_type": "assortment",
-      "available_stores": [
-        "T-Market"
-      ],
-      "store_prices": [
-        {
-          "store": "T-Market",
-          "price": 7.73,
-          "price_eur": 3.95,
-          "old_price": null,
-          "old_price_eur": null,
-          "discount_pct": null,
-          "source_type": "assortment"
-        }
-      ],
-      "best_price_store": "T-Market",
-      "best_price": 7.73,
-      "comparison_count": 1,
-      "product_id": "tmarket-вино-търговище-сов-блан-12-750мл-750g",
-      "weight_grams": 750,
-      "weight_raw": "750мл",
-      "name": "Вино ТЪРГОВИЩЕ Сов. Блан 12% 750мл",
-      "image": "https://tmarketonline.bg/cdn/img/products/48562/vino-targovise-sov--blan-12--750ml-62975a7eb4f5a.jpeg?width=600&height=600&v=1777589953",
-      "category": "drinks",
-      "emoji": "🍺",
-      "is_food": false,
-      "is_junk": false,
-      "is_healthy": false,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "avg_price": 6.96,
-      "lowest_price": 6.18,
-      "lowest_price_date": "2026-04-20",
-      "price_history": [
-        [
-          "2026-04-20",
-          6.18,
-          7.73,
-          20
-        ],
-        [
-          "2026-05-07",
-          7.73,
-          null,
-          null
-        ]
-      ],
-      "price_seen_count": 2,
-      "price_signal": "wait"
     },
     {
       "store": "T-Market",
@@ -66432,83 +67293,6 @@
       "price_seen_count": 3,
       "price_signal": "wait",
       "image": "https://tmarketonline.bg/cdn/img/products/47798/lutenica-velika-klasiceska-finosml--525g-image_617fb49d32bb2.jpeg?width=600&height=600&v=1777589949"
-    },
-    {
-      "store": "T-Market",
-      "address": null,
-      "new_price": 7.84,
-      "new_price_eur": 4.01,
-      "old_price": null,
-      "old_price_eur": null,
-      "discount_pct": null,
-      "valid_from": null,
-      "valid_until": null,
-      "price_per_kg": 10.45,
-      "price_per_kg_eur": 5.34,
-      "source_type": "assortment",
-      "available_stores": [
-        "T-Market"
-      ],
-      "store_prices": [
-        {
-          "store": "T-Market",
-          "price": 7.84,
-          "price_eur": 4.01,
-          "old_price": null,
-          "old_price_eur": null,
-          "discount_pct": null,
-          "source_type": "assortment"
-        }
-      ],
-      "best_price_store": "T-Market",
-      "best_price": 7.84,
-      "comparison_count": 1,
-      "product_id": "tmarket-вино-търговище-мерло-рез-12-750мл-750g",
-      "weight_grams": 750,
-      "weight_raw": "750мл",
-      "name": "Вино ТЪРГОВИЩЕ Мерло Рез. 12% 750мл",
-      "image": "https://tmarketonline.bg/cdn/img/products/48564/vino-targovise-merlo-rez--12--750ml-62975b6fbb3e9.jpeg?width=600&height=600&v=1777589953",
-      "category": "drinks",
-      "emoji": "🍺",
-      "is_food": false,
-      "is_junk": false,
-      "is_healthy": false,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "avg_price": 7.2,
-      "lowest_price": 6.28,
-      "lowest_price_date": "2026-04-20",
-      "price_history": [
-        [
-          "2026-04-20",
-          6.28,
-          7.84,
-          20
-        ],
-        [
-          "2026-05-07",
-          7.84,
-          null,
-          null
-        ],
-        [
-          "2026-10-22",
-          6.83,
-          7.84,
-          13
-        ],
-        [
-          "2026-11-09",
-          7.84,
-          null,
-          null
-        ]
-      ],
-      "price_seen_count": 4,
-      "price_signal": "wait"
     },
     {
       "store": "T-Market",
@@ -69601,83 +70385,6 @@
     {
       "store": "T-Market",
       "address": null,
-      "new_price": 8.78,
-      "new_price_eur": 4.49,
-      "old_price": null,
-      "old_price_eur": null,
-      "discount_pct": null,
-      "valid_from": null,
-      "valid_until": null,
-      "price_per_kg": 11.71,
-      "price_per_kg_eur": 5.99,
-      "source_type": "assortment",
-      "available_stores": [
-        "T-Market"
-      ],
-      "store_prices": [
-        {
-          "store": "T-Market",
-          "price": 8.78,
-          "price_eur": 4.49,
-          "old_price": null,
-          "old_price_eur": null,
-          "discount_pct": null,
-          "source_type": "assortment"
-        }
-      ],
-      "best_price_store": "T-Market",
-      "best_price": 8.78,
-      "comparison_count": 1,
-      "product_id": "tmarket-вино-търговище-траминер-12-750мл-750g",
-      "weight_grams": 750,
-      "weight_raw": "750мл",
-      "name": "Вино ТЪРГОВИЩЕ траминер 12% 750мл",
-      "image": "https://tmarketonline.bg/cdn/img/products/48566/vino-targovise-traminer-12--750ml-62975c231ab2e.jpeg?width=600&height=600&v=1777589956",
-      "category": "drinks",
-      "emoji": "🍺",
-      "is_food": false,
-      "is_junk": false,
-      "is_healthy": false,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "avg_price": 8.09,
-      "lowest_price": 7.02,
-      "lowest_price_date": "2026-04-20",
-      "price_history": [
-        [
-          "2026-04-20",
-          7.02,
-          8.78,
-          20
-        ],
-        [
-          "2026-05-07",
-          8.78,
-          null,
-          null
-        ],
-        [
-          "2026-10-22",
-          7.8,
-          8.78,
-          11
-        ],
-        [
-          "2026-11-09",
-          8.78,
-          null,
-          null
-        ]
-      ],
-      "price_seen_count": 4,
-      "price_signal": "wait"
-    },
-    {
-      "store": "T-Market",
-      "address": null,
       "new_price": 8.8,
       "new_price_eur": 4.5,
       "old_price": null,
@@ -69934,6 +70641,154 @@
       ],
       "price_seen_count": 2,
       "price_signal": "normal"
+    },
+    {
+      "store": "T-Market",
+      "address": null,
+      "new_price": 8.82,
+      "new_price_eur": 4.51,
+      "old_price": 14.69,
+      "old_price_eur": 7.51,
+      "discount_pct": 40,
+      "valid_from": "2026-12-14",
+      "valid_until": "2027-01-10",
+      "price_per_kg": 117.6,
+      "price_per_kg_eur": 60.13,
+      "source_type": "promo",
+      "available_stores": [
+        "T-Market"
+      ],
+      "store_prices": [
+        {
+          "store": "T-Market",
+          "price": 8.82,
+          "price_eur": 4.51,
+          "old_price": 14.69,
+          "old_price_eur": 7.51,
+          "discount_pct": 40,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "T-Market",
+      "best_price": 8.82,
+      "comparison_count": 1,
+      "product_id": "tmarket-паста-за-зъби-sensodyne-rep-prot-wh-75мл-75g",
+      "weight_grams": 75,
+      "weight_raw": "75мл",
+      "name": "Паста за зъби SENSODYNE Rep&Prot Wh 75мл",
+      "image": "https://tmarketonline.bg/cdn/img/products/49047/pasta-za-zabi-sensodyne-sensgum-75ml-63230a052f0a9.png?width=1920&height=1920&v=1777589962",
+      "category": "hygiene",
+      "emoji": "🧴",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": true,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": true,
+      "avg_price": 11.25,
+      "lowest_price": 8.31,
+      "lowest_price_date": "2026-11-09",
+      "price_history": [
+        [
+          "2026-05-16",
+          9.76,
+          14.69,
+          34
+        ],
+        [
+          "2026-10-22",
+          14.69,
+          null,
+          null
+        ],
+        [
+          "2026-11-09",
+          8.31,
+          14.69,
+          43
+        ],
+        [
+          "2026-11-10",
+          14.69,
+          null,
+          null
+        ],
+        [
+          "2026-12-14",
+          8.82,
+          14.69,
+          40
+        ]
+      ],
+      "price_seen_count": 5,
+      "price_signal": "good"
+    },
+    {
+      "store": "T-Market",
+      "address": null,
+      "new_price": 8.82,
+      "new_price_eur": 4.51,
+      "old_price": 14.69,
+      "old_price_eur": 7.51,
+      "discount_pct": 40,
+      "valid_from": "2026-12-14",
+      "valid_until": "2027-01-10",
+      "price_per_kg": 117.6,
+      "price_per_kg_eur": 60.13,
+      "source_type": "promo",
+      "available_stores": [
+        "T-Market"
+      ],
+      "store_prices": [
+        {
+          "store": "T-Market",
+          "price": 8.82,
+          "price_eur": 4.51,
+          "old_price": 14.69,
+          "old_price_eur": 7.51,
+          "discount_pct": 40,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "T-Market",
+      "best_price": 8.82,
+      "comparison_count": 1,
+      "product_id": "tmarket-паста-за-зъби-sensodyne-clinicwhite-75мл-75g",
+      "weight_grams": 75,
+      "weight_raw": "75мл",
+      "name": "Паста за зъби SENSODYNE ClinicWhite 75мл",
+      "image": "https://glovo.dhmedia.io/image/global-catalog-glovo/nv-global-catalog/xe/d9cadecf-87b7-48a9-879d-462c6cff2aac.png",
+      "category": "hygiene",
+      "emoji": "🧴",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": true,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": true,
+      "avg_price": 11.75,
+      "lowest_price": 8.82,
+      "lowest_price_date": "2026-12-14",
+      "price_history": [
+        [
+          "2026-12-08",
+          14.69,
+          null,
+          null
+        ],
+        [
+          "2026-12-14",
+          8.82,
+          14.69,
+          40
+        ]
+      ],
+      "price_seen_count": 2,
+      "price_signal": "buy"
     },
     {
       "store": "Kaufland",
@@ -70938,120 +71793,6 @@
       ],
       "price_seen_count": 2,
       "price_signal": "wait"
-    },
-    {
-      "store": "T-Market",
-      "address": null,
-      "new_price": 9.25,
-      "new_price_eur": 4.73,
-      "old_price": null,
-      "old_price_eur": null,
-      "discount_pct": null,
-      "valid_from": null,
-      "valid_until": null,
-      "price_per_kg": null,
-      "price_per_kg_eur": null,
-      "source_type": "assortment",
-      "available_stores": [
-        "T-Market"
-      ],
-      "store_prices": [
-        {
-          "store": "T-Market",
-          "price": 9.25,
-          "price_eur": 4.73,
-          "old_price": null,
-          "old_price_eur": null,
-          "discount_pct": null,
-          "source_type": "assortment"
-        }
-      ],
-      "best_price_store": "T-Market",
-      "best_price": 9.25,
-      "comparison_count": 1,
-      "product_id": "tmarket-тоалетна-хартия-zebra-perfume-4пл-8бр",
-      "name": "Тоалетна хартия ZEBRA Perfume 4пл 8бр",
-      "image": "https://tmarketonline.bg/cdn/img/products/51253/toaletna-hartia-zebra-perfume-4pl-8br-64818d08e615c.jpeg?width=1920&height=1920&v=1777589978",
-      "category": "hygiene",
-      "emoji": "🧴",
-      "is_food": false,
-      "is_junk": false,
-      "is_healthy": false,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": true,
-      "avg_price": 9.25,
-      "lowest_price": 9.25,
-      "lowest_price_date": "2026-05-16",
-      "price_history": [
-        [
-          "2026-05-16",
-          9.25,
-          null,
-          null
-        ]
-      ],
-      "price_seen_count": 1,
-      "price_signal": "buy"
-    },
-    {
-      "store": "T-Market",
-      "address": null,
-      "new_price": 9.25,
-      "new_price_eur": 4.73,
-      "old_price": null,
-      "old_price_eur": null,
-      "discount_pct": null,
-      "valid_from": null,
-      "valid_until": null,
-      "price_per_kg": null,
-      "price_per_kg_eur": null,
-      "source_type": "assortment",
-      "available_stores": [
-        "T-Market"
-      ],
-      "store_prices": [
-        {
-          "store": "T-Market",
-          "price": 9.25,
-          "price_eur": 4.73,
-          "old_price": null,
-          "old_price_eur": null,
-          "discount_pct": null,
-          "source_type": "assortment"
-        }
-      ],
-      "best_price_store": "T-Market",
-      "best_price": 9.25,
-      "comparison_count": 1,
-      "product_id": "tmarket-тоалетна-хартия-zebra-white-4пл-8бр",
-      "name": "Тоалетна хартия ZEBRA White 4пл 8бр",
-      "image": "https://tmarketonline.bg/cdn/img/products/51254/toaletna-hartia-zebra-white-4pl-8br-64818dcf234ca.jpeg?width=1920&height=1920&v=1777589978",
-      "category": "hygiene",
-      "emoji": "🧴",
-      "is_food": false,
-      "is_junk": false,
-      "is_healthy": false,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": true,
-      "avg_price": 9.25,
-      "lowest_price": 9.25,
-      "lowest_price_date": "2026-05-16",
-      "price_history": [
-        [
-          "2026-05-16",
-          9.25,
-          null,
-          null
-        ]
-      ],
-      "price_seen_count": 1,
-      "price_signal": "buy"
     },
     {
       "store": "T-Market",
@@ -73227,65 +73968,6 @@
     {
       "store": "T-Market",
       "address": null,
-      "new_price": 9.99,
-      "new_price_eur": 5.11,
-      "old_price": null,
-      "old_price_eur": null,
-      "discount_pct": null,
-      "valid_from": null,
-      "valid_until": null,
-      "price_per_kg": 133.2,
-      "price_per_kg_eur": 68.1,
-      "source_type": "assortment",
-      "available_stores": [
-        "T-Market"
-      ],
-      "store_prices": [
-        {
-          "store": "T-Market",
-          "price": 9.99,
-          "price_eur": 5.11,
-          "old_price": null,
-          "old_price_eur": null,
-          "discount_pct": null,
-          "source_type": "assortment"
-        }
-      ],
-      "best_price_store": "T-Market",
-      "best_price": 9.99,
-      "comparison_count": 1,
-      "product_id": "tmarket-паста-за-зъби-sensodyne-clinic-rep-75мл-75g",
-      "weight_grams": 75,
-      "weight_raw": "75мл",
-      "name": "Паста за зъби SENSODYNE Clinic Rep 75мл",
-      "image": "https://glovo.dhmedia.io/image/global-catalog-glovo/nv-global-catalog/xe/d9cadecf-87b7-48a9-879d-462c6cff2aac.png",
-      "category": "hygiene",
-      "emoji": "🧴",
-      "is_food": false,
-      "is_junk": false,
-      "is_healthy": false,
-      "is_high_protein": false,
-      "is_good_carb": true,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": true,
-      "avg_price": 9.99,
-      "lowest_price": 9.99,
-      "lowest_price_date": "2026-12-08",
-      "price_history": [
-        [
-          "2026-12-08",
-          9.99,
-          null,
-          null
-        ]
-      ],
-      "price_seen_count": 1,
-      "price_signal": "buy"
-    },
-    {
-      "store": "T-Market",
-      "address": null,
       "new_price": 10.03,
       "new_price_eur": 5.13,
       "old_price": null,
@@ -74885,71 +75567,6 @@
       "best_price_store": "T-Market",
       "best_price": 10.99,
       "comparison_count": 1,
-      "product_id": "tmarket-паста-за-зъби-parodontax-classic-75мл-75g",
-      "weight_grams": 75,
-      "weight_raw": "75мл",
-      "name": "Паста за зъби PARODONTAX Classic 75мл",
-      "image": "https://tmarketonline.bg/cdn/img/products/48493/pasta-za-zabi-parodontax-classic-75ml-627ea70e5a71e.jpeg?width=1920&height=1920&v=1777589951",
-      "category": "hygiene",
-      "emoji": "🧴",
-      "is_food": false,
-      "is_junk": false,
-      "is_healthy": false,
-      "is_high_protein": false,
-      "is_good_carb": true,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": true,
-      "avg_price": 8.91,
-      "lowest_price": 6.83,
-      "lowest_price_date": "2026-05-16",
-      "price_history": [
-        [
-          "2026-05-16",
-          6.83,
-          10.99,
-          38
-        ],
-        [
-          "2026-10-22",
-          10.99,
-          null,
-          null
-        ]
-      ],
-      "price_seen_count": 2,
-      "price_signal": "wait"
-    },
-    {
-      "store": "T-Market",
-      "address": null,
-      "new_price": 10.99,
-      "new_price_eur": 5.62,
-      "old_price": null,
-      "old_price_eur": null,
-      "discount_pct": null,
-      "valid_from": null,
-      "valid_until": null,
-      "price_per_kg": 146.53,
-      "price_per_kg_eur": 74.92,
-      "source_type": "assortment",
-      "available_stores": [
-        "T-Market"
-      ],
-      "store_prices": [
-        {
-          "store": "T-Market",
-          "price": 10.99,
-          "price_eur": 5.62,
-          "old_price": null,
-          "old_price_eur": null,
-          "discount_pct": null,
-          "source_type": "assortment"
-        }
-      ],
-      "best_price_store": "T-Market",
-      "best_price": 10.99,
-      "comparison_count": 1,
       "product_id": "tmarket-паста-за-зъби-parodontax-fluoride-75мл-75g",
       "weight_grams": 75,
       "weight_raw": "75мл",
@@ -74989,243 +75606,6 @@
         ]
       ],
       "price_seen_count": 3,
-      "price_signal": "wait"
-    },
-    {
-      "store": "T-Market",
-      "address": null,
-      "new_price": 10.99,
-      "new_price_eur": 5.62,
-      "old_price": null,
-      "old_price_eur": null,
-      "discount_pct": null,
-      "valid_from": null,
-      "valid_until": null,
-      "price_per_kg": 146.53,
-      "price_per_kg_eur": 74.92,
-      "source_type": "assortment",
-      "available_stores": [
-        "T-Market"
-      ],
-      "store_prices": [
-        {
-          "store": "T-Market",
-          "price": 10.99,
-          "price_eur": 5.62,
-          "old_price": null,
-          "old_price_eur": null,
-          "discount_pct": null,
-          "source_type": "assortment"
-        }
-      ],
-      "best_price_store": "T-Market",
-      "best_price": 10.99,
-      "comparison_count": 1,
-      "product_id": "tmarket-паста-за-зъби-parodontax-ultraclean-75мл-75g",
-      "weight_grams": 75,
-      "weight_raw": "75мл",
-      "name": "Паста за зъби PARODONTAX UltraClean 75мл",
-      "image": "https://tmarketonline.bg/cdn/img/products/47677/pasta-za-zabi-parodontax-fluoride-75ml-image_6164b21074a34.jpeg?width=1920&height=1920&v=1777589946",
-      "category": "hygiene",
-      "emoji": "🧴",
-      "is_food": false,
-      "is_junk": false,
-      "is_healthy": false,
-      "is_high_protein": false,
-      "is_good_carb": true,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": true,
-      "avg_price": 8.81,
-      "lowest_price": 6.43,
-      "lowest_price_date": "2026-11-09",
-      "price_history": [
-        [
-          "2026-05-16",
-          6.83,
-          10.99,
-          38
-        ],
-        [
-          "2026-10-22",
-          10.99,
-          null,
-          null
-        ],
-        [
-          "2026-11-09",
-          6.43,
-          10.99,
-          41
-        ],
-        [
-          "2026-11-16",
-          10.99,
-          null,
-          null
-        ]
-      ],
-      "price_seen_count": 4,
-      "price_signal": "wait"
-    },
-    {
-      "store": "T-Market",
-      "address": null,
-      "new_price": 10.99,
-      "new_price_eur": 5.62,
-      "old_price": null,
-      "old_price_eur": null,
-      "discount_pct": null,
-      "valid_from": null,
-      "valid_until": null,
-      "price_per_kg": 146.53,
-      "price_per_kg_eur": 74.92,
-      "source_type": "assortment",
-      "available_stores": [
-        "T-Market"
-      ],
-      "store_prices": [
-        {
-          "store": "T-Market",
-          "price": 10.99,
-          "price_eur": 5.62,
-          "old_price": null,
-          "old_price_eur": null,
-          "discount_pct": null,
-          "source_type": "assortment"
-        }
-      ],
-      "best_price_store": "T-Market",
-      "best_price": 10.99,
-      "comparison_count": 1,
-      "product_id": "tmarket-паста-sensodyne-advance-clean-75мл-75g",
-      "weight_grams": 75,
-      "weight_raw": "75мл",
-      "name": "Паста SENSODYNE ADVANCE CLEAN 75мл",
-      "image": "https://tmarketonline.bg/cdn/img/products/46890/pasta-sensodyne-advance-clean-75ml-image_6077ff18107a5.jpeg?width=1920&height=1920&v=1777589938",
-      "category": "other",
-      "emoji": "🛒",
-      "is_food": false,
-      "is_junk": false,
-      "is_healthy": false,
-      "is_high_protein": false,
-      "is_good_carb": true,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "avg_price": 9.47,
-      "lowest_price": 6.43,
-      "lowest_price_date": "2026-11-24",
-      "price_history": [
-        [
-          "2026-05-16",
-          10.99,
-          null,
-          null
-        ],
-        [
-          "2026-11-24",
-          6.43,
-          10.99,
-          41
-        ],
-        [
-          "2026-12-07",
-          10.99,
-          null,
-          null
-        ]
-      ],
-      "price_seen_count": 3,
-      "price_signal": "wait"
-    },
-    {
-      "store": "T-Market",
-      "address": null,
-      "new_price": 10.99,
-      "new_price_eur": 5.62,
-      "old_price": null,
-      "old_price_eur": null,
-      "discount_pct": null,
-      "valid_from": null,
-      "valid_until": null,
-      "price_per_kg": 146.53,
-      "price_per_kg_eur": 74.92,
-      "source_type": "assortment",
-      "available_stores": [
-        "T-Market"
-      ],
-      "store_prices": [
-        {
-          "store": "T-Market",
-          "price": 10.99,
-          "price_eur": 5.62,
-          "old_price": null,
-          "old_price_eur": null,
-          "discount_pct": null,
-          "source_type": "assortment"
-        }
-      ],
-      "best_price_store": "T-Market",
-      "best_price": 10.99,
-      "comparison_count": 1,
-      "product_id": "tmarket-паста-за-зъби-sensodyne-whitening-75мл-75g",
-      "weight_grams": 75,
-      "weight_raw": "75мл",
-      "name": "Паста за зъби SENSODYNE Whitening 75мл",
-      "image": "https://tmarketonline.bg/cdn/img/products/39268/pasta-za-zabi-sensodyne-whitening-75-ml-image_5ea2c91c049cb.png?width=1920&height=1920&v=1778508616",
-      "category": "hygiene",
-      "emoji": "🧴",
-      "is_food": false,
-      "is_junk": false,
-      "is_healthy": false,
-      "is_high_protein": false,
-      "is_good_carb": true,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": true,
-      "avg_price": 8.78,
-      "lowest_price": 6.43,
-      "lowest_price_date": "2026-11-09",
-      "price_history": [
-        [
-          "2026-05-16",
-          6.83,
-          10.99,
-          38
-        ],
-        [
-          "2026-10-22",
-          10.99,
-          null,
-          null
-        ],
-        [
-          "2026-11-09",
-          6.43,
-          10.99,
-          41
-        ],
-        [
-          "2026-11-16",
-          10.99,
-          null,
-          null
-        ],
-        [
-          "2026-11-24",
-          6.43,
-          10.99,
-          41
-        ],
-        [
-          "2026-12-07",
-          10.99,
-          null,
-          null
-        ]
-      ],
-      "price_seen_count": 6,
       "price_signal": "wait"
     },
     {
@@ -76517,6 +76897,89 @@
     {
       "store": "T-Market",
       "address": null,
+      "new_price": 12.11,
+      "new_price_eur": 6.19,
+      "old_price": 15.14,
+      "old_price_eur": 7.74,
+      "discount_pct": 20,
+      "valid_from": "2026-12-14",
+      "valid_until": "2027-01-10",
+      "price_per_kg": 17.3,
+      "price_per_kg_eur": 8.85,
+      "source_type": "promo",
+      "available_stores": [
+        "T-Market"
+      ],
+      "store_prices": [
+        {
+          "store": "T-Market",
+          "price": 12.11,
+          "price_eur": 6.19,
+          "old_price": 15.14,
+          "old_price_eur": 7.74,
+          "discount_pct": 20,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "T-Market",
+      "best_price": 12.11,
+      "comparison_count": 1,
+      "product_id": "tmarket-ракия-пещерска-гроздова-40-700мл-700g",
+      "weight_grams": 700,
+      "weight_raw": "700мл",
+      "name": "Ракия ПЕЩЕРСКА гроздова 40% 700мл",
+      "image": "https://tmarketonline.bg/cdn/img/products/48132/rakia-peserska-grozdova-40--1-l-65aa660feae71.jpeg?width=1920&height=1920&v=1777589992",
+      "category": "drinks",
+      "emoji": "🍺",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "avg_price": 13.24,
+      "lowest_price": 11.72,
+      "lowest_price_date": "2026-05-16",
+      "price_history": [
+        [
+          "2026-05-16",
+          11.72,
+          14.65,
+          20
+        ],
+        [
+          "2026-10-22",
+          15.14,
+          null,
+          null
+        ],
+        [
+          "2026-11-10",
+          12.11,
+          15.14,
+          20
+        ],
+        [
+          "2026-11-17",
+          15.14,
+          null,
+          null
+        ],
+        [
+          "2026-12-14",
+          12.11,
+          15.14,
+          20
+        ]
+      ],
+      "price_seen_count": 5,
+      "price_signal": "good"
+    },
+    {
+      "store": "T-Market",
+      "address": null,
       "new_price": 12.28,
       "new_price_eur": 6.28,
       "old_price": null,
@@ -77070,130 +77533,6 @@
       ],
       "price_seen_count": 1,
       "price_signal": "buy"
-    },
-    {
-      "store": "T-Market",
-      "address": null,
-      "new_price": 12.6,
-      "new_price_eur": 6.44,
-      "old_price": null,
-      "old_price_eur": null,
-      "discount_pct": null,
-      "valid_from": null,
-      "valid_until": null,
-      "price_per_kg": 168.0,
-      "price_per_kg_eur": 85.9,
-      "source_type": "assortment",
-      "available_stores": [
-        "T-Market"
-      ],
-      "store_prices": [
-        {
-          "store": "T-Market",
-          "price": 12.6,
-          "price_eur": 6.44,
-          "old_price": null,
-          "old_price_eur": null,
-          "discount_pct": null,
-          "source_type": "assortment"
-        }
-      ],
-      "best_price_store": "T-Market",
-      "best_price": 12.6,
-      "comparison_count": 1,
-      "product_id": "tmarket-паста-за-зъби-parodontax-compprot-75мл-75g",
-      "weight_grams": 75,
-      "weight_raw": "75мл",
-      "name": "Паста за зъби PARODONTAX CompProt 75мл",
-      "image": "https://tmarketonline.bg/cdn/img/products/47676/pasta-za-zabi-parodontax-compprot-75ml-image_6164b1954238c.png?width=1920&height=1920&v=1777589946",
-      "category": "hygiene",
-      "emoji": "🧴",
-      "is_food": false,
-      "is_junk": false,
-      "is_healthy": false,
-      "is_high_protein": false,
-      "is_good_carb": true,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": true,
-      "avg_price": 12.6,
-      "lowest_price": 12.6,
-      "lowest_price_date": "2026-05-16",
-      "price_history": [
-        [
-          "2026-05-16",
-          12.6,
-          null,
-          null
-        ]
-      ],
-      "price_seen_count": 1,
-      "price_signal": "buy"
-    },
-    {
-      "store": "T-Market",
-      "address": null,
-      "new_price": 12.6,
-      "new_price_eur": 6.44,
-      "old_price": null,
-      "old_price_eur": null,
-      "discount_pct": null,
-      "valid_from": null,
-      "valid_until": null,
-      "price_per_kg": 168.0,
-      "price_per_kg_eur": 85.9,
-      "source_type": "assortment",
-      "available_stores": [
-        "T-Market"
-      ],
-      "store_prices": [
-        {
-          "store": "T-Market",
-          "price": 12.6,
-          "price_eur": 6.44,
-          "old_price": null,
-          "old_price_eur": null,
-          "discount_pct": null,
-          "source_type": "assortment"
-        }
-      ],
-      "best_price_store": "T-Market",
-      "best_price": 12.6,
-      "comparison_count": 1,
-      "product_id": "tmarket-паста-зъби-parodontax-active-repair-75мл-75g",
-      "weight_grams": 75,
-      "weight_raw": "75мл",
-      "name": "Паста зъби PARODONTAX Active Repair 75мл",
-      "image": "https://cdn.metro-group.com/bg/bg_pim_338518001001_02.png?format=jpg&quality=80&dpi=72",
-      "category": "other",
-      "emoji": "🛒",
-      "is_food": false,
-      "is_junk": false,
-      "is_healthy": false,
-      "is_high_protein": false,
-      "is_good_carb": true,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "avg_price": 11.18,
-      "lowest_price": 9.76,
-      "lowest_price_date": "2026-05-16",
-      "price_history": [
-        [
-          "2026-05-16",
-          9.76,
-          12.6,
-          23
-        ],
-        [
-          "2026-10-22",
-          12.6,
-          null,
-          null
-        ]
-      ],
-      "price_seen_count": 2,
-      "price_signal": "wait"
     },
     {
       "store": "T-Market",
@@ -78647,6 +78986,89 @@
     {
       "store": "T-Market",
       "address": null,
+      "new_price": 13.96,
+      "new_price_eur": 7.14,
+      "old_price": 17.45,
+      "old_price_eur": 8.92,
+      "discount_pct": 20,
+      "valid_from": "2026-12-14",
+      "valid_until": "2027-01-10",
+      "price_per_kg": 19.94,
+      "price_per_kg_eur": 10.2,
+      "source_type": "promo",
+      "available_stores": [
+        "T-Market"
+      ],
+      "store_prices": [
+        {
+          "store": "T-Market",
+          "price": 13.96,
+          "price_eur": 7.14,
+          "old_price": 17.45,
+          "old_price_eur": 8.92,
+          "discount_pct": 20,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "T-Market",
+      "best_price": 13.96,
+      "comparison_count": 1,
+      "product_id": "tmarket-ракия-пещерска-отлежала-40-700-мл-700g",
+      "weight_grams": 700,
+      "weight_raw": "700 мл",
+      "name": "Ракия ПЕЩЕРСКА отлежала 40% 700 мл",
+      "image": "https://tmarketonline.bg/cdn/img/products/39539/rakia-peserska-otlezala-40--700-ml-65aa68d8885c1.jpeg?width=1920&height=1920&v=1777589994",
+      "category": "drinks",
+      "emoji": "🍺",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "avg_price": 15.26,
+      "lowest_price": 13.5,
+      "lowest_price_date": "2026-05-16",
+      "price_history": [
+        [
+          "2026-05-16",
+          13.5,
+          16.88,
+          20
+        ],
+        [
+          "2026-10-22",
+          17.45,
+          null,
+          null
+        ],
+        [
+          "2026-11-10",
+          13.96,
+          17.45,
+          20
+        ],
+        [
+          "2026-11-17",
+          17.45,
+          null,
+          null
+        ],
+        [
+          "2026-12-14",
+          13.96,
+          17.45,
+          20
+        ]
+      ],
+      "price_seen_count": 5,
+      "price_signal": "good"
+    },
+    {
+      "store": "T-Market",
+      "address": null,
       "new_price": 14.69,
       "new_price_eur": 7.51,
       "old_price": null,
@@ -78714,142 +79136,6 @@
       ],
       "price_seen_count": 3,
       "price_signal": "wait"
-    },
-    {
-      "store": "T-Market",
-      "address": null,
-      "new_price": 14.69,
-      "new_price_eur": 7.51,
-      "old_price": null,
-      "old_price_eur": null,
-      "discount_pct": null,
-      "valid_from": null,
-      "valid_until": null,
-      "price_per_kg": 195.87,
-      "price_per_kg_eur": 100.15,
-      "source_type": "assortment",
-      "available_stores": [
-        "T-Market"
-      ],
-      "store_prices": [
-        {
-          "store": "T-Market",
-          "price": 14.69,
-          "price_eur": 7.51,
-          "old_price": null,
-          "old_price_eur": null,
-          "discount_pct": null,
-          "source_type": "assortment"
-        }
-      ],
-      "best_price_store": "T-Market",
-      "best_price": 14.69,
-      "comparison_count": 1,
-      "product_id": "tmarket-паста-за-зъби-sensodyne-rep-prot-wh-75мл-75g",
-      "weight_grams": 75,
-      "weight_raw": "75мл",
-      "name": "Паста за зъби SENSODYNE Rep&Prot Wh 75мл",
-      "image": "https://tmarketonline.bg/cdn/img/products/49047/pasta-za-zabi-sensodyne-sensgum-75ml-63230a052f0a9.png?width=1920&height=1920&v=1777589962",
-      "category": "hygiene",
-      "emoji": "🧴",
-      "is_food": false,
-      "is_junk": false,
-      "is_healthy": false,
-      "is_high_protein": false,
-      "is_good_carb": true,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": true,
-      "avg_price": 11.86,
-      "lowest_price": 8.31,
-      "lowest_price_date": "2026-11-09",
-      "price_history": [
-        [
-          "2026-05-16",
-          9.76,
-          14.69,
-          34
-        ],
-        [
-          "2026-10-22",
-          14.69,
-          null,
-          null
-        ],
-        [
-          "2026-11-09",
-          8.31,
-          14.69,
-          43
-        ],
-        [
-          "2026-11-10",
-          14.69,
-          null,
-          null
-        ]
-      ],
-      "price_seen_count": 4,
-      "price_signal": "wait"
-    },
-    {
-      "store": "T-Market",
-      "address": null,
-      "new_price": 14.69,
-      "new_price_eur": 7.51,
-      "old_price": null,
-      "old_price_eur": null,
-      "discount_pct": null,
-      "valid_from": null,
-      "valid_until": null,
-      "price_per_kg": 195.87,
-      "price_per_kg_eur": 100.15,
-      "source_type": "assortment",
-      "available_stores": [
-        "T-Market"
-      ],
-      "store_prices": [
-        {
-          "store": "T-Market",
-          "price": 14.69,
-          "price_eur": 7.51,
-          "old_price": null,
-          "old_price_eur": null,
-          "discount_pct": null,
-          "source_type": "assortment"
-        }
-      ],
-      "best_price_store": "T-Market",
-      "best_price": 14.69,
-      "comparison_count": 1,
-      "product_id": "tmarket-паста-за-зъби-sensodyne-clinicwhite-75мл-75g",
-      "weight_grams": 75,
-      "weight_raw": "75мл",
-      "name": "Паста за зъби SENSODYNE ClinicWhite 75мл",
-      "image": "https://glovo.dhmedia.io/image/global-catalog-glovo/nv-global-catalog/xe/d9cadecf-87b7-48a9-879d-462c6cff2aac.png",
-      "category": "hygiene",
-      "emoji": "🧴",
-      "is_food": false,
-      "is_junk": false,
-      "is_healthy": false,
-      "is_high_protein": false,
-      "is_good_carb": true,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": true,
-      "avg_price": 14.69,
-      "lowest_price": 14.69,
-      "lowest_price_date": "2026-12-08",
-      "price_history": [
-        [
-          "2026-12-08",
-          14.69,
-          null,
-          null
-        ]
-      ],
-      "price_seen_count": 1,
-      "price_signal": "buy"
     },
     {
       "store": "T-Market",
@@ -79401,83 +79687,6 @@
       ],
       "price_seen_count": 1,
       "price_signal": "buy"
-    },
-    {
-      "store": "T-Market",
-      "address": null,
-      "new_price": 15.14,
-      "new_price_eur": 7.74,
-      "old_price": null,
-      "old_price_eur": null,
-      "discount_pct": null,
-      "valid_from": null,
-      "valid_until": null,
-      "price_per_kg": 21.63,
-      "price_per_kg_eur": 11.06,
-      "source_type": "assortment",
-      "available_stores": [
-        "T-Market"
-      ],
-      "store_prices": [
-        {
-          "store": "T-Market",
-          "price": 15.14,
-          "price_eur": 7.74,
-          "old_price": null,
-          "old_price_eur": null,
-          "discount_pct": null,
-          "source_type": "assortment"
-        }
-      ],
-      "best_price_store": "T-Market",
-      "best_price": 15.14,
-      "comparison_count": 1,
-      "product_id": "tmarket-ракия-пещерска-гроздова-40-700мл-700g",
-      "weight_grams": 700,
-      "weight_raw": "700мл",
-      "name": "Ракия ПЕЩЕРСКА гроздова 40% 700мл",
-      "image": "https://tmarketonline.bg/cdn/img/products/48132/rakia-peserska-grozdova-40--1-l-65aa660feae71.jpeg?width=1920&height=1920&v=1777589992",
-      "category": "drinks",
-      "emoji": "🍺",
-      "is_food": false,
-      "is_junk": false,
-      "is_healthy": false,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "avg_price": 13.53,
-      "lowest_price": 11.72,
-      "lowest_price_date": "2026-05-16",
-      "price_history": [
-        [
-          "2026-05-16",
-          11.72,
-          14.65,
-          20
-        ],
-        [
-          "2026-10-22",
-          15.14,
-          null,
-          null
-        ],
-        [
-          "2026-11-10",
-          12.11,
-          15.14,
-          20
-        ],
-        [
-          "2026-11-17",
-          15.14,
-          null,
-          null
-        ]
-      ],
-      "price_seen_count": 4,
-      "price_signal": "wait"
     },
     {
       "store": "Kaufland",
@@ -80571,83 +80780,6 @@
       "price_seen_count": 4,
       "price_signal": "normal",
       "image": "https://glovo.dhmedia.io/image/global-catalog-glovo/nv-global-catalog/xe/0f861f52-bb3e-4ef3-86f9-d7c32c6c9683.png"
-    },
-    {
-      "store": "T-Market",
-      "address": null,
-      "new_price": 17.45,
-      "new_price_eur": 8.92,
-      "old_price": null,
-      "old_price_eur": null,
-      "discount_pct": null,
-      "valid_from": null,
-      "valid_until": null,
-      "price_per_kg": 24.93,
-      "price_per_kg_eur": 12.75,
-      "source_type": "assortment",
-      "available_stores": [
-        "T-Market"
-      ],
-      "store_prices": [
-        {
-          "store": "T-Market",
-          "price": 17.45,
-          "price_eur": 8.92,
-          "old_price": null,
-          "old_price_eur": null,
-          "discount_pct": null,
-          "source_type": "assortment"
-        }
-      ],
-      "best_price_store": "T-Market",
-      "best_price": 17.45,
-      "comparison_count": 1,
-      "product_id": "tmarket-ракия-пещерска-отлежала-40-700-мл-700g",
-      "weight_grams": 700,
-      "weight_raw": "700 мл",
-      "name": "Ракия ПЕЩЕРСКА отлежала 40% 700 мл",
-      "image": "https://tmarketonline.bg/cdn/img/products/39539/rakia-peserska-otlezala-40--700-ml-65aa68d8885c1.jpeg?width=1920&height=1920&v=1777589994",
-      "category": "drinks",
-      "emoji": "🍺",
-      "is_food": false,
-      "is_junk": false,
-      "is_healthy": false,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "avg_price": 15.59,
-      "lowest_price": 13.5,
-      "lowest_price_date": "2026-05-16",
-      "price_history": [
-        [
-          "2026-05-16",
-          13.5,
-          16.88,
-          20
-        ],
-        [
-          "2026-10-22",
-          17.45,
-          null,
-          null
-        ],
-        [
-          "2026-11-10",
-          13.96,
-          17.45,
-          20
-        ],
-        [
-          "2026-11-17",
-          17.45,
-          null,
-          null
-        ]
-      ],
-      "price_seen_count": 4,
-      "price_signal": "wait"
     },
     {
       "store": "Kaufland",
