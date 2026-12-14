@@ -1,5 +1,5 @@
 const ALL_PRODUCTS_DATA = {
-  "generated_at": "2026-12-14T02:19:50.282345Z",
+  "generated_at": "2026-12-14T04:09:04.503601Z",
   "total_products": 63065,
   "products": [
     {
@@ -2428752,7 +2428752,7 @@ const ALL_PRODUCTS_DATA = {
       "avg_price": 32.99
     },
     {
-      "name": "Glenfiddich Шотландско уиски",
+      "name": "GLENFIDDICH Шотландско уиски",
       "store": "Kaufland",
       "emoji": "🍺",
       "category": "drinks",
@@ -2428770,7 +2428770,7 @@ const ALL_PRODUCTS_DATA = {
       "is_high_protein": false,
       "is_good_carb": false,
       "is_good_fat": false,
-      "image": "https://media.kaufland.com/images/PPIM/KMO/BG300_00057939_P.jpg",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/02100830_P-1?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-glenfiddich-шотландско-уиски-700g",
       "last_seen": "2026-12-14",
       "first_seen": "2026-04-20",
@@ -2428830,11 +2428830,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 21.47,
           "old_price": 61.32,
           "discount_pct": 32
+        },
+        {
+          "date": "2026-12-14",
+          "store": "Kaufland",
+          "price": 33.99,
+          "price_eur": 17.38,
+          "old_price": 46.18,
+          "discount_pct": 26
         }
       ],
       "lowest_price": 32.32,
       "lowest_price_date": "2026-11-16",
-      "avg_price": 46.75
+      "avg_price": 45.16
     },
     {
       "name": "Beluga Водка",
@@ -2548364,7 +2548372,7 @@ const ALL_PRODUCTS_DATA = {
       "is_high_protein": false,
       "is_good_carb": false,
       "is_good_fat": false,
-      "image": "https://kaufland.media.schwarz/is/image/schwarz/644_04703784_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/5201314996927_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-str8-мъжки-подаръчен-комплект-различни-видове",
       "last_seen": "2026-12-14",
       "first_seen": "2026-11-23",
@@ -2548384,11 +2548392,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 2.55,
           "old_price": 7.34,
           "discount_pct": 32
+        },
+        {
+          "date": "2026-12-14",
+          "store": "Kaufland",
+          "price": 9.99,
+          "price_eur": 5.11,
+          "old_price": 14.99,
+          "discount_pct": 33
         }
       ],
       "lowest_price": 4.99,
       "lowest_price_date": "2026-12-07",
-      "avg_price": 7.49
+      "avg_price": 8.32
     },
     {
       "name": "Шуменско Бира",
@@ -2591294,147 +2591310,6 @@ const ALL_PRODUCTS_DATA = {
       "avg_price": 1.89
     },
     {
-      "name": "Raffaello Бонбони кокос",
-      "store": "Kaufland",
-      "emoji": "🌾",
-      "category": "grain",
-      "weight_raw": "150 г",
-      "weight_grams": 150,
-      "shelf_life": "1-2г",
-      "is_food": true,
-      "is_healthy": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": true,
-      "health_score": 2,
-      "diet_tags": [],
-      "macros": null,
-      "is_junk": true,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "image": "https://kaufland.media.schwarz/is/image/schwarz/518_02700021_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
-      "product_id": "kaufland-raffaello-бонбони-кокос-150g",
-      "last_seen": "2026-12-14",
-      "first_seen": "2026-05-07",
-      "price_history": [
-        {
-          "date": "2026-05-07",
-          "store": "Kaufland",
-          "price": 6.24,
-          "price_eur": 3.19,
-          "old_price": 8.29,
-          "discount_pct": 25
-        },
-        {
-          "date": "2026-05-18",
-          "store": "Kaufland",
-          "price": 8.98,
-          "price_eur": 4.59,
-          "old_price": 11.99,
-          "discount_pct": 25
-        },
-        {
-          "date": "2026-06-05",
-          "store": "Kaufland",
-          "price": 5.65,
-          "price_eur": 2.89,
-          "old_price": 8.29,
-          "discount_pct": 32
-        },
-        {
-          "date": "2026-06-22",
-          "store": "Kaufland",
-          "price": 6.63,
-          "price_eur": 3.39,
-          "old_price": 8.29,
-          "discount_pct": 20
-        },
-        {
-          "date": "2026-07-06",
-          "store": "Kaufland",
-          "price": 8.98,
-          "price_eur": 4.59,
-          "old_price": 11.99,
-          "discount_pct": 25
-        },
-        {
-          "date": "2026-07-20",
-          "store": "Kaufland",
-          "price": 6.63,
-          "price_eur": 3.39,
-          "old_price": 8.29,
-          "discount_pct": 20
-        },
-        {
-          "date": "2026-08-03",
-          "store": "Kaufland",
-          "price": 8.98,
-          "price_eur": 4.59,
-          "old_price": 11.99,
-          "discount_pct": 25
-        },
-        {
-          "date": "2026-08-17",
-          "store": "Kaufland",
-          "price": 3.29,
-          "price_eur": 1.68,
-          "old_price": 4.24,
-          "discount_pct": 22
-        },
-        {
-          "date": "2026-10-05",
-          "store": "Kaufland",
-          "price": 4.59,
-          "price_eur": 2.35,
-          "old_price": 6.13,
-          "discount_pct": 25
-        },
-        {
-          "date": "2026-10-11",
-          "store": "Kaufland",
-          "price": 3.19,
-          "price_eur": 1.63,
-          "old_price": 4.24,
-          "discount_pct": 25
-        },
-        {
-          "date": "2026-11-02",
-          "store": "Kaufland",
-          "price": 4.59,
-          "price_eur": 2.35,
-          "old_price": 6.13,
-          "discount_pct": 25
-        },
-        {
-          "date": "2026-11-09",
-          "store": "Kaufland",
-          "price": 3.19,
-          "price_eur": 1.63,
-          "old_price": 4.24,
-          "discount_pct": 25
-        },
-        {
-          "date": "2026-11-23",
-          "store": "Kaufland",
-          "price": 4.59,
-          "price_eur": 2.35,
-          "old_price": 6.13,
-          "discount_pct": 25
-        },
-        {
-          "date": "2026-12-07",
-          "store": "Kaufland",
-          "price": 3.28,
-          "price_eur": 1.68,
-          "old_price": 4.24,
-          "discount_pct": 23
-        }
-      ],
-      "lowest_price": 3.19,
-      "lowest_price_date": "2026-10-11",
-      "avg_price": 5.63
-    },
-    {
       "name": "Red Bull Енергийна напитка",
       "store": "Kaufland",
       "emoji": "🍞",
@@ -2595111,115 +2594986,6 @@ const ALL_PRODUCTS_DATA = {
       "avg_price": 2.79
     },
     {
-      "name": "Брей! Лютеница различни видове",
-      "store": "Kaufland",
-      "emoji": "🛒",
-      "category": "other",
-      "weight_raw": "550 г",
-      "weight_grams": 550,
-      "shelf_life": null,
-      "is_food": false,
-      "is_healthy": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "health_score": null,
-      "diet_tags": [],
-      "macros": null,
-      "is_junk": false,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "image": "https://kaufland.media.schwarz/is/image/schwarz/4049726010142_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
-      "product_id": "kaufland-бреи-лютеница-различни-видове-550g",
-      "last_seen": "2026-12-14",
-      "first_seen": "2026-04-20",
-      "price_history": [
-        {
-          "date": "2026-04-20",
-          "store": "Kaufland",
-          "price": 5.98,
-          "price_eur": 3.06,
-          "old_price": 8.0,
-          "discount_pct": 25
-        },
-        {
-          "date": "2026-06-15",
-          "store": "Kaufland",
-          "price": 6.24,
-          "price_eur": 3.19,
-          "old_price": 8.0,
-          "discount_pct": 22
-        },
-        {
-          "date": "2026-07-13",
-          "store": "Kaufland",
-          "price": 5.85,
-          "price_eur": 2.99,
-          "old_price": 8.0,
-          "discount_pct": 27
-        },
-        {
-          "date": "2026-08-10",
-          "store": "Kaufland",
-          "price": 2.99,
-          "price_eur": 1.53,
-          "old_price": 4.09,
-          "discount_pct": 27
-        },
-        {
-          "date": "2026-08-17",
-          "store": "Kaufland",
-          "price": 1.89,
-          "price_eur": 0.97,
-          "old_price": 2.35,
-          "discount_pct": 20
-        },
-        {
-          "date": "2026-09-20",
-          "store": "Kaufland",
-          "price": 2.99,
-          "price_eur": 1.53,
-          "old_price": 4.09,
-          "discount_pct": 27
-        },
-        {
-          "date": "2026-10-05",
-          "store": "Kaufland",
-          "price": 1.78,
-          "price_eur": 0.91,
-          "old_price": 2.35,
-          "discount_pct": 24
-        },
-        {
-          "date": "2026-10-19",
-          "store": "Kaufland",
-          "price": 2.99,
-          "price_eur": 1.53,
-          "old_price": 4.09,
-          "discount_pct": 27
-        },
-        {
-          "date": "2026-11-23",
-          "store": "Kaufland",
-          "price": 1.89,
-          "price_eur": 0.97,
-          "old_price": 2.35,
-          "discount_pct": 20
-        },
-        {
-          "date": "2026-12-07",
-          "store": "Kaufland",
-          "price": 2.99,
-          "price_eur": 1.53,
-          "old_price": 4.09,
-          "discount_pct": 27
-        }
-      ],
-      "lowest_price": 1.78,
-      "lowest_price_date": "2026-10-05",
-      "avg_price": 3.56
-    },
-    {
       "name": "Ная Вафли различни видове",
       "store": "Kaufland",
       "emoji": "🌾",
@@ -2597468,67 +2597234,6 @@ const ALL_PRODUCTS_DATA = {
       "lowest_price": 5.29,
       "lowest_price_date": "2026-12-07",
       "avg_price": 5.29
-    },
-    {
-      "name": "Zlaten Rozhen Червено, Бяло вино или Розе различни сортове",
-      "store": "Kaufland",
-      "emoji": "🍺",
-      "category": "drinks",
-      "weight_raw": "0,75 л",
-      "weight_grams": 750,
-      "shelf_life": "малотраен",
-      "is_food": false,
-      "is_healthy": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "health_score": null,
-      "diet_tags": [],
-      "macros": null,
-      "is_junk": false,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "image": "https://kaufland.media.schwarz/is/image/schwarz/3800500041438_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
-      "product_id": "kaufland-zlaten-rozhen-червено-бяло-вино-или-розе-различни-сортове-750g",
-      "last_seen": "2026-12-14",
-      "first_seen": "2026-05-11",
-      "price_history": [
-        {
-          "date": "2026-05-11",
-          "store": "Kaufland",
-          "price": 19.99,
-          "price_eur": 10.22,
-          "old_price": 28.99,
-          "discount_pct": 31
-        },
-        {
-          "date": "2026-10-26",
-          "store": "Kaufland",
-          "price": 9.79,
-          "price_eur": 5.01,
-          "old_price": 14.82,
-          "discount_pct": 34
-        },
-        {
-          "date": "2026-11-23",
-          "store": "Kaufland",
-          "price": 10.99,
-          "price_eur": 5.62,
-          "old_price": 14.82,
-          "discount_pct": 26
-        },
-        {
-          "date": "2026-12-07",
-          "store": "Kaufland",
-          "price": 5.29,
-          "price_eur": 2.7,
-          "old_price": 7.39,
-          "discount_pct": 28
-        }
-      ],
-      "lowest_price": 5.29,
-      "lowest_price_date": "2026-12-07",
-      "avg_price": 11.51
     },
     {
       "name": "Ямболска гроздова 40% vol",
@@ -2606829,6 +2606534,341 @@ const ALL_PRODUCTS_DATA = {
       ],
       "price_signal": null,
       "_source": "pazarko"
+    },
+    {
+      "name": "Raffaello Бонбони кокос",
+      "store": "Kaufland",
+      "emoji": "🌾",
+      "category": "grain",
+      "weight_raw": "230 г",
+      "weight_grams": 230,
+      "shelf_life": "1-2г",
+      "is_food": true,
+      "is_healthy": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": true,
+      "health_score": 2,
+      "diet_tags": [],
+      "macros": null,
+      "is_junk": true,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/518_02701460_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "product_id": "kaufland-raffaello-бонбони-кокос-230g",
+      "last_seen": "2026-12-14",
+      "first_seen": "2026-05-07",
+      "price_history": [
+        {
+          "date": "2026-05-07",
+          "store": "Kaufland",
+          "price": 6.24,
+          "price_eur": 3.19,
+          "old_price": 8.29,
+          "discount_pct": 25
+        },
+        {
+          "date": "2026-05-18",
+          "store": "Kaufland",
+          "price": 8.98,
+          "price_eur": 4.59,
+          "old_price": 11.99,
+          "discount_pct": 25
+        },
+        {
+          "date": "2026-06-05",
+          "store": "Kaufland",
+          "price": 5.65,
+          "price_eur": 2.89,
+          "old_price": 8.29,
+          "discount_pct": 32
+        },
+        {
+          "date": "2026-06-22",
+          "store": "Kaufland",
+          "price": 6.63,
+          "price_eur": 3.39,
+          "old_price": 8.29,
+          "discount_pct": 20
+        },
+        {
+          "date": "2026-07-06",
+          "store": "Kaufland",
+          "price": 8.98,
+          "price_eur": 4.59,
+          "old_price": 11.99,
+          "discount_pct": 25
+        },
+        {
+          "date": "2026-07-20",
+          "store": "Kaufland",
+          "price": 6.63,
+          "price_eur": 3.39,
+          "old_price": 8.29,
+          "discount_pct": 20
+        },
+        {
+          "date": "2026-08-03",
+          "store": "Kaufland",
+          "price": 8.98,
+          "price_eur": 4.59,
+          "old_price": 11.99,
+          "discount_pct": 25
+        },
+        {
+          "date": "2026-08-17",
+          "store": "Kaufland",
+          "price": 3.29,
+          "price_eur": 1.68,
+          "old_price": 4.24,
+          "discount_pct": 22
+        },
+        {
+          "date": "2026-10-05",
+          "store": "Kaufland",
+          "price": 4.59,
+          "price_eur": 2.35,
+          "old_price": 6.13,
+          "discount_pct": 25
+        },
+        {
+          "date": "2026-10-11",
+          "store": "Kaufland",
+          "price": 3.19,
+          "price_eur": 1.63,
+          "old_price": 4.24,
+          "discount_pct": 25
+        },
+        {
+          "date": "2026-11-02",
+          "store": "Kaufland",
+          "price": 4.59,
+          "price_eur": 2.35,
+          "old_price": 6.13,
+          "discount_pct": 25
+        },
+        {
+          "date": "2026-11-09",
+          "store": "Kaufland",
+          "price": 3.19,
+          "price_eur": 1.63,
+          "old_price": 4.24,
+          "discount_pct": 25
+        },
+        {
+          "date": "2026-11-23",
+          "store": "Kaufland",
+          "price": 4.59,
+          "price_eur": 2.35,
+          "old_price": 6.13,
+          "discount_pct": 25
+        },
+        {
+          "date": "2026-12-07",
+          "store": "Kaufland",
+          "price": 3.28,
+          "price_eur": 1.68,
+          "old_price": 4.24,
+          "discount_pct": 23
+        },
+        {
+          "date": "2026-12-14",
+          "store": "Kaufland",
+          "price": 4.59,
+          "price_eur": 2.35,
+          "old_price": 6.13,
+          "discount_pct": 25
+        }
+      ],
+      "lowest_price": 3.19,
+      "lowest_price_date": "2026-10-11",
+      "avg_price": 5.56
+    },
+    {
+      "name": "Брей! Лютеница различни видове",
+      "store": "Kaufland",
+      "emoji": "🛒",
+      "category": "other",
+      "weight_raw": "300 г",
+      "weight_grams": 300,
+      "shelf_life": null,
+      "is_food": false,
+      "is_healthy": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "health_score": null,
+      "diet_tags": [],
+      "macros": null,
+      "is_junk": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/4049726001379_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "product_id": "kaufland-бреи-лютеница-различни-видове-300g",
+      "last_seen": "2026-12-14",
+      "first_seen": "2026-04-20",
+      "price_history": [
+        {
+          "date": "2026-04-20",
+          "store": "Kaufland",
+          "price": 5.98,
+          "price_eur": 3.06,
+          "old_price": 8.0,
+          "discount_pct": 25
+        },
+        {
+          "date": "2026-06-15",
+          "store": "Kaufland",
+          "price": 6.24,
+          "price_eur": 3.19,
+          "old_price": 8.0,
+          "discount_pct": 22
+        },
+        {
+          "date": "2026-07-13",
+          "store": "Kaufland",
+          "price": 5.85,
+          "price_eur": 2.99,
+          "old_price": 8.0,
+          "discount_pct": 27
+        },
+        {
+          "date": "2026-08-10",
+          "store": "Kaufland",
+          "price": 2.99,
+          "price_eur": 1.53,
+          "old_price": 4.09,
+          "discount_pct": 27
+        },
+        {
+          "date": "2026-08-17",
+          "store": "Kaufland",
+          "price": 1.89,
+          "price_eur": 0.97,
+          "old_price": 2.35,
+          "discount_pct": 20
+        },
+        {
+          "date": "2026-09-20",
+          "store": "Kaufland",
+          "price": 2.99,
+          "price_eur": 1.53,
+          "old_price": 4.09,
+          "discount_pct": 27
+        },
+        {
+          "date": "2026-10-05",
+          "store": "Kaufland",
+          "price": 1.78,
+          "price_eur": 0.91,
+          "old_price": 2.35,
+          "discount_pct": 24
+        },
+        {
+          "date": "2026-10-19",
+          "store": "Kaufland",
+          "price": 2.99,
+          "price_eur": 1.53,
+          "old_price": 4.09,
+          "discount_pct": 27
+        },
+        {
+          "date": "2026-11-23",
+          "store": "Kaufland",
+          "price": 1.89,
+          "price_eur": 0.97,
+          "old_price": 2.35,
+          "discount_pct": 20
+        },
+        {
+          "date": "2026-12-07",
+          "store": "Kaufland",
+          "price": 2.99,
+          "price_eur": 1.53,
+          "old_price": 4.09,
+          "discount_pct": 27
+        },
+        {
+          "date": "2026-12-14",
+          "store": "Kaufland",
+          "price": 1.89,
+          "price_eur": 0.97,
+          "old_price": 2.35,
+          "discount_pct": 20
+        }
+      ],
+      "lowest_price": 1.78,
+      "lowest_price_date": "2026-10-05",
+      "avg_price": 3.41
+    },
+    {
+      "name": "Zlaten Rozhen Червено, Бяло вино или Розе различни сортове",
+      "store": "Kaufland",
+      "emoji": "🍺",
+      "category": "drinks",
+      "weight_raw": "3 л",
+      "weight_grams": 3000,
+      "shelf_life": "малотраен",
+      "is_food": false,
+      "is_healthy": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "health_score": null,
+      "diet_tags": [],
+      "macros": null,
+      "is_junk": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/00093963_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "product_id": "kaufland-zlaten-rozhen-червено-бяло-вино-или-розе-различни-сортове-3000g",
+      "last_seen": "2026-12-14",
+      "first_seen": "2026-05-11",
+      "price_history": [
+        {
+          "date": "2026-05-11",
+          "store": "Kaufland",
+          "price": 19.99,
+          "price_eur": 10.22,
+          "old_price": 28.99,
+          "discount_pct": 31
+        },
+        {
+          "date": "2026-10-26",
+          "store": "Kaufland",
+          "price": 9.79,
+          "price_eur": 5.01,
+          "old_price": 14.82,
+          "discount_pct": 34
+        },
+        {
+          "date": "2026-11-23",
+          "store": "Kaufland",
+          "price": 10.99,
+          "price_eur": 5.62,
+          "old_price": 14.82,
+          "discount_pct": 26
+        },
+        {
+          "date": "2026-12-07",
+          "store": "Kaufland",
+          "price": 5.29,
+          "price_eur": 2.7,
+          "old_price": 7.39,
+          "discount_pct": 28
+        },
+        {
+          "date": "2026-12-14",
+          "store": "Kaufland",
+          "price": 10.99,
+          "price_eur": 5.62,
+          "old_price": 14.82,
+          "discount_pct": 26
+        }
+      ],
+      "lowest_price": 5.29,
+      "lowest_price_date": "2026-12-07",
+      "avg_price": 11.41
     }
   ]
 };
