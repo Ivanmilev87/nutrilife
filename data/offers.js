@@ -1,5 +1,5 @@
 const OFFERS_DATA = {
-  "generated_at": "2026-12-15T03:15:31.353519Z",
+  "generated_at": "2026-12-15T06:15:28.252439Z",
   "store_last_scraped": {
     "Billa": "2026-12-12",
     "Dar": "2026-12-12",
@@ -9,10 +9,10 @@ const OFFERS_DATA = {
     "T-Market": "2026-12-15"
   },
   "unavailable_stores": [],
-  "content_hash": "03bbe538e5c468b11ac2465cbb2ae36d",
-  "total_offers": 4311,
-  "promo_offers": 1616,
-  "assortment_offers": 2695,
+  "content_hash": "4575d9770e0c67d14f4cbaaf1cb70735",
+  "total_offers": 4298,
+  "promo_offers": 1625,
+  "assortment_offers": 2673,
   "stores": [
     "Billa",
     "Dar",
@@ -1454,70 +1454,6 @@ const OFFERS_DATA = {
       "price_signal": "good"
     },
     {
-      "store": "T-Market",
-      "address": null,
-      "new_price": 16.59,
-      "new_price_eur": 8.48,
-      "old_price": null,
-      "old_price_eur": null,
-      "discount_pct": null,
-      "valid_from": null,
-      "valid_until": null,
-      "price_per_kg": 16.59,
-      "price_per_kg_eur": 8.48,
-      "source_type": "assortment",
-      "available_stores": [
-        "T-Market"
-      ],
-      "store_prices": [
-        {
-          "store": "T-Market",
-          "price": 16.59,
-          "price_eur": 8.48,
-          "old_price": null,
-          "old_price_eur": null,
-          "discount_pct": null,
-          "source_type": "assortment"
-        }
-      ],
-      "best_price_store": "T-Market",
-      "best_price": 16.59,
-      "comparison_count": 1,
-      "product_id": "tmarket-пъстърва-с-глава-кг",
-      "name": "Пъстърва с глава кг",
-      "image": "https://media.kaufland.com/images/PPIM/KMO/BG300_00105244_P.jpg",
-      "category": "protein",
-      "emoji": "🍗",
-      "health_score": 10,
-      "is_food": true,
-      "is_junk": false,
-      "is_healthy": true,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "macros": {
-        "kcal": 119,
-        "p": 20,
-        "f": 3.5,
-        "c": 0
-      },
-      "avg_price": 16.59,
-      "lowest_price": 16.59,
-      "lowest_price_date": "2026-12-08",
-      "price_history": [
-        [
-          "2026-12-08",
-          16.59,
-          null,
-          null
-        ]
-      ],
-      "price_seen_count": 1,
-      "price_signal": "buy"
-    },
-    {
       "store": "Kaufland",
       "address": null,
       "new_price": 16.99,
@@ -2165,6 +2101,180 @@ const OFFERS_DATA = {
         ]
       ],
       "price_seen_count": 1,
+      "price_signal": "buy"
+    },
+    {
+      "store": "T-Market",
+      "address": null,
+      "new_price": 1.08,
+      "new_price_eur": 0.55,
+      "old_price": 1.96,
+      "old_price_eur": 1.0,
+      "discount_pct": 45,
+      "valid_from": "2026-12-15",
+      "valid_until": "2026-12-21",
+      "price_per_kg": null,
+      "price_per_kg_eur": null,
+      "source_type": "promo",
+      "available_stores": [
+        "T-Market"
+      ],
+      "store_prices": [
+        {
+          "store": "T-Market",
+          "price": 1.08,
+          "price_eur": 0.55,
+          "old_price": 1.96,
+          "old_price_eur": 1.0,
+          "discount_pct": 45,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "T-Market",
+      "best_price": 1.08,
+      "comparison_count": 1,
+      "product_id": "tmarket-баничка-спанак-и-сирене-тт-бр",
+      "name": "Баничка спанак и сирене ТТ бр",
+      "image": "https://pazarko.bg/api/brochure-images/TMarketBrochure_баничка_пура_със_сирене_бр.jpg",
+      "category": "dairy",
+      "emoji": "🥛",
+      "health_score": 9,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": true,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "diet_tags": [
+        "keto",
+        "mediterranean",
+        "vegetarian"
+      ],
+      "macros": {
+        "kcal": 264,
+        "p": 14,
+        "f": 22,
+        "c": 2
+      },
+      "avg_price": 1.48,
+      "lowest_price": 0.98,
+      "lowest_price_date": "2026-10-22",
+      "price_history": [
+        [
+          "2026-05-16",
+          1.9,
+          null,
+          null
+        ],
+        [
+          "2026-10-22",
+          0.98,
+          1.96,
+          50
+        ],
+        [
+          "2026-11-09",
+          1.96,
+          null,
+          null
+        ],
+        [
+          "2026-12-07",
+          0.98,
+          1.96,
+          50
+        ],
+        [
+          "2026-12-08",
+          1.96,
+          null,
+          null
+        ],
+        [
+          "2026-12-15",
+          1.08,
+          1.96,
+          45
+        ]
+      ],
+      "price_seen_count": 6,
+      "price_signal": "good"
+    },
+    {
+      "store": "T-Market",
+      "address": null,
+      "new_price": 1.35,
+      "new_price_eur": 0.69,
+      "old_price": 2.44,
+      "old_price_eur": 1.25,
+      "discount_pct": 45,
+      "valid_from": "2026-12-15",
+      "valid_until": "2026-12-21",
+      "price_per_kg": 3.38,
+      "price_per_kg_eur": 1.73,
+      "source_type": "promo",
+      "available_stores": [
+        "T-Market"
+      ],
+      "store_prices": [
+        {
+          "store": "T-Market",
+          "price": 1.35,
+          "price_eur": 0.69,
+          "old_price": 2.44,
+          "old_price_eur": 1.25,
+          "discount_pct": 45,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "T-Market",
+      "best_price": 1.35,
+      "comparison_count": 1,
+      "product_id": "tmarket-домати-с-босилек-нарязани-well-done-400г-400g",
+      "weight_grams": 400,
+      "weight_raw": "400г",
+      "name": "Домати с босилек нарязани WELL DONE 400г",
+      "image": "https://tmarketonline.bg/cdn/img/products/54812/domati-well-done-narazani-beleni-s-bosilek-400-g-670bb0d3e66ba.png?width=600&height=600&v=1777590004",
+      "category": "vegetable",
+      "emoji": "🥦",
+      "health_score": 9,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": true,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "diet_tags": [
+        "budget"
+      ],
+      "macros": {
+        "kcal": 18,
+        "p": 0.9,
+        "f": 0.2,
+        "c": 3.9
+      },
+      "avg_price": 1.9,
+      "lowest_price": 1.35,
+      "lowest_price_date": "2026-12-15",
+      "price_history": [
+        [
+          "2026-10-22",
+          2.44,
+          null,
+          null
+        ],
+        [
+          "2026-12-15",
+          1.35,
+          2.44,
+          45
+        ]
+      ],
+      "price_seen_count": 2,
       "price_signal": "buy"
     },
     {
@@ -3314,99 +3424,6 @@ const OFFERS_DATA = {
       ],
       "price_seen_count": 2,
       "price_signal": "normal"
-    },
-    {
-      "store": "T-Market",
-      "address": null,
-      "new_price": 1.96,
-      "new_price_eur": 1.0,
-      "old_price": null,
-      "old_price_eur": null,
-      "discount_pct": null,
-      "valid_from": null,
-      "valid_until": null,
-      "price_per_kg": null,
-      "price_per_kg_eur": null,
-      "source_type": "assortment",
-      "available_stores": [
-        "T-Market"
-      ],
-      "store_prices": [
-        {
-          "store": "T-Market",
-          "price": 1.96,
-          "price_eur": 1.0,
-          "old_price": null,
-          "old_price_eur": null,
-          "discount_pct": null,
-          "source_type": "assortment"
-        }
-      ],
-      "best_price_store": "T-Market",
-      "best_price": 1.96,
-      "comparison_count": 1,
-      "product_id": "tmarket-баничка-спанак-и-сирене-тт-бр",
-      "name": "Баничка спанак и сирене ТТ бр",
-      "image": "https://pazarko.bg/api/brochure-images/TMarketBrochure_баничка_пура_със_сирене_бр.jpg",
-      "category": "dairy",
-      "emoji": "🥛",
-      "health_score": 9,
-      "is_food": true,
-      "is_junk": false,
-      "is_healthy": true,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "diet_tags": [
-        "keto",
-        "mediterranean",
-        "vegetarian"
-      ],
-      "macros": {
-        "kcal": 264,
-        "p": 14,
-        "f": 22,
-        "c": 2
-      },
-      "avg_price": 1.56,
-      "lowest_price": 0.98,
-      "lowest_price_date": "2026-10-22",
-      "price_history": [
-        [
-          "2026-05-16",
-          1.9,
-          null,
-          null
-        ],
-        [
-          "2026-10-22",
-          0.98,
-          1.96,
-          50
-        ],
-        [
-          "2026-11-09",
-          1.96,
-          null,
-          null
-        ],
-        [
-          "2026-12-07",
-          0.98,
-          1.96,
-          50
-        ],
-        [
-          "2026-12-08",
-          1.96,
-          null,
-          null
-        ]
-      ],
-      "price_seen_count": 5,
-      "price_signal": "wait"
     },
     {
       "store": "Kaufland",
@@ -5030,75 +5047,6 @@ const OFFERS_DATA = {
     {
       "store": "T-Market",
       "address": null,
-      "new_price": 2.44,
-      "new_price_eur": 1.25,
-      "old_price": null,
-      "old_price_eur": null,
-      "discount_pct": null,
-      "valid_from": null,
-      "valid_until": null,
-      "price_per_kg": 6.1,
-      "price_per_kg_eur": 3.12,
-      "source_type": "assortment",
-      "available_stores": [
-        "T-Market"
-      ],
-      "store_prices": [
-        {
-          "store": "T-Market",
-          "price": 2.44,
-          "price_eur": 1.25,
-          "old_price": null,
-          "old_price_eur": null,
-          "discount_pct": null,
-          "source_type": "assortment"
-        }
-      ],
-      "best_price_store": "T-Market",
-      "best_price": 2.44,
-      "comparison_count": 1,
-      "product_id": "tmarket-домати-с-босилек-нарязани-well-done-400г-400g",
-      "weight_grams": 400,
-      "weight_raw": "400г",
-      "name": "Домати с босилек нарязани WELL DONE 400г",
-      "image": "https://tmarketonline.bg/cdn/img/products/54812/domati-well-done-narazani-beleni-s-bosilek-400-g-670bb0d3e66ba.png?width=600&height=600&v=1777590004",
-      "category": "vegetable",
-      "emoji": "🥦",
-      "health_score": 9,
-      "is_food": true,
-      "is_junk": false,
-      "is_healthy": true,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "diet_tags": [
-        "budget"
-      ],
-      "macros": {
-        "kcal": 18,
-        "p": 0.9,
-        "f": 0.2,
-        "c": 3.9
-      },
-      "avg_price": 2.44,
-      "lowest_price": 2.44,
-      "lowest_price_date": "2026-10-22",
-      "price_history": [
-        [
-          "2026-10-22",
-          2.44,
-          null,
-          null
-        ]
-      ],
-      "price_seen_count": 1,
-      "price_signal": "buy"
-    },
-    {
-      "store": "T-Market",
-      "address": null,
       "new_price": 2.48,
       "new_price_eur": 1.27,
       "old_price": null,
@@ -5362,76 +5310,6 @@ const OFFERS_DATA = {
         [
           "2026-05-16",
           2.48,
-          null,
-          null
-        ]
-      ],
-      "price_seen_count": 1,
-      "price_signal": "buy"
-    },
-    {
-      "store": "T-Market",
-      "address": null,
-      "new_price": 2.54,
-      "new_price_eur": 1.3,
-      "old_price": null,
-      "old_price_eur": null,
-      "discount_pct": null,
-      "valid_from": null,
-      "valid_until": null,
-      "price_per_kg": 13.37,
-      "price_per_kg_eur": 6.84,
-      "source_type": "assortment",
-      "available_stores": [
-        "T-Market"
-      ],
-      "store_prices": [
-        {
-          "store": "T-Market",
-          "price": 2.54,
-          "price_eur": 1.3,
-          "old_price": null,
-          "old_price_eur": null,
-          "discount_pct": null,
-          "source_type": "assortment"
-        }
-      ],
-      "best_price_store": "T-Market",
-      "best_price": 2.54,
-      "comparison_count": 1,
-      "product_id": "tmarket-пюре-bebivita-тиква-пилешко-ябълка-190г-190g",
-      "weight_grams": 190,
-      "weight_raw": "190г",
-      "name": "Пюре BEBIVITA тиква,пилешко,ябълка 190г",
-      "image": "https://api.bulmag.org/thumbnails/d83a7ca024490cabdc58e4b36d3e7350.jpeg",
-      "category": "protein",
-      "emoji": "🍗",
-      "health_score": 9,
-      "is_food": true,
-      "is_junk": false,
-      "is_healthy": true,
-      "is_high_protein": true,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "diet_tags": [
-        "high_protein",
-        "keto"
-      ],
-      "macros": {
-        "kcal": 165,
-        "p": 31,
-        "f": 3.6,
-        "c": 0
-      },
-      "avg_price": 2.54,
-      "lowest_price": 2.54,
-      "lowest_price_date": "2026-05-16",
-      "price_history": [
-        [
-          "2026-05-16",
-          2.54,
           null,
           null
         ]
@@ -8702,156 +8580,6 @@ const OFFERS_DATA = {
       "price_signal": "normal"
     },
     {
-      "store": "T-Market",
-      "address": null,
-      "new_price": 7.02,
-      "new_price_eur": 3.59,
-      "old_price": 9.0,
-      "old_price_eur": 4.6,
-      "discount_pct": 22,
-      "valid_from": "2026-12-08",
-      "valid_until": "2026-12-14",
-      "price_per_kg": 7.02,
-      "price_per_kg_eur": 3.59,
-      "source_type": "promo",
-      "available_stores": [
-        "T-Market"
-      ],
-      "store_prices": [
-        {
-          "store": "T-Market",
-          "price": 7.02,
-          "price_eur": 3.59,
-          "old_price": 9.0,
-          "old_price_eur": 4.6,
-          "discount_pct": 22,
-          "source_type": "promo"
-        }
-      ],
-      "best_price_store": "T-Market",
-      "best_price": 7.02,
-      "comparison_count": 1,
-      "product_id": "tmarket-пиле-лудогорско-кг",
-      "name": "*Пиле ЛУДОГОРСКО кг",
-      "image": "images/foods/chicken.svg",
-      "category": "protein",
-      "emoji": "🍗",
-      "health_score": 9,
-      "is_food": true,
-      "is_junk": false,
-      "is_healthy": true,
-      "is_high_protein": true,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "diet_tags": [
-        "high_protein",
-        "keto",
-        "budget"
-      ],
-      "macros": {
-        "kcal": 165,
-        "p": 31,
-        "f": 3.6,
-        "c": 0
-      },
-      "avg_price": 8.01,
-      "lowest_price": 7.02,
-      "lowest_price_date": "2026-12-08",
-      "price_history": [
-        [
-          "2026-05-16",
-          9.0,
-          null,
-          null
-        ],
-        [
-          "2026-12-08",
-          7.02,
-          9.0,
-          22
-        ]
-      ],
-      "price_seen_count": 2,
-      "price_signal": "buy"
-    },
-    {
-      "store": "T-Market",
-      "address": null,
-      "new_price": 7.02,
-      "new_price_eur": 3.59,
-      "old_price": 9.0,
-      "old_price_eur": 4.6,
-      "discount_pct": 22,
-      "valid_from": "2026-12-08",
-      "valid_until": "2026-12-14",
-      "price_per_kg": 7.02,
-      "price_per_kg_eur": 3.59,
-      "source_type": "promo",
-      "available_stores": [
-        "T-Market"
-      ],
-      "store_prices": [
-        {
-          "store": "T-Market",
-          "price": 7.02,
-          "price_eur": 3.59,
-          "old_price": 9.0,
-          "old_price_eur": 4.6,
-          "discount_pct": 22,
-          "source_type": "promo"
-        }
-      ],
-      "best_price_store": "T-Market",
-      "best_price": 7.02,
-      "comparison_count": 1,
-      "product_id": "tmarket-пиле-лудогорско-каш-кг",
-      "name": "Пиле Лудогорско, каш.,кг",
-      "image": "https://kaufland.media.schwarz/is/image/schwarz/2810210000000_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
-      "category": "protein",
-      "emoji": "🍗",
-      "health_score": 9,
-      "is_food": true,
-      "is_junk": false,
-      "is_healthy": true,
-      "is_high_protein": true,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "diet_tags": [
-        "high_protein",
-        "keto",
-        "budget"
-      ],
-      "macros": {
-        "kcal": 165,
-        "p": 31,
-        "f": 3.6,
-        "c": 0
-      },
-      "avg_price": 8.01,
-      "lowest_price": 7.02,
-      "lowest_price_date": "2026-12-08",
-      "price_history": [
-        [
-          "2026-05-16",
-          9.0,
-          null,
-          null
-        ],
-        [
-          "2026-12-08",
-          7.02,
-          9.0,
-          22
-        ]
-      ],
-      "price_seen_count": 2,
-      "price_signal": "buy"
-    },
-    {
       "store": "Kaufland",
       "address": null,
       "new_price": 7.69,
@@ -9304,6 +9032,166 @@ const OFFERS_DATA = {
       "price_signal": "buy"
     },
     {
+      "store": "T-Market",
+      "address": null,
+      "new_price": 9.0,
+      "new_price_eur": 4.6,
+      "old_price": null,
+      "old_price_eur": null,
+      "discount_pct": null,
+      "valid_from": null,
+      "valid_until": null,
+      "price_per_kg": 9.0,
+      "price_per_kg_eur": 4.6,
+      "source_type": "assortment",
+      "available_stores": [
+        "T-Market"
+      ],
+      "store_prices": [
+        {
+          "store": "T-Market",
+          "price": 9.0,
+          "price_eur": 4.6,
+          "old_price": null,
+          "old_price_eur": null,
+          "discount_pct": null,
+          "source_type": "assortment"
+        }
+      ],
+      "best_price_store": "T-Market",
+      "best_price": 9.0,
+      "comparison_count": 1,
+      "product_id": "tmarket-пиле-лудогорско-кг",
+      "name": "*Пиле ЛУДОГОРСКО кг",
+      "image": "images/foods/chicken.svg",
+      "category": "protein",
+      "emoji": "🍗",
+      "health_score": 9,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": true,
+      "is_high_protein": true,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "diet_tags": [
+        "high_protein",
+        "keto"
+      ],
+      "macros": {
+        "kcal": 165,
+        "p": 31,
+        "f": 3.6,
+        "c": 0
+      },
+      "avg_price": 8.34,
+      "lowest_price": 7.02,
+      "lowest_price_date": "2026-12-08",
+      "price_history": [
+        [
+          "2026-05-16",
+          9.0,
+          null,
+          null
+        ],
+        [
+          "2026-12-08",
+          7.02,
+          9.0,
+          22
+        ],
+        [
+          "2026-12-15",
+          9.0,
+          null,
+          null
+        ]
+      ],
+      "price_seen_count": 3,
+      "price_signal": "normal"
+    },
+    {
+      "store": "T-Market",
+      "address": null,
+      "new_price": 9.0,
+      "new_price_eur": 4.6,
+      "old_price": null,
+      "old_price_eur": null,
+      "discount_pct": null,
+      "valid_from": null,
+      "valid_until": null,
+      "price_per_kg": 9.0,
+      "price_per_kg_eur": 4.6,
+      "source_type": "assortment",
+      "available_stores": [
+        "T-Market"
+      ],
+      "store_prices": [
+        {
+          "store": "T-Market",
+          "price": 9.0,
+          "price_eur": 4.6,
+          "old_price": null,
+          "old_price_eur": null,
+          "discount_pct": null,
+          "source_type": "assortment"
+        }
+      ],
+      "best_price_store": "T-Market",
+      "best_price": 9.0,
+      "comparison_count": 1,
+      "product_id": "tmarket-пиле-лудогорско-каш-кг",
+      "name": "Пиле Лудогорско, каш.,кг",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/2810210000000_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "protein",
+      "emoji": "🍗",
+      "health_score": 9,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": true,
+      "is_high_protein": true,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "diet_tags": [
+        "high_protein",
+        "keto"
+      ],
+      "macros": {
+        "kcal": 165,
+        "p": 31,
+        "f": 3.6,
+        "c": 0
+      },
+      "avg_price": 8.34,
+      "lowest_price": 7.02,
+      "lowest_price_date": "2026-12-08",
+      "price_history": [
+        [
+          "2026-05-16",
+          9.0,
+          null,
+          null
+        ],
+        [
+          "2026-12-08",
+          7.02,
+          9.0,
+          22
+        ],
+        [
+          "2026-12-15",
+          9.0,
+          null,
+          null
+        ]
+      ],
+      "price_seen_count": 3,
+      "price_signal": "normal"
+    },
+    {
       "store": "Kaufland",
       "address": null,
       "new_price": 11.49,
@@ -9399,32 +9287,32 @@ const OFFERS_DATA = {
     {
       "store": "T-Market",
       "address": null,
-      "new_price": 12.28,
-      "new_price_eur": 6.28,
-      "old_price": null,
-      "old_price_eur": null,
-      "discount_pct": null,
-      "valid_from": null,
-      "valid_until": null,
+      "new_price": 11.72,
+      "new_price_eur": 5.99,
+      "old_price": 12.28,
+      "old_price_eur": 6.28,
+      "discount_pct": 5,
+      "valid_from": "2026-12-15",
+      "valid_until": "2026-12-21",
       "price_per_kg": null,
       "price_per_kg_eur": null,
-      "source_type": "assortment",
+      "source_type": "promo",
       "available_stores": [
         "T-Market"
       ],
       "store_prices": [
         {
           "store": "T-Market",
-          "price": 12.28,
-          "price_eur": 6.28,
-          "old_price": null,
-          "old_price_eur": null,
-          "discount_pct": null,
-          "source_type": "assortment"
+          "price": 11.72,
+          "price_eur": 5.99,
+          "old_price": 12.28,
+          "old_price_eur": 6.28,
+          "discount_pct": 5,
+          "source_type": "promo"
         }
       ],
       "best_price_store": "T-Market",
-      "best_price": 12.28,
+      "best_price": 11.72,
       "comparison_count": 1,
       "product_id": "tmarket-св-врат-с-кост-биляна-мес-наряз-мап",
       "name": "Св.врат с кост Биляна мес наряз.МАП",
@@ -9446,7 +9334,7 @@ const OFFERS_DATA = {
         "f": 1.2,
         "c": 19
       },
-      "avg_price": 11.85,
+      "avg_price": 11.83,
       "lowest_price": 11.13,
       "lowest_price_date": "2026-10-22",
       "price_history": [
@@ -9473,9 +9361,15 @@ const OFFERS_DATA = {
           12.28,
           null,
           null
+        ],
+        [
+          "2026-12-15",
+          11.72,
+          12.28,
+          5
         ]
       ],
-      "price_seen_count": 4,
+      "price_seen_count": 5,
       "price_signal": "normal"
     },
     {
@@ -9736,6 +9630,74 @@ const OFFERS_DATA = {
         ]
       ],
       "price_seen_count": 5,
+      "price_signal": "buy"
+    },
+    {
+      "store": "T-Market",
+      "address": null,
+      "new_price": 17.0,
+      "new_price_eur": 8.69,
+      "old_price": null,
+      "old_price_eur": null,
+      "discount_pct": null,
+      "valid_from": null,
+      "valid_until": null,
+      "price_per_kg": null,
+      "price_per_kg_eur": null,
+      "source_type": "assortment",
+      "available_stores": [
+        "T-Market"
+      ],
+      "store_prices": [
+        {
+          "store": "T-Market",
+          "price": 17.0,
+          "price_eur": 8.69,
+          "old_price": null,
+          "old_price_eur": null,
+          "discount_pct": null,
+          "source_type": "assortment"
+        }
+      ],
+      "best_price_store": "T-Market",
+      "best_price": 17.0,
+      "comparison_count": 1,
+      "product_id": "tmarket-пилешко-филе-нас-кг-пр-българия",
+      "name": "Пилешко филе нас.кг пр. България",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/256_2020925272_1_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "protein",
+      "emoji": "🍗",
+      "health_score": 9,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": true,
+      "is_high_protein": true,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "diet_tags": [
+        "high_protein",
+        "keto"
+      ],
+      "macros": {
+        "kcal": 165,
+        "p": 31,
+        "f": 3.6,
+        "c": 0
+      },
+      "avg_price": 17.0,
+      "lowest_price": 17.0,
+      "lowest_price_date": "2026-12-15",
+      "price_history": [
+        [
+          "2026-12-15",
+          17.0,
+          null,
+          null
+        ]
+      ],
+      "price_seen_count": 1,
       "price_signal": "buy"
     },
     {
@@ -10085,32 +10047,32 @@ const OFFERS_DATA = {
     {
       "store": "T-Market",
       "address": null,
-      "new_price": 0.68,
-      "new_price_eur": 0.35,
-      "old_price": 0.9,
-      "old_price_eur": 0.46,
-      "discount_pct": 24,
-      "valid_from": "2026-12-08",
-      "valid_until": "2026-12-14",
-      "price_per_kg": 11.33,
-      "price_per_kg_eur": 5.79,
-      "source_type": "promo",
+      "new_price": 0.9,
+      "new_price_eur": 0.46,
+      "old_price": null,
+      "old_price_eur": null,
+      "discount_pct": null,
+      "valid_from": null,
+      "valid_until": null,
+      "price_per_kg": 15.0,
+      "price_per_kg_eur": 7.67,
+      "source_type": "assortment",
       "available_stores": [
         "T-Market"
       ],
       "store_prices": [
         {
           "store": "T-Market",
-          "price": 0.68,
-          "price_eur": 0.35,
-          "old_price": 0.9,
-          "old_price_eur": 0.46,
-          "discount_pct": 24,
-          "source_type": "promo"
+          "price": 0.9,
+          "price_eur": 0.46,
+          "old_price": null,
+          "old_price_eur": null,
+          "discount_pct": null,
+          "source_type": "assortment"
         }
       ],
       "best_price_store": "T-Market",
-      "best_price": 0.68,
+      "best_price": 0.9,
       "comparison_count": 1,
       "product_id": "tmarket-кроасан-well-done-ван-череша-60г-60g",
       "weight_grams": 60,
@@ -10134,7 +10096,7 @@ const OFFERS_DATA = {
         "f": 0.3,
         "c": 16
       },
-      "avg_price": 0.79,
+      "avg_price": 0.81,
       "lowest_price": 0.68,
       "lowest_price_date": "2026-11-09",
       "price_history": [
@@ -10161,10 +10123,16 @@ const OFFERS_DATA = {
           0.68,
           0.9,
           24
+        ],
+        [
+          "2026-12-15",
+          0.9,
+          null,
+          null
         ]
       ],
-      "price_seen_count": 4,
-      "price_signal": "buy"
+      "price_seen_count": 5,
+      "price_signal": "wait"
     },
     {
       "store": "Kaufland",
@@ -11170,117 +11138,6 @@ const OFFERS_DATA = {
     {
       "store": "T-Market",
       "address": null,
-      "new_price": 3.89,
-      "new_price_eur": 1.99,
-      "old_price": 6.12,
-      "old_price_eur": 3.13,
-      "discount_pct": 36,
-      "valid_from": "2026-12-08",
-      "valid_until": "2026-12-14",
-      "price_per_kg": 5.19,
-      "price_per_kg_eur": 2.65,
-      "source_type": "promo",
-      "available_stores": [
-        "T-Market"
-      ],
-      "store_prices": [
-        {
-          "store": "T-Market",
-          "price": 3.89,
-          "price_eur": 1.99,
-          "old_price": 6.12,
-          "old_price_eur": 3.13,
-          "discount_pct": 36,
-          "source_type": "promo"
-        }
-      ],
-      "best_price_store": "T-Market",
-      "best_price": 3.89,
-      "comparison_count": 1,
-      "product_id": "tmarket-колбас-колбасо-телешки-750гр-750g",
-      "weight_grams": 750,
-      "weight_raw": "750гр",
-      "name": "Колбас КОЛБАСО телешки 750гр",
-      "image": "https://kaufland.media.schwarz/is/image/schwarz/3800837414035_BG_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
-      "category": "protein",
-      "emoji": "🍗",
-      "health_score": 8,
-      "is_food": true,
-      "is_junk": false,
-      "is_healthy": true,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "diet_tags": [
-        "budget"
-      ],
-      "macros": {
-        "kcal": 172,
-        "p": 24,
-        "f": 8,
-        "c": 0
-      },
-      "avg_price": 5.03,
-      "lowest_price": 3.89,
-      "lowest_price_date": "2026-11-17",
-      "price_history": [
-        [
-          "2026-10-22",
-          4.5,
-          5.98,
-          25
-        ],
-        [
-          "2026-11-09",
-          5.98,
-          null,
-          null
-        ],
-        [
-          "2026-11-10",
-          6.12,
-          null,
-          null
-        ],
-        [
-          "2026-11-17",
-          3.89,
-          6.12,
-          36
-        ],
-        [
-          "2026-11-24",
-          6.12,
-          null,
-          null
-        ],
-        [
-          "2026-11-30",
-          4.6,
-          6.12,
-          25
-        ],
-        [
-          "2026-12-01",
-          6.12,
-          null,
-          null
-        ],
-        [
-          "2026-12-08",
-          3.89,
-          6.12,
-          36
-        ]
-      ],
-      "price_seen_count": 9,
-      "price_signal": "buy"
-    },
-    {
-      "store": "T-Market",
-      "address": null,
       "new_price": 3.99,
       "new_price_eur": 2.04,
       "old_price": null,
@@ -11358,108 +11215,6 @@ const OFFERS_DATA = {
       ],
       "price_seen_count": 3,
       "price_signal": "normal"
-    },
-    {
-      "store": "T-Market",
-      "address": null,
-      "new_price": 4.5,
-      "new_price_eur": 2.3,
-      "old_price": 5.98,
-      "old_price_eur": 3.06,
-      "discount_pct": 25,
-      "valid_from": "2026-12-08",
-      "valid_until": "2026-12-14",
-      "price_per_kg": 15.0,
-      "price_per_kg_eur": 7.67,
-      "source_type": "promo",
-      "available_stores": [
-        "T-Market"
-      ],
-      "store_prices": [
-        {
-          "store": "T-Market",
-          "price": 4.5,
-          "price_eur": 2.3,
-          "old_price": 5.98,
-          "old_price_eur": 3.06,
-          "discount_pct": 25,
-          "source_type": "promo"
-        }
-      ],
-      "best_price_store": "T-Market",
-      "best_price": 4.5,
-      "comparison_count": 1,
-      "product_id": "tmarket-колбас-тандем-телешки-300гр-300g",
-      "weight_grams": 300,
-      "weight_raw": "300гр",
-      "name": "Колбас ТАНДЕМ телешки 300гр",
-      "image": "https://kaufland.media.schwarz/is/image/schwarz/3800837414035_BG_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
-      "category": "protein",
-      "emoji": "🍗",
-      "health_score": 8,
-      "is_food": true,
-      "is_junk": false,
-      "is_healthy": true,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "macros": {
-        "kcal": 172,
-        "p": 24,
-        "f": 8,
-        "c": 0
-      },
-      "avg_price": 5.05,
-      "lowest_price": 3.89,
-      "lowest_price_date": "2026-11-09",
-      "price_history": [
-        [
-          "2026-05-16",
-          4.49,
-          5.98,
-          25
-        ],
-        [
-          "2026-10-22",
-          5.98,
-          null,
-          null
-        ],
-        [
-          "2026-11-09",
-          3.89,
-          5.98,
-          35
-        ],
-        [
-          "2026-11-10",
-          5.98,
-          null,
-          null
-        ],
-        [
-          "2026-11-30",
-          4.5,
-          5.98,
-          25
-        ],
-        [
-          "2026-12-01",
-          5.98,
-          null,
-          null
-        ],
-        [
-          "2026-12-08",
-          4.5,
-          5.98,
-          25
-        ]
-      ],
-      "price_seen_count": 7,
-      "price_signal": "good"
     },
     {
       "store": "Kaufland",
@@ -11977,6 +11732,222 @@ const OFFERS_DATA = {
       ],
       "price_seen_count": 2,
       "price_signal": "buy"
+    },
+    {
+      "store": "T-Market",
+      "address": null,
+      "new_price": 5.98,
+      "new_price_eur": 3.06,
+      "old_price": null,
+      "old_price_eur": null,
+      "discount_pct": null,
+      "valid_from": null,
+      "valid_until": null,
+      "price_per_kg": 19.93,
+      "price_per_kg_eur": 10.19,
+      "source_type": "assortment",
+      "available_stores": [
+        "T-Market"
+      ],
+      "store_prices": [
+        {
+          "store": "T-Market",
+          "price": 5.98,
+          "price_eur": 3.06,
+          "old_price": null,
+          "old_price_eur": null,
+          "discount_pct": null,
+          "source_type": "assortment"
+        }
+      ],
+      "best_price_store": "T-Market",
+      "best_price": 5.98,
+      "comparison_count": 1,
+      "product_id": "tmarket-колбас-тандем-телешки-300гр-300g",
+      "weight_grams": 300,
+      "weight_raw": "300гр",
+      "name": "Колбас ТАНДЕМ телешки 300гр",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/3800837414035_BG_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+      "category": "protein",
+      "emoji": "🍗",
+      "health_score": 8,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": true,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "macros": {
+        "kcal": 172,
+        "p": 24,
+        "f": 8,
+        "c": 0
+      },
+      "avg_price": 5.16,
+      "lowest_price": 3.89,
+      "lowest_price_date": "2026-11-09",
+      "price_history": [
+        [
+          "2026-05-16",
+          4.49,
+          5.98,
+          25
+        ],
+        [
+          "2026-10-22",
+          5.98,
+          null,
+          null
+        ],
+        [
+          "2026-11-09",
+          3.89,
+          5.98,
+          35
+        ],
+        [
+          "2026-11-10",
+          5.98,
+          null,
+          null
+        ],
+        [
+          "2026-11-30",
+          4.5,
+          5.98,
+          25
+        ],
+        [
+          "2026-12-01",
+          5.98,
+          null,
+          null
+        ],
+        [
+          "2026-12-08",
+          4.5,
+          5.98,
+          25
+        ],
+        [
+          "2026-12-15",
+          5.98,
+          null,
+          null
+        ]
+      ],
+      "price_seen_count": 8,
+      "price_signal": "wait"
+    },
+    {
+      "store": "T-Market",
+      "address": null,
+      "new_price": 6.12,
+      "new_price_eur": 3.13,
+      "old_price": null,
+      "old_price_eur": null,
+      "discount_pct": null,
+      "valid_from": null,
+      "valid_until": null,
+      "price_per_kg": 8.16,
+      "price_per_kg_eur": 4.17,
+      "source_type": "assortment",
+      "available_stores": [
+        "T-Market"
+      ],
+      "store_prices": [
+        {
+          "store": "T-Market",
+          "price": 6.12,
+          "price_eur": 3.13,
+          "old_price": null,
+          "old_price_eur": null,
+          "discount_pct": null,
+          "source_type": "assortment"
+        }
+      ],
+      "best_price_store": "T-Market",
+      "best_price": 6.12,
+      "comparison_count": 1,
+      "product_id": "tmarket-колбас-колбасо-телешки-750гр-750g",
+      "weight_grams": 750,
+      "weight_raw": "750гр",
+      "name": "Колбас КОЛБАСО телешки 750гр",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/3800837414035_BG_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+      "category": "protein",
+      "emoji": "🍗",
+      "health_score": 8,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": true,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "macros": {
+        "kcal": 172,
+        "p": 24,
+        "f": 8,
+        "c": 0
+      },
+      "avg_price": 5.14,
+      "lowest_price": 3.89,
+      "lowest_price_date": "2026-11-17",
+      "price_history": [
+        [
+          "2026-11-09",
+          5.98,
+          null,
+          null
+        ],
+        [
+          "2026-11-10",
+          6.12,
+          null,
+          null
+        ],
+        [
+          "2026-11-17",
+          3.89,
+          6.12,
+          36
+        ],
+        [
+          "2026-11-24",
+          6.12,
+          null,
+          null
+        ],
+        [
+          "2026-11-30",
+          4.6,
+          6.12,
+          25
+        ],
+        [
+          "2026-12-01",
+          6.12,
+          null,
+          null
+        ],
+        [
+          "2026-12-08",
+          3.89,
+          6.12,
+          36
+        ],
+        [
+          "2026-12-15",
+          6.12,
+          null,
+          null
+        ]
+      ],
+      "price_seen_count": 10,
+      "price_signal": "wait"
     },
     {
       "store": "Kaufland",
@@ -12903,110 +12874,6 @@ const OFFERS_DATA = {
       "price_signal": "normal"
     },
     {
-      "store": "T-Market",
-      "address": null,
-      "new_price": 0.61,
-      "new_price_eur": 0.31,
-      "old_price": 1.23,
-      "old_price_eur": 0.63,
-      "discount_pct": 50,
-      "valid_from": "2026-12-08",
-      "valid_until": "2026-12-14",
-      "price_per_kg": null,
-      "price_per_kg_eur": null,
-      "source_type": "promo",
-      "available_stores": [
-        "T-Market"
-      ],
-      "store_prices": [
-        {
-          "store": "T-Market",
-          "price": 0.61,
-          "price_eur": 0.31,
-          "old_price": 1.23,
-          "old_price_eur": 0.63,
-          "discount_pct": 50,
-          "source_type": "promo"
-        }
-      ],
-      "best_price_store": "T-Market",
-      "best_price": 0.61,
-      "comparison_count": 1,
-      "product_id": "tmarket-баничка-пура-със-сирене-тт-бр",
-      "name": "Баничка пура със сирене ТТ бр",
-      "image": "https://pazarko.bg/api/brochure-images/TMarketBrochure_баничка_пура_със_сирене_бр.jpg",
-      "category": "dairy",
-      "emoji": "🥛",
-      "health_score": 7,
-      "is_food": true,
-      "is_junk": false,
-      "is_healthy": true,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "diet_tags": [
-        "keto",
-        "vegetarian"
-      ],
-      "macros": {
-        "kcal": 264,
-        "p": 14,
-        "f": 22,
-        "c": 2
-      },
-      "avg_price": 0.96,
-      "lowest_price": 0.61,
-      "lowest_price_date": "2026-11-09",
-      "price_history": [
-        [
-          "2026-05-16",
-          1.19,
-          null,
-          null
-        ],
-        [
-          "2026-10-22",
-          1.23,
-          null,
-          null
-        ],
-        [
-          "2026-11-09",
-          0.61,
-          1.23,
-          50
-        ],
-        [
-          "2026-11-10",
-          1.23,
-          null,
-          null
-        ],
-        [
-          "2026-11-17",
-          0.61,
-          1.23,
-          50
-        ],
-        [
-          "2026-11-24",
-          1.23,
-          null,
-          null
-        ],
-        [
-          "2026-12-08",
-          0.61,
-          1.23,
-          50
-        ]
-      ],
-      "price_seen_count": 7,
-      "price_signal": "buy"
-    },
-    {
       "store": "Kaufland",
       "address": null,
       "new_price": 0.65,
@@ -13894,13 +13761,13 @@ const OFFERS_DATA = {
       "address": null,
       "new_price": 1.08,
       "new_price_eur": 0.55,
-      "old_price": 1.43,
-      "old_price_eur": 0.73,
-      "discount_pct": 24,
-      "valid_from": "2026-12-08",
-      "valid_until": "2026-12-14",
-      "price_per_kg": 2.7,
-      "price_per_kg_eur": 1.38,
+      "old_price": 1.96,
+      "old_price_eur": 1.0,
+      "discount_pct": 45,
+      "valid_from": "2026-12-15",
+      "valid_until": "2026-12-21",
+      "price_per_kg": null,
+      "price_per_kg_eur": null,
       "source_type": "promo",
       "available_stores": [
         "T-Market"
@@ -13910,85 +13777,82 @@ const OFFERS_DATA = {
           "store": "T-Market",
           "price": 1.08,
           "price_eur": 0.55,
-          "old_price": 1.43,
-          "old_price_eur": 0.73,
-          "discount_pct": 24,
+          "old_price": 1.96,
+          "old_price_eur": 1.0,
+          "discount_pct": 45,
           "source_type": "promo"
         }
       ],
       "best_price_store": "T-Market",
       "best_price": 1.08,
       "comparison_count": 1,
-      "product_id": "tmarket-кисело-мляко-булгарче-2-400гр-400g",
-      "weight_grams": 400,
-      "weight_raw": "400гр",
-      "name": "Кисело мляко БУЛГАРЧЕ 2% 400гр",
-      "image": "https://glovo.dhmedia.io/image/global-catalog-glovo/nv-global-catalog/xe/c09e1a9a-d1b0-4f75-be15-9ef0d341b501.png",
+      "product_id": "tmarket-баничка-със-сирене-тт-бр",
+      "name": "Баничка със сирене ТТ бр",
+      "image": "https://pazarko.bg/api/brochure-images/TMarketBrochure_баничка_пура_със_сирене_бр.jpg",
       "category": "dairy",
       "emoji": "🥛",
       "health_score": 7,
       "is_food": true,
       "is_junk": false,
       "is_healthy": true,
-      "is_high_protein": true,
+      "is_high_protein": false,
       "is_good_carb": false,
       "is_good_fat": false,
       "is_bulk_worthy": false,
       "is_long_lasting": false,
       "diet_tags": [
-        "high_protein",
-        "vegetarian",
-        "budget"
+        "keto",
+        "vegetarian"
       ],
       "macros": {
-        "kcal": 61,
-        "p": 3.5,
-        "f": 3.3,
-        "c": 4.7
+        "kcal": 264,
+        "p": 14,
+        "f": 22,
+        "c": 2
       },
-      "avg_price": 1.22,
-      "lowest_price": 1.08,
+      "avg_price": 1.48,
+      "lowest_price": 0.98,
       "lowest_price_date": "2026-10-22",
       "price_history": [
         [
           "2026-05-16",
-          1.21,
-          1.43,
-          15
+          1.9,
+          null,
+          null
         ],
         [
           "2026-10-22",
-          1.08,
-          1.43,
-          24
+          0.98,
+          1.96,
+          50
         ],
         [
           "2026-11-09",
-          1.43,
+          1.96,
           null,
           null
         ],
         [
-          "2026-11-10",
-          1.08,
-          1.43,
-          24
-        ],
-        [
-          "2026-11-17",
-          1.43,
-          null,
-          null
+          "2026-12-07",
+          0.98,
+          1.96,
+          50
         ],
         [
           "2026-12-08",
+          1.96,
+          null,
+          null
+        ],
+        [
+          "2026-12-15",
           1.08,
-          1.43,
-          24
+          1.96,
+          45
         ]
       ],
       "price_seen_count": 6,
-      "price_signal": "buy"
+      "price_signal": "good"
     },
     {
       "store": "T-Market",
@@ -14082,6 +13946,115 @@ const OFFERS_DATA = {
     {
       "store": "T-Market",
       "address": null,
+      "new_price": 1.15,
+      "new_price_eur": 0.59,
+      "old_price": 1.53,
+      "old_price_eur": 0.78,
+      "discount_pct": 25,
+      "valid_from": "2026-12-15",
+      "valid_until": "2026-12-21",
+      "price_per_kg": null,
+      "price_per_kg_eur": null,
+      "source_type": "promo",
+      "available_stores": [
+        "T-Market"
+      ],
+      "store_prices": [
+        {
+          "store": "T-Market",
+          "price": 1.15,
+          "price_eur": 0.59,
+          "old_price": 1.53,
+          "old_price_eur": 0.78,
+          "discount_pct": 25,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "T-Market",
+      "best_price": 1.15,
+      "comparison_count": 1,
+      "product_id": "tmarket-картофи-българия-кг-опс",
+      "name": "Картофи, България, кг ОПС",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/3000033039838_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "vegetable",
+      "emoji": "🥦",
+      "health_score": 7,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": true,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "diet_tags": [
+        "vegetarian"
+      ],
+      "macros": {
+        "kcal": 77,
+        "p": 2,
+        "f": 0.1,
+        "c": 17
+      },
+      "avg_price": 1.15,
+      "lowest_price": 0.88,
+      "lowest_price_date": "2026-11-09",
+      "price_history": [
+        [
+          "2026-10-22",
+          0.96,
+          1.29,
+          26
+        ],
+        [
+          "2026-11-09",
+          0.88,
+          1.29,
+          32
+        ],
+        [
+          "2026-11-10",
+          1.29,
+          null,
+          null
+        ],
+        [
+          "2026-11-17",
+          0.96,
+          1.29,
+          26
+        ],
+        [
+          "2026-11-24",
+          1.29,
+          null,
+          null
+        ],
+        [
+          "2026-12-07",
+          1.15,
+          1.29,
+          11
+        ],
+        [
+          "2026-12-08",
+          1.53,
+          null,
+          null
+        ],
+        [
+          "2026-12-15",
+          1.15,
+          1.53,
+          25
+        ]
+      ],
+      "price_seen_count": 8,
+      "price_signal": "normal"
+    },
+    {
+      "store": "T-Market",
+      "address": null,
       "new_price": 1.21,
       "new_price_eur": 0.62,
       "old_price": null,
@@ -14153,6 +14126,116 @@ const OFFERS_DATA = {
       ],
       "price_seen_count": 2,
       "price_signal": "normal"
+    },
+    {
+      "store": "T-Market",
+      "address": null,
+      "new_price": 1.23,
+      "new_price_eur": 0.63,
+      "old_price": null,
+      "old_price_eur": null,
+      "discount_pct": null,
+      "valid_from": null,
+      "valid_until": null,
+      "price_per_kg": null,
+      "price_per_kg_eur": null,
+      "source_type": "assortment",
+      "available_stores": [
+        "T-Market"
+      ],
+      "store_prices": [
+        {
+          "store": "T-Market",
+          "price": 1.23,
+          "price_eur": 0.63,
+          "old_price": null,
+          "old_price_eur": null,
+          "discount_pct": null,
+          "source_type": "assortment"
+        }
+      ],
+      "best_price_store": "T-Market",
+      "best_price": 1.23,
+      "comparison_count": 1,
+      "product_id": "tmarket-баничка-пура-със-сирене-тт-бр",
+      "name": "Баничка пура със сирене ТТ бр",
+      "image": "https://pazarko.bg/api/brochure-images/TMarketBrochure_баничка_пура_със_сирене_бр.jpg",
+      "category": "dairy",
+      "emoji": "🥛",
+      "health_score": 7,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": true,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "diet_tags": [
+        "keto",
+        "vegetarian"
+      ],
+      "macros": {
+        "kcal": 264,
+        "p": 14,
+        "f": 22,
+        "c": 2
+      },
+      "avg_price": 0.99,
+      "lowest_price": 0.61,
+      "lowest_price_date": "2026-11-09",
+      "price_history": [
+        [
+          "2026-05-16",
+          1.19,
+          null,
+          null
+        ],
+        [
+          "2026-10-22",
+          1.23,
+          null,
+          null
+        ],
+        [
+          "2026-11-09",
+          0.61,
+          1.23,
+          50
+        ],
+        [
+          "2026-11-10",
+          1.23,
+          null,
+          null
+        ],
+        [
+          "2026-11-17",
+          0.61,
+          1.23,
+          50
+        ],
+        [
+          "2026-11-24",
+          1.23,
+          null,
+          null
+        ],
+        [
+          "2026-12-08",
+          0.61,
+          1.23,
+          50
+        ],
+        [
+          "2026-12-15",
+          1.23,
+          null,
+          null
+        ]
+      ],
+      "price_seen_count": 8,
+      "price_signal": "wait"
     },
     {
       "store": "T-Market",
@@ -14242,11 +14325,11 @@ const OFFERS_DATA = {
       "address": null,
       "new_price": 1.27,
       "new_price_eur": 0.65,
-      "old_price": 1.8,
-      "old_price_eur": 0.92,
-      "discount_pct": 29,
-      "valid_from": "2026-12-08",
-      "valid_until": "2026-12-14",
+      "old_price": 1.56,
+      "old_price_eur": 0.8,
+      "discount_pct": 19,
+      "valid_from": "2026-12-15",
+      "valid_until": "2026-12-21",
       "price_per_kg": 3.17,
       "price_per_kg_eur": 1.62,
       "source_type": "promo",
@@ -14258,20 +14341,20 @@ const OFFERS_DATA = {
           "store": "T-Market",
           "price": 1.27,
           "price_eur": 0.65,
-          "old_price": 1.8,
-          "old_price_eur": 0.92,
-          "discount_pct": 29,
+          "old_price": 1.56,
+          "old_price_eur": 0.8,
+          "discount_pct": 19,
           "source_type": "promo"
         }
       ],
       "best_price_store": "T-Market",
       "best_price": 1.27,
       "comparison_count": 1,
-      "product_id": "tmarket-кисело-мляко-балкан-3-6-400г-400g",
+      "product_id": "tmarket-кисело-мляко-верея-3-6-знп-400г-400g",
       "weight_grams": 400,
       "weight_raw": "400г",
-      "name": "Кисело мляко БАЛКАН 3,6% 400г",
-      "image": "https://glovo.dhmedia.io/image/global-catalog-glovo/nv-global-catalog/xe/c09e1a9a-d1b0-4f75-be15-9ef0d341b501.png",
+      "name": "Кисело мляко ВЕРЕЯ 3.6% ЗНП 400г",
+      "image": "https://tmarketonline.bg/cdn/img/products/49389/kiselo-mlako-2--400g-635bd5f55c2e0.jpeg?width=1920&height=1920&v=1777589964",
       "category": "dairy",
       "emoji": "🥛",
       "health_score": 7,
@@ -14294,42 +14377,48 @@ const OFFERS_DATA = {
         "f": 3.3,
         "c": 4.7
       },
-      "avg_price": 1.56,
+      "avg_price": 1.42,
       "lowest_price": 1.27,
-      "lowest_price_date": "2026-11-10",
+      "lowest_price_date": "2026-10-22",
       "price_history": [
         [
+          "2026-05-16",
+          1.56,
+          null,
+          null
+        ],
+        [
           "2026-10-22",
-          1.66,
-          1.8,
-          8
+          1.27,
+          1.56,
+          19
         ],
         [
           "2026-11-09",
-          1.8,
+          1.56,
           null,
           null
-        ],
-        [
-          "2026-11-10",
-          1.27,
-          1.8,
-          29
         ],
         [
           "2026-11-17",
-          1.8,
+          1.27,
+          1.56,
+          19
+        ],
+        [
+          "2026-11-24",
+          1.56,
           null,
           null
         ],
         [
-          "2026-12-08",
+          "2026-12-15",
           1.27,
-          1.8,
-          29
+          1.56,
+          19
         ]
       ],
-      "price_seen_count": 5,
+      "price_seen_count": 6,
       "price_signal": "buy"
     },
     {
@@ -14440,14 +14529,14 @@ const OFFERS_DATA = {
       "address": null,
       "new_price": 1.29,
       "new_price_eur": 0.66,
-      "old_price": null,
-      "old_price_eur": null,
-      "discount_pct": null,
-      "valid_from": null,
-      "valid_until": null,
-      "price_per_kg": null,
-      "price_per_kg_eur": null,
-      "source_type": "assortment",
+      "old_price": 1.53,
+      "old_price_eur": 0.78,
+      "discount_pct": 16,
+      "valid_from": "2026-12-15",
+      "valid_until": "2026-12-21",
+      "price_per_kg": 3.23,
+      "price_per_kg_eur": 1.65,
+      "source_type": "promo",
       "available_stores": [
         "T-Market"
       ],
@@ -14456,156 +14545,78 @@ const OFFERS_DATA = {
           "store": "T-Market",
           "price": 1.29,
           "price_eur": 0.66,
-          "old_price": null,
-          "old_price_eur": null,
-          "discount_pct": null,
-          "source_type": "assortment"
+          "old_price": 1.53,
+          "old_price_eur": 0.78,
+          "discount_pct": 16,
+          "source_type": "promo"
         }
       ],
       "best_price_store": "T-Market",
       "best_price": 1.29,
       "comparison_count": 1,
-      "product_id": "tmarket-кромид-лук-българия-кг-опс",
-      "name": "Кромид лук, България, кг.ОПС",
-      "image": "https://kaufland.media.schwarz/is/image/schwarz/25016109_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
-      "category": "vegetable",
-      "emoji": "🥦",
+      "product_id": "tmarket-кисело-мляко-саяна-2-400гр-400g",
+      "weight_grams": 400,
+      "weight_raw": "400гр",
+      "name": "Кисело мляко САЯНА 2% 400гр",
+      "image": "https://glovo.dhmedia.io/image/global-catalog-glovo/nv-global-catalog/xe/c09e1a9a-d1b0-4f75-be15-9ef0d341b501.png",
+      "category": "dairy",
+      "emoji": "🥛",
       "health_score": 7,
       "is_food": true,
       "is_junk": false,
       "is_healthy": true,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "macros": {
-        "kcal": 40,
-        "p": 1.1,
-        "f": 0.1,
-        "c": 9.3
-      },
-      "avg_price": 1.15,
-      "lowest_price": 0.96,
-      "lowest_price_date": "2026-10-22",
-      "price_history": [
-        [
-          "2026-05-16",
-          1.29,
-          null,
-          null
-        ],
-        [
-          "2026-10-22",
-          0.96,
-          1.29,
-          26
-        ],
-        [
-          "2026-11-10",
-          1.29,
-          null,
-          null
-        ],
-        [
-          "2026-11-17",
-          0.96,
-          1.29,
-          26
-        ],
-        [
-          "2026-11-24",
-          1.29,
-          null,
-          null
-        ],
-        [
-          "2026-12-07",
-          0.96,
-          1.29,
-          26
-        ],
-        [
-          "2026-12-08",
-          1.29,
-          null,
-          null
-        ]
-      ],
-      "price_seen_count": 7,
-      "price_signal": "wait"
-    },
-    {
-      "store": "T-Market",
-      "address": null,
-      "new_price": 1.35,
-      "new_price_eur": 0.69,
-      "old_price": 1.99,
-      "old_price_eur": 1.02,
-      "discount_pct": 32,
-      "valid_from": "2026-12-08",
-      "valid_until": "2026-12-14",
-      "price_per_kg": null,
-      "price_per_kg_eur": null,
-      "source_type": "promo",
-      "available_stores": [
-        "T-Market"
-      ],
-      "store_prices": [
-        {
-          "store": "T-Market",
-          "price": 1.35,
-          "price_eur": 0.69,
-          "old_price": 1.99,
-          "old_price_eur": 1.02,
-          "discount_pct": 32,
-          "source_type": "promo"
-        }
-      ],
-      "best_price_store": "T-Market",
-      "best_price": 1.35,
-      "comparison_count": 1,
-      "product_id": "tmarket-картофи-мити-кг-опс",
-      "name": "Картофи Мити, кг. ОПС",
-      "image": "https://kaufland.media.schwarz/is/image/schwarz/3000033039838_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
-      "category": "vegetable",
-      "emoji": "🥦",
-      "health_score": 7,
-      "is_food": true,
-      "is_junk": false,
-      "is_healthy": true,
-      "is_high_protein": false,
+      "is_high_protein": true,
       "is_good_carb": false,
       "is_good_fat": false,
       "is_bulk_worthy": false,
       "is_long_lasting": false,
       "diet_tags": [
-        "vegetarian"
+        "high_protein",
+        "vegetarian",
+        "budget"
       ],
       "macros": {
-        "kcal": 77,
-        "p": 2,
-        "f": 0.1,
-        "c": 17
+        "kcal": 61,
+        "p": 3.5,
+        "f": 3.3,
+        "c": 4.7
       },
-      "avg_price": 1.67,
-      "lowest_price": 1.35,
-      "lowest_price_date": "2026-12-08",
+      "avg_price": 1.41,
+      "lowest_price": 1.29,
+      "lowest_price_date": "2026-11-09",
       "price_history": [
         [
-          "2026-12-07",
-          1.99,
+          "2026-05-16",
+          1.43,
           null,
           null
         ],
         [
-          "2026-12-08",
-          1.35,
-          1.99,
-          32
+          "2026-10-22",
+          1.53,
+          null,
+          null
+        ],
+        [
+          "2026-11-09",
+          1.29,
+          1.53,
+          16
+        ],
+        [
+          "2026-11-10",
+          1.53,
+          null,
+          null
+        ],
+        [
+          "2026-12-15",
+          1.29,
+          1.53,
+          16
         ]
       ],
-      "price_seen_count": 2,
+      "price_seen_count": 5,
       "price_signal": "buy"
     },
     {
@@ -14721,6 +14732,113 @@ const OFFERS_DATA = {
       "best_price_store": "T-Market",
       "best_price": 1.43,
       "comparison_count": 1,
+      "product_id": "tmarket-кисело-мляко-булгарче-2-400гр-400g",
+      "weight_grams": 400,
+      "weight_raw": "400гр",
+      "name": "Кисело мляко БУЛГАРЧЕ 2% 400гр",
+      "image": "https://glovo.dhmedia.io/image/global-catalog-glovo/nv-global-catalog/xe/c09e1a9a-d1b0-4f75-be15-9ef0d341b501.png",
+      "category": "dairy",
+      "emoji": "🥛",
+      "health_score": 7,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": true,
+      "is_high_protein": true,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "diet_tags": [
+        "high_protein",
+        "vegetarian",
+        "budget"
+      ],
+      "macros": {
+        "kcal": 61,
+        "p": 3.5,
+        "f": 3.3,
+        "c": 4.7
+      },
+      "avg_price": 1.25,
+      "lowest_price": 1.08,
+      "lowest_price_date": "2026-10-22",
+      "price_history": [
+        [
+          "2026-05-16",
+          1.21,
+          1.43,
+          15
+        ],
+        [
+          "2026-10-22",
+          1.08,
+          1.43,
+          24
+        ],
+        [
+          "2026-11-09",
+          1.43,
+          null,
+          null
+        ],
+        [
+          "2026-11-10",
+          1.08,
+          1.43,
+          24
+        ],
+        [
+          "2026-11-17",
+          1.43,
+          null,
+          null
+        ],
+        [
+          "2026-12-08",
+          1.08,
+          1.43,
+          24
+        ],
+        [
+          "2026-12-15",
+          1.43,
+          null,
+          null
+        ]
+      ],
+      "price_seen_count": 7,
+      "price_signal": "wait"
+    },
+    {
+      "store": "T-Market",
+      "address": null,
+      "new_price": 1.43,
+      "new_price_eur": 0.73,
+      "old_price": null,
+      "old_price_eur": null,
+      "discount_pct": null,
+      "valid_from": null,
+      "valid_until": null,
+      "price_per_kg": 3.58,
+      "price_per_kg_eur": 1.83,
+      "source_type": "assortment",
+      "available_stores": [
+        "T-Market"
+      ],
+      "store_prices": [
+        {
+          "store": "T-Market",
+          "price": 1.43,
+          "price_eur": 0.73,
+          "old_price": null,
+          "old_price_eur": null,
+          "discount_pct": null,
+          "source_type": "assortment"
+        }
+      ],
+      "best_price_store": "T-Market",
+      "best_price": 1.43,
+      "comparison_count": 1,
       "product_id": "tmarket-кисело-мляко-верея-2-400гр-400g",
       "weight_grams": 400,
       "weight_raw": "400гр",
@@ -14772,6 +14890,208 @@ const OFFERS_DATA = {
         ]
       ],
       "price_seen_count": 3,
+      "price_signal": "normal"
+    },
+    {
+      "store": "T-Market",
+      "address": null,
+      "new_price": 1.45,
+      "new_price_eur": 0.74,
+      "old_price": 1.7,
+      "old_price_eur": 0.87,
+      "discount_pct": 15,
+      "valid_from": "2026-12-15",
+      "valid_until": "2026-12-21",
+      "price_per_kg": 3.62,
+      "price_per_kg_eur": 1.85,
+      "source_type": "promo",
+      "available_stores": [
+        "T-Market"
+      ],
+      "store_prices": [
+        {
+          "store": "T-Market",
+          "price": 1.45,
+          "price_eur": 0.74,
+          "old_price": 1.7,
+          "old_price_eur": 0.87,
+          "discount_pct": 15,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "T-Market",
+      "best_price": 1.45,
+      "comparison_count": 1,
+      "product_id": "tmarket-кисело-мляко-саяна-2-знп-400гр-400g",
+      "weight_grams": 400,
+      "weight_raw": "400гр",
+      "name": "Кисело мляко САЯНА 2% ЗНП 400гр",
+      "image": "https://glovo.dhmedia.io/image/global-catalog-glovo/nv-global-catalog/xe/c09e1a9a-d1b0-4f75-be15-9ef0d341b501.png",
+      "category": "dairy",
+      "emoji": "🥛",
+      "health_score": 7,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": true,
+      "is_high_protein": true,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "diet_tags": [
+        "high_protein",
+        "vegetarian",
+        "budget"
+      ],
+      "macros": {
+        "kcal": 61,
+        "p": 3.5,
+        "f": 3.3,
+        "c": 4.7
+      },
+      "avg_price": 1.53,
+      "lowest_price": 1.08,
+      "lowest_price_date": "2026-11-17",
+      "price_history": [
+        [
+          "2026-05-16",
+          1.62,
+          null,
+          null
+        ],
+        [
+          "2026-10-22",
+          1.7,
+          null,
+          null
+        ],
+        [
+          "2026-11-09",
+          1.45,
+          1.7,
+          15
+        ],
+        [
+          "2026-11-10",
+          1.7,
+          null,
+          null
+        ],
+        [
+          "2026-11-17",
+          1.08,
+          1.7,
+          36
+        ],
+        [
+          "2026-11-24",
+          1.7,
+          null,
+          null
+        ],
+        [
+          "2026-12-15",
+          1.45,
+          1.7,
+          15
+        ]
+      ],
+      "price_seen_count": 7,
+      "price_signal": "normal"
+    },
+    {
+      "store": "T-Market",
+      "address": null,
+      "new_price": 1.47,
+      "new_price_eur": 0.75,
+      "old_price": 1.72,
+      "old_price_eur": 0.88,
+      "discount_pct": 15,
+      "valid_from": "2026-12-15",
+      "valid_until": "2026-12-21",
+      "price_per_kg": 3.67,
+      "price_per_kg_eur": 1.88,
+      "source_type": "promo",
+      "available_stores": [
+        "T-Market"
+      ],
+      "store_prices": [
+        {
+          "store": "T-Market",
+          "price": 1.47,
+          "price_eur": 0.75,
+          "old_price": 1.72,
+          "old_price_eur": 0.88,
+          "discount_pct": 15,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "T-Market",
+      "best_price": 1.47,
+      "comparison_count": 1,
+      "product_id": "tmarket-кисело-мляко-саяна-3-6-400гр-400g",
+      "weight_grams": 400,
+      "weight_raw": "400гр",
+      "name": "Кисело мляко САЯНА 3.6% 400гр",
+      "image": "https://glovo.dhmedia.io/image/global-catalog-glovo/nv-global-catalog/xe/c09e1a9a-d1b0-4f75-be15-9ef0d341b501.png",
+      "category": "dairy",
+      "emoji": "🥛",
+      "health_score": 7,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": true,
+      "is_high_protein": true,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "diet_tags": [
+        "high_protein",
+        "vegetarian",
+        "budget"
+      ],
+      "macros": {
+        "kcal": 61,
+        "p": 3.5,
+        "f": 3.3,
+        "c": 4.7
+      },
+      "avg_price": 1.49,
+      "lowest_price": 1.15,
+      "lowest_price_date": "2026-05-16",
+      "price_history": [
+        [
+          "2026-05-16",
+          1.15,
+          1.62,
+          29
+        ],
+        [
+          "2026-10-22",
+          1.62,
+          null,
+          null
+        ],
+        [
+          "2026-11-09",
+          1.47,
+          1.72,
+          15
+        ],
+        [
+          "2026-11-10",
+          1.72,
+          null,
+          null
+        ],
+        [
+          "2026-12-15",
+          1.47,
+          1.72,
+          15
+        ]
+      ],
+      "price_seen_count": 5,
       "price_signal": "normal"
     },
     {
@@ -14842,388 +15162,6 @@ const OFFERS_DATA = {
       ],
       "price_seen_count": 1,
       "price_signal": "buy"
-    },
-    {
-      "store": "T-Market",
-      "address": null,
-      "new_price": 1.49,
-      "new_price_eur": 0.76,
-      "old_price": null,
-      "old_price_eur": null,
-      "discount_pct": null,
-      "valid_from": null,
-      "valid_until": null,
-      "price_per_kg": 3.73,
-      "price_per_kg_eur": 1.91,
-      "source_type": "assortment",
-      "available_stores": [
-        "T-Market"
-      ],
-      "store_prices": [
-        {
-          "store": "T-Market",
-          "price": 1.49,
-          "price_eur": 0.76,
-          "old_price": null,
-          "old_price_eur": null,
-          "discount_pct": null,
-          "source_type": "assortment"
-        }
-      ],
-      "best_price_store": "T-Market",
-      "best_price": 1.49,
-      "comparison_count": 1,
-      "product_id": "tmarket-кисело-мляко-белииса-3-6-400гр-400g",
-      "weight_grams": 400,
-      "weight_raw": "400гр",
-      "name": "Кисело мляко БЕЛИИСА 3.6% 400гр",
-      "image": "https://glovo.dhmedia.io/image/global-catalog-glovo/nv-global-catalog/xe/c09e1a9a-d1b0-4f75-be15-9ef0d341b501.png",
-      "category": "dairy",
-      "emoji": "🥛",
-      "health_score": 7,
-      "is_food": true,
-      "is_junk": false,
-      "is_healthy": true,
-      "is_high_protein": true,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "diet_tags": [
-        "high_protein",
-        "vegetarian",
-        "budget"
-      ],
-      "macros": {
-        "kcal": 61,
-        "p": 3.5,
-        "f": 3.3,
-        "c": 4.7
-      },
-      "avg_price": 1.36,
-      "lowest_price": 1.26,
-      "lowest_price_date": "2026-05-16",
-      "price_history": [
-        [
-          "2026-05-16",
-          1.26,
-          1.49,
-          15
-        ],
-        [
-          "2026-10-22",
-          1.27,
-          1.49,
-          15
-        ],
-        [
-          "2026-11-09",
-          1.49,
-          null,
-          null
-        ],
-        [
-          "2026-11-10",
-          1.27,
-          1.49,
-          15
-        ],
-        [
-          "2026-11-17",
-          1.49,
-          null,
-          null
-        ]
-      ],
-      "price_seen_count": 5,
-      "price_signal": "wait"
-    },
-    {
-      "store": "T-Market",
-      "address": null,
-      "new_price": 1.51,
-      "new_price_eur": 0.77,
-      "old_price": null,
-      "old_price_eur": null,
-      "discount_pct": null,
-      "valid_from": null,
-      "valid_until": null,
-      "price_per_kg": 3.78,
-      "price_per_kg_eur": 1.93,
-      "source_type": "assortment",
-      "available_stores": [
-        "T-Market"
-      ],
-      "store_prices": [
-        {
-          "store": "T-Market",
-          "price": 1.51,
-          "price_eur": 0.77,
-          "old_price": null,
-          "old_price_eur": null,
-          "discount_pct": null,
-          "source_type": "assortment"
-        }
-      ],
-      "best_price_store": "T-Market",
-      "best_price": 1.51,
-      "comparison_count": 1,
-      "product_id": "tmarket-кисело-мляко-булгарче-3-6-400гр-400g",
-      "weight_grams": 400,
-      "weight_raw": "400гр",
-      "name": "Кисело мляко БУЛГАРЧЕ 3.6% 400гр",
-      "image": "https://glovo.dhmedia.io/image/global-catalog-glovo/nv-global-catalog/xe/c09e1a9a-d1b0-4f75-be15-9ef0d341b501.png",
-      "category": "dairy",
-      "emoji": "🥛",
-      "health_score": 7,
-      "is_food": true,
-      "is_junk": false,
-      "is_healthy": true,
-      "is_high_protein": true,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "diet_tags": [
-        "high_protein",
-        "vegetarian",
-        "budget"
-      ],
-      "macros": {
-        "kcal": 61,
-        "p": 3.5,
-        "f": 3.3,
-        "c": 4.7
-      },
-      "avg_price": 1.37,
-      "lowest_price": 1.27,
-      "lowest_price_date": "2026-10-22",
-      "price_history": [
-        [
-          "2026-05-16",
-          1.28,
-          1.51,
-          15
-        ],
-        [
-          "2026-10-22",
-          1.27,
-          1.51,
-          16
-        ],
-        [
-          "2026-11-09",
-          1.51,
-          null,
-          null
-        ],
-        [
-          "2026-11-10",
-          1.27,
-          1.51,
-          16
-        ],
-        [
-          "2026-11-17",
-          1.51,
-          null,
-          null
-        ]
-      ],
-      "price_seen_count": 5,
-      "price_signal": "wait"
-    },
-    {
-      "store": "T-Market",
-      "address": null,
-      "new_price": 1.53,
-      "new_price_eur": 0.78,
-      "old_price": null,
-      "old_price_eur": null,
-      "discount_pct": null,
-      "valid_from": null,
-      "valid_until": null,
-      "price_per_kg": 3.83,
-      "price_per_kg_eur": 1.96,
-      "source_type": "assortment",
-      "available_stores": [
-        "T-Market"
-      ],
-      "store_prices": [
-        {
-          "store": "T-Market",
-          "price": 1.53,
-          "price_eur": 0.78,
-          "old_price": null,
-          "old_price_eur": null,
-          "discount_pct": null,
-          "source_type": "assortment"
-        }
-      ],
-      "best_price_store": "T-Market",
-      "best_price": 1.53,
-      "comparison_count": 1,
-      "product_id": "tmarket-кисело-мляко-саяна-2-400гр-400g",
-      "weight_grams": 400,
-      "weight_raw": "400гр",
-      "name": "Кисело мляко САЯНА 2% 400гр",
-      "image": "https://glovo.dhmedia.io/image/global-catalog-glovo/nv-global-catalog/xe/c09e1a9a-d1b0-4f75-be15-9ef0d341b501.png",
-      "category": "dairy",
-      "emoji": "🥛",
-      "health_score": 7,
-      "is_food": true,
-      "is_junk": false,
-      "is_healthy": true,
-      "is_high_protein": true,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "diet_tags": [
-        "high_protein",
-        "vegetarian",
-        "budget"
-      ],
-      "macros": {
-        "kcal": 61,
-        "p": 3.5,
-        "f": 3.3,
-        "c": 4.7
-      },
-      "avg_price": 1.45,
-      "lowest_price": 1.29,
-      "lowest_price_date": "2026-11-09",
-      "price_history": [
-        [
-          "2026-05-16",
-          1.43,
-          null,
-          null
-        ],
-        [
-          "2026-10-22",
-          1.53,
-          null,
-          null
-        ],
-        [
-          "2026-11-09",
-          1.29,
-          1.53,
-          16
-        ],
-        [
-          "2026-11-10",
-          1.53,
-          null,
-          null
-        ]
-      ],
-      "price_seen_count": 4,
-      "price_signal": "normal"
-    },
-    {
-      "store": "T-Market",
-      "address": null,
-      "new_price": 1.53,
-      "new_price_eur": 0.78,
-      "old_price": null,
-      "old_price_eur": null,
-      "discount_pct": null,
-      "valid_from": null,
-      "valid_until": null,
-      "price_per_kg": null,
-      "price_per_kg_eur": null,
-      "source_type": "assortment",
-      "available_stores": [
-        "T-Market"
-      ],
-      "store_prices": [
-        {
-          "store": "T-Market",
-          "price": 1.53,
-          "price_eur": 0.78,
-          "old_price": null,
-          "old_price_eur": null,
-          "discount_pct": null,
-          "source_type": "assortment"
-        }
-      ],
-      "best_price_store": "T-Market",
-      "best_price": 1.53,
-      "comparison_count": 1,
-      "product_id": "tmarket-картофи-българия-кг-опс",
-      "name": "Картофи, България, кг ОПС",
-      "image": "https://kaufland.media.schwarz/is/image/schwarz/3000033039838_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
-      "category": "vegetable",
-      "emoji": "🥦",
-      "health_score": 7,
-      "is_food": true,
-      "is_junk": false,
-      "is_healthy": true,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "diet_tags": [
-        "vegetarian"
-      ],
-      "macros": {
-        "kcal": 77,
-        "p": 2,
-        "f": 0.1,
-        "c": 17
-      },
-      "avg_price": 1.15,
-      "lowest_price": 0.88,
-      "lowest_price_date": "2026-11-09",
-      "price_history": [
-        [
-          "2026-10-22",
-          0.96,
-          1.29,
-          26
-        ],
-        [
-          "2026-11-09",
-          0.88,
-          1.29,
-          32
-        ],
-        [
-          "2026-11-10",
-          1.29,
-          null,
-          null
-        ],
-        [
-          "2026-11-17",
-          0.96,
-          1.29,
-          26
-        ],
-        [
-          "2026-11-24",
-          1.29,
-          null,
-          null
-        ],
-        [
-          "2026-12-07",
-          1.15,
-          1.29,
-          11
-        ],
-        [
-          "2026-12-08",
-          1.53,
-          null,
-          null
-        ]
-      ],
-      "price_seen_count": 7,
-      "price_signal": "wait"
     },
     {
       "store": "T-Market",
@@ -15307,14 +15245,14 @@ const OFFERS_DATA = {
       "address": null,
       "new_price": 1.55,
       "new_price_eur": 0.79,
-      "old_price": 2.52,
-      "old_price_eur": 1.29,
-      "discount_pct": 38,
-      "valid_from": "2026-12-08",
-      "valid_until": "2026-12-14",
-      "price_per_kg": null,
-      "price_per_kg_eur": null,
-      "source_type": "promo",
+      "old_price": null,
+      "old_price_eur": null,
+      "discount_pct": null,
+      "valid_from": null,
+      "valid_until": null,
+      "price_per_kg": 3.88,
+      "price_per_kg_eur": 1.98,
+      "source_type": "assortment",
       "available_stores": [
         "T-Market"
       ],
@@ -15323,81 +15261,85 @@ const OFFERS_DATA = {
           "store": "T-Market",
           "price": 1.55,
           "price_eur": 0.79,
-          "old_price": 2.52,
-          "old_price_eur": 1.29,
-          "discount_pct": 38,
-          "source_type": "promo"
+          "old_price": null,
+          "old_price_eur": null,
+          "discount_pct": null,
+          "source_type": "assortment"
         }
       ],
       "best_price_store": "T-Market",
       "best_price": 1.55,
       "comparison_count": 1,
-      "product_id": "tmarket-моркови-турция-кг-опс",
-      "name": "Моркови,Турция, кг. ОПС",
-      "image": "https://kaufland.media.schwarz/is/image/schwarz/09702481_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
-      "category": "vegetable",
-      "emoji": "🥦",
+      "product_id": "tmarket-кисело-мляко-белииса-3-6-400гр-400g",
+      "weight_grams": 400,
+      "weight_raw": "400гр",
+      "name": "Кисело мляко БЕЛИИСА 3.6% 400гр",
+      "image": "https://glovo.dhmedia.io/image/global-catalog-glovo/nv-global-catalog/xe/c09e1a9a-d1b0-4f75-be15-9ef0d341b501.png",
+      "category": "dairy",
+      "emoji": "🥛",
       "health_score": 7,
       "is_food": true,
       "is_junk": false,
       "is_healthy": true,
-      "is_high_protein": false,
+      "is_high_protein": true,
       "is_good_carb": false,
       "is_good_fat": false,
       "is_bulk_worthy": false,
       "is_long_lasting": false,
       "diet_tags": [
-        "mediterranean"
+        "high_protein",
+        "vegetarian",
+        "budget"
       ],
       "macros": {
-        "kcal": 41,
-        "p": 0.9,
-        "f": 0.2,
-        "c": 10
+        "kcal": 61,
+        "p": 3.5,
+        "f": 3.3,
+        "c": 4.7
       },
-      "avg_price": 1.81,
-      "lowest_price": 1.35,
-      "lowest_price_date": "2026-10-22",
+      "avg_price": 1.39,
+      "lowest_price": 1.26,
+      "lowest_price_date": "2026-05-16",
       "price_history": [
         [
           "2026-05-16",
-          1.55,
-          1.8,
-          14
+          1.26,
+          1.49,
+          15
         ],
         [
           "2026-10-22",
-          1.35,
-          2.52,
-          46
+          1.27,
+          1.49,
+          15
         ],
         [
           "2026-11-09",
-          2.52,
+          1.49,
           null,
           null
+        ],
+        [
+          "2026-11-10",
+          1.27,
+          1.49,
+          15
         ],
         [
           "2026-11-17",
-          1.35,
-          2.52,
-          46
-        ],
-        [
-          "2026-12-07",
-          2.52,
+          1.49,
           null,
           null
         ],
         [
-          "2026-12-08",
+          "2026-12-15",
           1.55,
-          2.52,
-          38
+          null,
+          null
         ]
       ],
       "price_seen_count": 6,
-      "price_signal": "good"
+      "price_signal": "wait"
     },
     {
       "store": "T-Market",
@@ -15564,101 +15506,6 @@ const OFFERS_DATA = {
       ],
       "price_seen_count": 2,
       "price_signal": "buy"
-    },
-    {
-      "store": "T-Market",
-      "address": null,
-      "new_price": 1.56,
-      "new_price_eur": 0.8,
-      "old_price": null,
-      "old_price_eur": null,
-      "discount_pct": null,
-      "valid_from": null,
-      "valid_until": null,
-      "price_per_kg": 3.9,
-      "price_per_kg_eur": 1.99,
-      "source_type": "assortment",
-      "available_stores": [
-        "T-Market"
-      ],
-      "store_prices": [
-        {
-          "store": "T-Market",
-          "price": 1.56,
-          "price_eur": 0.8,
-          "old_price": null,
-          "old_price_eur": null,
-          "discount_pct": null,
-          "source_type": "assortment"
-        }
-      ],
-      "best_price_store": "T-Market",
-      "best_price": 1.56,
-      "comparison_count": 1,
-      "product_id": "tmarket-кисело-мляко-верея-3-6-знп-400г-400g",
-      "weight_grams": 400,
-      "weight_raw": "400г",
-      "name": "Кисело мляко ВЕРЕЯ 3.6% ЗНП 400г",
-      "image": "https://tmarketonline.bg/cdn/img/products/49389/kiselo-mlako-2--400g-635bd5f55c2e0.jpeg?width=1920&height=1920&v=1777589964",
-      "category": "dairy",
-      "emoji": "🥛",
-      "health_score": 7,
-      "is_food": true,
-      "is_junk": false,
-      "is_healthy": true,
-      "is_high_protein": true,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "diet_tags": [
-        "high_protein",
-        "vegetarian",
-        "budget"
-      ],
-      "macros": {
-        "kcal": 61,
-        "p": 3.5,
-        "f": 3.3,
-        "c": 4.7
-      },
-      "avg_price": 1.44,
-      "lowest_price": 1.27,
-      "lowest_price_date": "2026-10-22",
-      "price_history": [
-        [
-          "2026-05-16",
-          1.56,
-          null,
-          null
-        ],
-        [
-          "2026-10-22",
-          1.27,
-          1.56,
-          19
-        ],
-        [
-          "2026-11-09",
-          1.56,
-          null,
-          null
-        ],
-        [
-          "2026-11-17",
-          1.27,
-          1.56,
-          19
-        ],
-        [
-          "2026-11-24",
-          1.56,
-          null,
-          null
-        ]
-      ],
-      "price_seen_count": 5,
-      "price_signal": "wait"
     },
     {
       "store": "T-Market",
@@ -15938,6 +15785,107 @@ const OFFERS_DATA = {
         ]
       ],
       "price_seen_count": 8,
+      "price_signal": "wait"
+    },
+    {
+      "store": "T-Market",
+      "address": null,
+      "new_price": 1.58,
+      "new_price_eur": 0.81,
+      "old_price": null,
+      "old_price_eur": null,
+      "discount_pct": null,
+      "valid_from": null,
+      "valid_until": null,
+      "price_per_kg": 3.95,
+      "price_per_kg_eur": 2.02,
+      "source_type": "assortment",
+      "available_stores": [
+        "T-Market"
+      ],
+      "store_prices": [
+        {
+          "store": "T-Market",
+          "price": 1.58,
+          "price_eur": 0.81,
+          "old_price": null,
+          "old_price_eur": null,
+          "discount_pct": null,
+          "source_type": "assortment"
+        }
+      ],
+      "best_price_store": "T-Market",
+      "best_price": 1.58,
+      "comparison_count": 1,
+      "product_id": "tmarket-кисело-мляко-булгарче-3-6-400гр-400g",
+      "weight_grams": 400,
+      "weight_raw": "400гр",
+      "name": "Кисело мляко БУЛГАРЧЕ 3.6% 400гр",
+      "image": "https://glovo.dhmedia.io/image/global-catalog-glovo/nv-global-catalog/xe/c09e1a9a-d1b0-4f75-be15-9ef0d341b501.png",
+      "category": "dairy",
+      "emoji": "🥛",
+      "health_score": 7,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": true,
+      "is_high_protein": true,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "diet_tags": [
+        "high_protein",
+        "vegetarian",
+        "budget"
+      ],
+      "macros": {
+        "kcal": 61,
+        "p": 3.5,
+        "f": 3.3,
+        "c": 4.7
+      },
+      "avg_price": 1.4,
+      "lowest_price": 1.27,
+      "lowest_price_date": "2026-10-22",
+      "price_history": [
+        [
+          "2026-05-16",
+          1.28,
+          1.51,
+          15
+        ],
+        [
+          "2026-10-22",
+          1.27,
+          1.51,
+          16
+        ],
+        [
+          "2026-11-09",
+          1.51,
+          null,
+          null
+        ],
+        [
+          "2026-11-10",
+          1.27,
+          1.51,
+          16
+        ],
+        [
+          "2026-11-17",
+          1.51,
+          null,
+          null
+        ],
+        [
+          "2026-12-15",
+          1.58,
+          null,
+          null
+        ]
+      ],
+      "price_seen_count": 6,
       "price_signal": "wait"
     },
     {
@@ -16309,107 +16257,6 @@ const OFFERS_DATA = {
       "best_price_store": "T-Market",
       "best_price": 1.7,
       "comparison_count": 1,
-      "product_id": "tmarket-кисело-мляко-саяна-2-знп-400гр-400g",
-      "weight_grams": 400,
-      "weight_raw": "400гр",
-      "name": "Кисело мляко САЯНА 2% ЗНП 400гр",
-      "image": "https://glovo.dhmedia.io/image/global-catalog-glovo/nv-global-catalog/xe/c09e1a9a-d1b0-4f75-be15-9ef0d341b501.png",
-      "category": "dairy",
-      "emoji": "🥛",
-      "health_score": 7,
-      "is_food": true,
-      "is_junk": false,
-      "is_healthy": true,
-      "is_high_protein": true,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "diet_tags": [
-        "high_protein",
-        "vegetarian",
-        "budget"
-      ],
-      "macros": {
-        "kcal": 61,
-        "p": 3.5,
-        "f": 3.3,
-        "c": 4.7
-      },
-      "avg_price": 1.54,
-      "lowest_price": 1.08,
-      "lowest_price_date": "2026-11-17",
-      "price_history": [
-        [
-          "2026-05-16",
-          1.62,
-          null,
-          null
-        ],
-        [
-          "2026-10-22",
-          1.7,
-          null,
-          null
-        ],
-        [
-          "2026-11-09",
-          1.45,
-          1.7,
-          15
-        ],
-        [
-          "2026-11-10",
-          1.7,
-          null,
-          null
-        ],
-        [
-          "2026-11-17",
-          1.08,
-          1.7,
-          36
-        ],
-        [
-          "2026-11-24",
-          1.7,
-          null,
-          null
-        ]
-      ],
-      "price_seen_count": 6,
-      "price_signal": "wait"
-    },
-    {
-      "store": "T-Market",
-      "address": null,
-      "new_price": 1.7,
-      "new_price_eur": 0.87,
-      "old_price": null,
-      "old_price_eur": null,
-      "discount_pct": null,
-      "valid_from": null,
-      "valid_until": null,
-      "price_per_kg": 4.25,
-      "price_per_kg_eur": 2.17,
-      "source_type": "assortment",
-      "available_stores": [
-        "T-Market"
-      ],
-      "store_prices": [
-        {
-          "store": "T-Market",
-          "price": 1.7,
-          "price_eur": 0.87,
-          "old_price": null,
-          "old_price_eur": null,
-          "discount_pct": null,
-          "source_type": "assortment"
-        }
-      ],
-      "best_price_store": "T-Market",
-      "best_price": 1.7,
-      "comparison_count": 1,
       "product_id": "tmarket-кисело-мляко-здравец-3-6-400гр-400g",
       "weight_grams": 400,
       "weight_raw": "400гр",
@@ -16462,95 +16309,6 @@ const OFFERS_DATA = {
       ],
       "price_seen_count": 3,
       "price_signal": "normal"
-    },
-    {
-      "store": "T-Market",
-      "address": null,
-      "new_price": 1.72,
-      "new_price_eur": 0.88,
-      "old_price": null,
-      "old_price_eur": null,
-      "discount_pct": null,
-      "valid_from": null,
-      "valid_until": null,
-      "price_per_kg": 4.3,
-      "price_per_kg_eur": 2.2,
-      "source_type": "assortment",
-      "available_stores": [
-        "T-Market"
-      ],
-      "store_prices": [
-        {
-          "store": "T-Market",
-          "price": 1.72,
-          "price_eur": 0.88,
-          "old_price": null,
-          "old_price_eur": null,
-          "discount_pct": null,
-          "source_type": "assortment"
-        }
-      ],
-      "best_price_store": "T-Market",
-      "best_price": 1.72,
-      "comparison_count": 1,
-      "product_id": "tmarket-кисело-мляко-саяна-3-6-400гр-400g",
-      "weight_grams": 400,
-      "weight_raw": "400гр",
-      "name": "Кисело мляко САЯНА 3.6% 400гр",
-      "image": "https://glovo.dhmedia.io/image/global-catalog-glovo/nv-global-catalog/xe/c09e1a9a-d1b0-4f75-be15-9ef0d341b501.png",
-      "category": "dairy",
-      "emoji": "🥛",
-      "health_score": 7,
-      "is_food": true,
-      "is_junk": false,
-      "is_healthy": true,
-      "is_high_protein": true,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "diet_tags": [
-        "high_protein",
-        "vegetarian",
-        "budget"
-      ],
-      "macros": {
-        "kcal": 61,
-        "p": 3.5,
-        "f": 3.3,
-        "c": 4.7
-      },
-      "avg_price": 1.49,
-      "lowest_price": 1.15,
-      "lowest_price_date": "2026-05-16",
-      "price_history": [
-        [
-          "2026-05-16",
-          1.15,
-          1.62,
-          29
-        ],
-        [
-          "2026-10-22",
-          1.62,
-          null,
-          null
-        ],
-        [
-          "2026-11-09",
-          1.47,
-          1.72,
-          15
-        ],
-        [
-          "2026-11-10",
-          1.72,
-          null,
-          null
-        ]
-      ],
-      "price_seen_count": 4,
-      "price_signal": "wait"
     },
     {
       "store": "T-Market",
@@ -17031,6 +16789,171 @@ const OFFERS_DATA = {
       "price_signal": "wait"
     },
     {
+      "store": "T-Market",
+      "address": null,
+      "new_price": 1.8,
+      "new_price_eur": 0.92,
+      "old_price": null,
+      "old_price_eur": null,
+      "discount_pct": null,
+      "valid_from": null,
+      "valid_until": null,
+      "price_per_kg": 4.5,
+      "price_per_kg_eur": 2.3,
+      "source_type": "assortment",
+      "available_stores": [
+        "T-Market"
+      ],
+      "store_prices": [
+        {
+          "store": "T-Market",
+          "price": 1.8,
+          "price_eur": 0.92,
+          "old_price": null,
+          "old_price_eur": null,
+          "discount_pct": null,
+          "source_type": "assortment"
+        }
+      ],
+      "best_price_store": "T-Market",
+      "best_price": 1.8,
+      "comparison_count": 1,
+      "product_id": "tmarket-кисело-мляко-балкан-3-6-400г-400g",
+      "weight_grams": 400,
+      "weight_raw": "400г",
+      "name": "Кисело мляко БАЛКАН 3,6% 400г",
+      "image": "https://glovo.dhmedia.io/image/global-catalog-glovo/nv-global-catalog/xe/c09e1a9a-d1b0-4f75-be15-9ef0d341b501.png",
+      "category": "dairy",
+      "emoji": "🥛",
+      "health_score": 7,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": true,
+      "is_high_protein": true,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "diet_tags": [
+        "high_protein",
+        "vegetarian",
+        "budget"
+      ],
+      "macros": {
+        "kcal": 61,
+        "p": 3.5,
+        "f": 3.3,
+        "c": 4.7
+      },
+      "avg_price": 1.6,
+      "lowest_price": 1.27,
+      "lowest_price_date": "2026-11-10",
+      "price_history": [
+        [
+          "2026-10-22",
+          1.66,
+          1.8,
+          8
+        ],
+        [
+          "2026-11-09",
+          1.8,
+          null,
+          null
+        ],
+        [
+          "2026-11-10",
+          1.27,
+          1.8,
+          29
+        ],
+        [
+          "2026-11-17",
+          1.8,
+          null,
+          null
+        ],
+        [
+          "2026-12-08",
+          1.27,
+          1.8,
+          29
+        ],
+        [
+          "2026-12-15",
+          1.8,
+          null,
+          null
+        ]
+      ],
+      "price_seen_count": 6,
+      "price_signal": "wait"
+    },
+    {
+      "store": "T-Market",
+      "address": null,
+      "new_price": 1.86,
+      "new_price_eur": 0.95,
+      "old_price": null,
+      "old_price_eur": null,
+      "discount_pct": null,
+      "valid_from": null,
+      "valid_until": null,
+      "price_per_kg": null,
+      "price_per_kg_eur": null,
+      "source_type": "assortment",
+      "available_stores": [
+        "T-Market"
+      ],
+      "store_prices": [
+        {
+          "store": "T-Market",
+          "price": 1.86,
+          "price_eur": 0.95,
+          "old_price": null,
+          "old_price_eur": null,
+          "discount_pct": null,
+          "source_type": "assortment"
+        }
+      ],
+      "best_price_store": "T-Market",
+      "best_price": 1.86,
+      "comparison_count": 1,
+      "product_id": "tmarket-кромид-лук-кг-опс",
+      "name": "Кромид лук, кг.ОПС",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/25016109_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "vegetable",
+      "emoji": "🥦",
+      "health_score": 7,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": true,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "macros": {
+        "kcal": 40,
+        "p": 1.1,
+        "f": 0.1,
+        "c": 9.3
+      },
+      "avg_price": 1.86,
+      "lowest_price": 1.86,
+      "lowest_price_date": "2026-12-15",
+      "price_history": [
+        [
+          "2026-12-15",
+          1.86,
+          null,
+          null
+        ]
+      ],
+      "price_seen_count": 1,
+      "price_signal": "buy"
+    },
+    {
       "store": "Kaufland",
       "address": null,
       "new_price": 1.89,
@@ -17114,8 +17037,8 @@ const OFFERS_DATA = {
       "old_price": 2.99,
       "old_price_eur": 1.53,
       "discount_pct": 35,
-      "valid_from": "2026-12-08",
-      "valid_until": "2026-12-14",
+      "valid_from": "2026-12-15",
+      "valid_until": "2026-12-21",
       "price_per_kg": null,
       "price_per_kg_eur": null,
       "source_type": "promo",
@@ -17136,9 +17059,9 @@ const OFFERS_DATA = {
       "best_price_store": "T-Market",
       "best_price": 1.94,
       "comparison_count": 1,
-      "product_id": "tmarket-ябълки-шарени-кг-полша-опс",
-      "name": "Ябълки Шарени кг. Полша ОПС",
-      "image": "https://kaufland.media.schwarz/is/image/schwarz/00078285_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "product_id": "tmarket-портокали-кг-опс-гърция",
+      "name": "Портокали кг. ОПС Гърция",
+      "image": "https://tmarketonline.bg/cdn/img/products/45729/portokali-mreza-15kg-image_5fad25885eddd.jpeg?width=600&height=600&v=1777589927",
       "category": "vegetable",
       "emoji": "🥦",
       "health_score": 7,
@@ -17151,42 +17074,141 @@ const OFFERS_DATA = {
       "is_bulk_worthy": false,
       "is_long_lasting": false,
       "macros": {
-        "kcal": 52,
-        "p": 0.3,
-        "f": 0.2,
-        "c": 14
+        "kcal": 47,
+        "p": 0.9,
+        "f": 0.1,
+        "c": 12
       },
-      "avg_price": 2.45,
-      "lowest_price": 1.86,
-      "lowest_price_date": "2026-11-24",
+      "avg_price": 2.56,
+      "lowest_price": 1.94,
+      "lowest_price_date": "2026-12-07",
       "price_history": [
         [
-          "2026-11-17",
+          "2026-11-24",
           2.99,
           null,
           null
         ],
         [
-          "2026-11-24",
-          1.86,
+          "2026-11-30",
+          2.52,
           2.99,
-          38
+          16
+        ],
+        [
+          "2026-12-01",
+          2.99,
+          null,
+          null
         ],
         [
           "2026-12-07",
+          1.94,
+          2.99,
+          35
+        ],
+        [
+          "2026-12-08",
           2.99,
           null,
           null
         ],
         [
-          "2026-12-08",
+          "2026-12-15",
           1.94,
           2.99,
           35
         ]
       ],
+      "price_seen_count": 6,
+      "price_signal": "buy"
+    },
+    {
+      "store": "T-Market",
+      "address": null,
+      "new_price": 1.94,
+      "new_price_eur": 0.99,
+      "old_price": 2.54,
+      "old_price_eur": 1.3,
+      "discount_pct": 24,
+      "valid_from": "2026-12-15",
+      "valid_until": "2026-12-21",
+      "price_per_kg": 4.85,
+      "price_per_kg_eur": 2.48,
+      "source_type": "promo",
+      "available_stores": [
+        "T-Market"
+      ],
+      "store_prices": [
+        {
+          "store": "T-Market",
+          "price": 1.94,
+          "price_eur": 0.99,
+          "old_price": 2.54,
+          "old_price_eur": 1.3,
+          "discount_pct": 24,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "T-Market",
+      "best_price": 1.94,
+      "comparison_count": 1,
+      "product_id": "tmarket-грах-зелен-extra-line-400гр-400g",
+      "weight_grams": 400,
+      "weight_raw": "400гр",
+      "name": "Грах зелен EXTRA LINE 400гр",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/20918496_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "legume",
+      "emoji": "🫘",
+      "health_score": 7,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": true,
+      "is_high_protein": false,
+      "is_good_carb": true,
+      "is_good_fat": true,
+      "is_bulk_worthy": true,
+      "is_long_lasting": true,
+      "diet_tags": [
+        "budget"
+      ],
+      "macros": {
+        "kcal": 81,
+        "p": 5.4,
+        "f": 0.4,
+        "c": 14
+      },
+      "avg_price": 2.24,
+      "lowest_price": 1.94,
+      "lowest_price_date": "2026-11-30",
+      "price_history": [
+        [
+          "2026-05-16",
+          2.54,
+          null,
+          null
+        ],
+        [
+          "2026-11-30",
+          1.94,
+          2.54,
+          24
+        ],
+        [
+          "2026-12-01",
+          2.54,
+          null,
+          null
+        ],
+        [
+          "2026-12-15",
+          1.94,
+          2.54,
+          24
+        ]
+      ],
       "price_seen_count": 4,
-      "price_signal": "good"
+      "price_signal": "buy"
     },
     {
       "store": "T-Market",
@@ -17251,98 +17273,6 @@ const OFFERS_DATA = {
       ],
       "price_seen_count": 1,
       "price_signal": "buy"
-    },
-    {
-      "store": "T-Market",
-      "address": null,
-      "new_price": 1.96,
-      "new_price_eur": 1.0,
-      "old_price": null,
-      "old_price_eur": null,
-      "discount_pct": null,
-      "valid_from": null,
-      "valid_until": null,
-      "price_per_kg": null,
-      "price_per_kg_eur": null,
-      "source_type": "assortment",
-      "available_stores": [
-        "T-Market"
-      ],
-      "store_prices": [
-        {
-          "store": "T-Market",
-          "price": 1.96,
-          "price_eur": 1.0,
-          "old_price": null,
-          "old_price_eur": null,
-          "discount_pct": null,
-          "source_type": "assortment"
-        }
-      ],
-      "best_price_store": "T-Market",
-      "best_price": 1.96,
-      "comparison_count": 1,
-      "product_id": "tmarket-баничка-със-сирене-тт-бр",
-      "name": "Баничка със сирене ТТ бр",
-      "image": "https://pazarko.bg/api/brochure-images/TMarketBrochure_баничка_пура_със_сирене_бр.jpg",
-      "category": "dairy",
-      "emoji": "🥛",
-      "health_score": 7,
-      "is_food": true,
-      "is_junk": false,
-      "is_healthy": true,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "diet_tags": [
-        "keto",
-        "vegetarian"
-      ],
-      "macros": {
-        "kcal": 264,
-        "p": 14,
-        "f": 22,
-        "c": 2
-      },
-      "avg_price": 1.56,
-      "lowest_price": 0.98,
-      "lowest_price_date": "2026-10-22",
-      "price_history": [
-        [
-          "2026-05-16",
-          1.9,
-          null,
-          null
-        ],
-        [
-          "2026-10-22",
-          0.98,
-          1.96,
-          50
-        ],
-        [
-          "2026-11-09",
-          1.96,
-          null,
-          null
-        ],
-        [
-          "2026-12-07",
-          0.98,
-          1.96,
-          50
-        ],
-        [
-          "2026-12-08",
-          1.96,
-          null,
-          null
-        ]
-      ],
-      "price_seen_count": 5,
-      "price_signal": "wait"
     },
     {
       "store": "T-Market",
@@ -17667,6 +17597,85 @@ const OFFERS_DATA = {
       "discount_pct": null,
       "valid_from": null,
       "valid_until": null,
+      "price_per_kg": null,
+      "price_per_kg_eur": null,
+      "source_type": "assortment",
+      "available_stores": [
+        "T-Market"
+      ],
+      "store_prices": [
+        {
+          "store": "T-Market",
+          "price": 1.99,
+          "price_eur": 1.02,
+          "old_price": null,
+          "old_price_eur": null,
+          "discount_pct": null,
+          "source_type": "assortment"
+        }
+      ],
+      "best_price_store": "T-Market",
+      "best_price": 1.99,
+      "comparison_count": 1,
+      "product_id": "tmarket-картофи-мити-кг-опс",
+      "name": "Картофи Мити, кг. ОПС",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/3000033039838_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "vegetable",
+      "emoji": "🥦",
+      "health_score": 7,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": true,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "diet_tags": [
+        "vegetarian"
+      ],
+      "macros": {
+        "kcal": 77,
+        "p": 2,
+        "f": 0.1,
+        "c": 17
+      },
+      "avg_price": 1.78,
+      "lowest_price": 1.35,
+      "lowest_price_date": "2026-12-08",
+      "price_history": [
+        [
+          "2026-12-07",
+          1.99,
+          null,
+          null
+        ],
+        [
+          "2026-12-08",
+          1.35,
+          1.99,
+          32
+        ],
+        [
+          "2026-12-15",
+          1.99,
+          null,
+          null
+        ]
+      ],
+      "price_seen_count": 3,
+      "price_signal": "wait"
+    },
+    {
+      "store": "T-Market",
+      "address": null,
+      "new_price": 1.99,
+      "new_price_eur": 1.02,
+      "old_price": null,
+      "old_price_eur": null,
+      "discount_pct": null,
+      "valid_from": null,
+      "valid_until": null,
       "price_per_kg": 4.98,
       "price_per_kg_eur": 2.55,
       "source_type": "assortment",
@@ -17726,6 +17735,94 @@ const OFFERS_DATA = {
         ]
       ],
       "price_seen_count": 1,
+      "price_signal": "buy"
+    },
+    {
+      "store": "T-Market",
+      "address": null,
+      "new_price": 2.13,
+      "new_price_eur": 1.09,
+      "old_price": 3.99,
+      "old_price_eur": 2.04,
+      "discount_pct": 47,
+      "valid_from": "2026-12-15",
+      "valid_until": "2026-12-21",
+      "price_per_kg": null,
+      "price_per_kg_eur": null,
+      "source_type": "promo",
+      "available_stores": [
+        "T-Market"
+      ],
+      "store_prices": [
+        {
+          "store": "T-Market",
+          "price": 2.13,
+          "price_eur": 1.09,
+          "old_price": 3.99,
+          "old_price_eur": 2.04,
+          "discount_pct": 47,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "T-Market",
+      "best_price": 2.13,
+      "comparison_count": 1,
+      "product_id": "tmarket-ябълки-златни-кг-полша-клас-i",
+      "name": "Ябълки Златни кг. Полша (Клас I )",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/00078285_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "vegetable",
+      "emoji": "🥦",
+      "health_score": 7,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": true,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "macros": {
+        "kcal": 52,
+        "p": 0.3,
+        "f": 0.2,
+        "c": 14
+      },
+      "avg_price": 2.87,
+      "lowest_price": 2.13,
+      "lowest_price_date": "2026-11-17",
+      "price_history": [
+        [
+          "2026-11-17",
+          2.13,
+          3.99,
+          47
+        ],
+        [
+          "2026-11-24",
+          3.99,
+          null,
+          null
+        ],
+        [
+          "2026-12-07",
+          2.13,
+          3.99,
+          47
+        ],
+        [
+          "2026-12-08",
+          3.99,
+          null,
+          null
+        ],
+        [
+          "2026-12-15",
+          2.13,
+          3.99,
+          47
+        ]
+      ],
+      "price_seen_count": 5,
       "price_signal": "buy"
     },
     {
@@ -17862,6 +17959,81 @@ const OFFERS_DATA = {
       ],
       "price_seen_count": 1,
       "price_signal": "buy"
+    },
+    {
+      "store": "T-Market",
+      "address": null,
+      "new_price": 2.33,
+      "new_price_eur": 1.19,
+      "old_price": null,
+      "old_price_eur": null,
+      "discount_pct": null,
+      "valid_from": null,
+      "valid_until": null,
+      "price_per_kg": 12.26,
+      "price_per_kg_eur": 6.27,
+      "source_type": "assortment",
+      "available_stores": [
+        "T-Market"
+      ],
+      "store_prices": [
+        {
+          "store": "T-Market",
+          "price": 2.33,
+          "price_eur": 1.19,
+          "old_price": null,
+          "old_price_eur": null,
+          "discount_pct": null,
+          "source_type": "assortment"
+        }
+      ],
+      "best_price_store": "T-Market",
+      "best_price": 2.33,
+      "comparison_count": 1,
+      "product_id": "tmarket-пюре-bebelan-тиква-ябълки-моркови-4-190г-190g",
+      "weight_grams": 190,
+      "weight_raw": "190г",
+      "name": "Пюре BEBELAN тиква,ябълки,моркови 4+190г",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/00078285_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "vegetable",
+      "emoji": "🥦",
+      "health_score": 7,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": true,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "diet_tags": [
+        "mediterranean"
+      ],
+      "macros": {
+        "kcal": 41,
+        "p": 0.9,
+        "f": 0.2,
+        "c": 10
+      },
+      "avg_price": 2.1,
+      "lowest_price": 1.86,
+      "lowest_price_date": "2026-05-16",
+      "price_history": [
+        [
+          "2026-05-16",
+          1.86,
+          2.33,
+          20
+        ],
+        [
+          "2026-10-22",
+          2.33,
+          null,
+          null
+        ]
+      ],
+      "price_seen_count": 2,
+      "price_signal": "wait"
     },
     {
       "store": "T-Market",
@@ -18089,148 +18261,6 @@ const OFFERS_DATA = {
       "price_signal": "wait"
     },
     {
-      "store": "T-Market",
-      "address": null,
-      "new_price": 2.48,
-      "new_price_eur": 1.27,
-      "old_price": null,
-      "old_price_eur": null,
-      "discount_pct": null,
-      "valid_from": null,
-      "valid_until": null,
-      "price_per_kg": 6.2,
-      "price_per_kg_eur": 3.17,
-      "source_type": "assortment",
-      "available_stores": [
-        "T-Market"
-      ],
-      "store_prices": [
-        {
-          "store": "T-Market",
-          "price": 2.48,
-          "price_eur": 1.27,
-          "old_price": null,
-          "old_price_eur": null,
-          "discount_pct": null,
-          "source_type": "assortment"
-        }
-      ],
-      "best_price_store": "T-Market",
-      "best_price": 2.48,
-      "comparison_count": 1,
-      "product_id": "tmarket-кисело-мляко-harmonica-bio-3-6-400г-400g",
-      "weight_grams": 400,
-      "weight_raw": "400г",
-      "name": "Кисело мляко HARMONICA bio 3,6% 400г",
-      "image": "https://glovo.dhmedia.io/image/global-catalog-glovo/nv-global-catalog/xe/c09e1a9a-d1b0-4f75-be15-9ef0d341b501.png",
-      "category": "dairy",
-      "emoji": "🥛",
-      "health_score": 7,
-      "is_food": true,
-      "is_junk": false,
-      "is_healthy": true,
-      "is_high_protein": true,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "diet_tags": [
-        "high_protein",
-        "vegetarian",
-        "budget"
-      ],
-      "macros": {
-        "kcal": 61,
-        "p": 3.5,
-        "f": 3.3,
-        "c": 4.7
-      },
-      "avg_price": 2.48,
-      "lowest_price": 2.48,
-      "lowest_price_date": "2026-12-07",
-      "price_history": [
-        [
-          "2026-12-07",
-          2.48,
-          null,
-          null
-        ]
-      ],
-      "price_seen_count": 1,
-      "price_signal": "buy"
-    },
-    {
-      "store": "T-Market",
-      "address": null,
-      "new_price": 2.48,
-      "new_price_eur": 1.27,
-      "old_price": null,
-      "old_price_eur": null,
-      "discount_pct": null,
-      "valid_from": null,
-      "valid_until": null,
-      "price_per_kg": 6.2,
-      "price_per_kg_eur": 3.17,
-      "source_type": "assortment",
-      "available_stores": [
-        "T-Market"
-      ],
-      "store_prices": [
-        {
-          "store": "T-Market",
-          "price": 2.48,
-          "price_eur": 1.27,
-          "old_price": null,
-          "old_price_eur": null,
-          "discount_pct": null,
-          "source_type": "assortment"
-        }
-      ],
-      "best_price_store": "T-Market",
-      "best_price": 2.48,
-      "comparison_count": 1,
-      "product_id": "tmarket-кисело-мляко-harmonica-bio-2-400г-400g",
-      "weight_grams": 400,
-      "weight_raw": "400г",
-      "name": "Кисело мляко HARMONICA bio 2% 400г",
-      "image": "https://glovo.dhmedia.io/image/global-catalog-glovo/nv-global-catalog/xe/c09e1a9a-d1b0-4f75-be15-9ef0d341b501.png",
-      "category": "dairy",
-      "emoji": "🥛",
-      "health_score": 7,
-      "is_food": true,
-      "is_junk": false,
-      "is_healthy": true,
-      "is_high_protein": true,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "diet_tags": [
-        "high_protein",
-        "vegetarian",
-        "budget"
-      ],
-      "macros": {
-        "kcal": 61,
-        "p": 3.5,
-        "f": 3.3,
-        "c": 4.7
-      },
-      "avg_price": 2.48,
-      "lowest_price": 2.48,
-      "lowest_price_date": "2026-11-24",
-      "price_history": [
-        [
-          "2026-11-24",
-          2.48,
-          null,
-          null
-        ]
-      ],
-      "price_seen_count": 1,
-      "price_signal": "buy"
-    },
-    {
       "store": "Kaufland",
       "address": null,
       "new_price": 2.49,
@@ -18305,14 +18335,14 @@ const OFFERS_DATA = {
       "address": null,
       "new_price": 2.52,
       "new_price_eur": 1.29,
-      "old_price": 3.83,
-      "old_price_eur": 1.96,
-      "discount_pct": 34,
-      "valid_from": "2026-12-08",
-      "valid_until": "2026-12-14",
+      "old_price": null,
+      "old_price_eur": null,
+      "discount_pct": null,
+      "valid_from": null,
+      "valid_until": null,
       "price_per_kg": null,
       "price_per_kg_eur": null,
-      "source_type": "promo",
+      "source_type": "assortment",
       "available_stores": [
         "T-Market"
       ],
@@ -18321,18 +18351,18 @@ const OFFERS_DATA = {
           "store": "T-Market",
           "price": 2.52,
           "price_eur": 1.29,
-          "old_price": 3.83,
-          "old_price_eur": 1.96,
-          "discount_pct": 34,
-          "source_type": "promo"
+          "old_price": null,
+          "old_price_eur": null,
+          "discount_pct": null,
+          "source_type": "assortment"
         }
       ],
       "best_price_store": "T-Market",
       "best_price": 2.52,
       "comparison_count": 1,
-      "product_id": "tmarket-банани-еквадор-кг-клас-i",
-      "name": "Банани, Еквадор, кг.(Клас I)",
-      "image": "https://cdn.metro-group.com/bg/bg_pim_311254001001_01.png?format=jpg&quality=80&dpi=72",
+      "product_id": "tmarket-моркови-кг-опс",
+      "name": "Моркови, кг. ОПС",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/09702481_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "category": "vegetable",
       "emoji": "🥦",
       "health_score": 7,
@@ -18345,144 +18375,27 @@ const OFFERS_DATA = {
       "is_bulk_worthy": false,
       "is_long_lasting": false,
       "diet_tags": [
-        "vegetarian"
+        "mediterranean"
       ],
       "macros": {
-        "kcal": 89,
-        "p": 1.1,
-        "f": 0.3,
-        "c": 23
+        "kcal": 41,
+        "p": 0.9,
+        "f": 0.2,
+        "c": 10
       },
-      "avg_price": 2.87,
+      "avg_price": 2.52,
       "lowest_price": 2.52,
-      "lowest_price_date": "2026-10-22",
+      "lowest_price_date": "2026-12-15",
       "price_history": [
         [
-          "2026-05-16",
-          2.72,
-          3.6,
-          24
-        ],
-        [
-          "2026-10-22",
+          "2026-12-15",
           2.52,
-          3.6,
-          30
-        ],
-        [
-          "2026-11-09",
-          3.6,
           null,
           null
-        ],
-        [
-          "2026-11-10",
-          2.52,
-          3.6,
-          30
-        ],
-        [
-          "2026-12-07",
-          2.64,
-          3.6,
-          27
-        ],
-        [
-          "2026-12-08",
-          3.6,
-          null,
-          null
-        ],
-        [
-          "2026-12-09",
-          2.52,
-          3.83,
-          34
         ]
       ],
-      "price_seen_count": 7,
+      "price_seen_count": 1,
       "price_signal": "buy"
-    },
-    {
-      "store": "T-Market",
-      "address": null,
-      "new_price": 2.54,
-      "new_price_eur": 1.3,
-      "old_price": null,
-      "old_price_eur": null,
-      "discount_pct": null,
-      "valid_from": null,
-      "valid_until": null,
-      "price_per_kg": 6.35,
-      "price_per_kg_eur": 3.25,
-      "source_type": "assortment",
-      "available_stores": [
-        "T-Market"
-      ],
-      "store_prices": [
-        {
-          "store": "T-Market",
-          "price": 2.54,
-          "price_eur": 1.3,
-          "old_price": null,
-          "old_price_eur": null,
-          "discount_pct": null,
-          "source_type": "assortment"
-        }
-      ],
-      "best_price_store": "T-Market",
-      "best_price": 2.54,
-      "comparison_count": 1,
-      "product_id": "tmarket-грах-зелен-extra-line-400гр-400g",
-      "weight_grams": 400,
-      "weight_raw": "400гр",
-      "name": "Грах зелен EXTRA LINE 400гр",
-      "image": "https://kaufland.media.schwarz/is/image/schwarz/20918496_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
-      "category": "legume",
-      "emoji": "🫘",
-      "health_score": 7,
-      "is_food": true,
-      "is_junk": false,
-      "is_healthy": true,
-      "is_high_protein": false,
-      "is_good_carb": true,
-      "is_good_fat": true,
-      "is_bulk_worthy": true,
-      "is_long_lasting": true,
-      "diet_tags": [
-        "budget"
-      ],
-      "macros": {
-        "kcal": 81,
-        "p": 5.4,
-        "f": 0.4,
-        "c": 14
-      },
-      "avg_price": 2.34,
-      "lowest_price": 1.94,
-      "lowest_price_date": "2026-11-30",
-      "price_history": [
-        [
-          "2026-05-16",
-          2.54,
-          null,
-          null
-        ],
-        [
-          "2026-11-30",
-          1.94,
-          2.54,
-          24
-        ],
-        [
-          "2026-12-01",
-          2.54,
-          null,
-          null
-        ]
-      ],
-      "price_seen_count": 3,
-      "price_signal": "wait"
     },
     {
       "store": "T-Market",
@@ -19168,6 +19081,70 @@ const OFFERS_DATA = {
       "price_signal": "buy"
     },
     {
+      "store": "T-Market",
+      "address": null,
+      "new_price": 2.91,
+      "new_price_eur": 1.49,
+      "old_price": 3.99,
+      "old_price_eur": 2.04,
+      "discount_pct": 27,
+      "valid_from": "2026-12-15",
+      "valid_until": "2026-12-21",
+      "price_per_kg": null,
+      "price_per_kg_eur": null,
+      "source_type": "promo",
+      "available_stores": [
+        "T-Market"
+      ],
+      "store_prices": [
+        {
+          "store": "T-Market",
+          "price": 2.91,
+          "price_eur": 1.49,
+          "old_price": 3.99,
+          "old_price_eur": 2.04,
+          "discount_pct": 27,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "T-Market",
+      "best_price": 2.91,
+      "comparison_count": 1,
+      "product_id": "tmarket-ябълки-червени-ред-чиф-полша-кг-клас-i",
+      "name": "Ябълки червени Ред Чиф Полша кг.(Клас I)",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/00078285_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "vegetable",
+      "emoji": "🥦",
+      "health_score": 7,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": true,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "macros": {
+        "kcal": 52,
+        "p": 0.3,
+        "f": 0.2,
+        "c": 14
+      },
+      "avg_price": 2.91,
+      "lowest_price": 2.91,
+      "lowest_price_date": "2026-12-15",
+      "price_history": [
+        [
+          "2026-12-15",
+          2.91,
+          3.99,
+          27
+        ]
+      ],
+      "price_seen_count": 1,
+      "price_signal": "buy"
+    },
+    {
       "store": "Kaufland",
       "address": null,
       "new_price": 2.99,
@@ -19585,9 +19562,9 @@ const OFFERS_DATA = {
       "best_price_store": "T-Market",
       "best_price": 2.99,
       "comparison_count": 1,
-      "product_id": "tmarket-портокали-кг-опс-гърция",
-      "name": "Портокали кг. ОПС Гърция",
-      "image": "https://tmarketonline.bg/cdn/img/products/45729/portokali-mreza-15kg-image_5fad25885eddd.jpeg?width=600&height=600&v=1777589927",
+      "product_id": "tmarket-ябълки-шарени-кг-полша-опс",
+      "name": "Ябълки Шарени кг. Полша ОПС",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/00078285_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "category": "vegetable",
       "emoji": "🥦",
       "health_score": 7,
@@ -19600,41 +19577,41 @@ const OFFERS_DATA = {
       "is_bulk_worthy": false,
       "is_long_lasting": false,
       "macros": {
-        "kcal": 47,
-        "p": 0.9,
-        "f": 0.1,
-        "c": 12
+        "kcal": 52,
+        "p": 0.3,
+        "f": 0.2,
+        "c": 14
       },
-      "avg_price": 2.69,
-      "lowest_price": 1.94,
-      "lowest_price_date": "2026-12-07",
+      "avg_price": 2.55,
+      "lowest_price": 1.86,
+      "lowest_price_date": "2026-11-24",
       "price_history": [
         [
+          "2026-11-17",
+          2.99,
+          null,
+          null
+        ],
+        [
           "2026-11-24",
+          1.86,
           2.99,
-          null,
-          null
-        ],
-        [
-          "2026-11-30",
-          2.52,
-          2.99,
-          16
-        ],
-        [
-          "2026-12-01",
-          2.99,
-          null,
-          null
+          38
         ],
         [
           "2026-12-07",
+          2.99,
+          null,
+          null
+        ],
+        [
+          "2026-12-08",
           1.94,
           2.99,
           35
         ],
         [
-          "2026-12-08",
+          "2026-12-15",
           2.99,
           null,
           null
@@ -20155,6 +20132,115 @@ const OFFERS_DATA = {
       "price_signal": "buy"
     },
     {
+      "store": "T-Market",
+      "address": null,
+      "new_price": 3.83,
+      "new_price_eur": 1.96,
+      "old_price": null,
+      "old_price_eur": null,
+      "discount_pct": null,
+      "valid_from": null,
+      "valid_until": null,
+      "price_per_kg": null,
+      "price_per_kg_eur": null,
+      "source_type": "assortment",
+      "available_stores": [
+        "T-Market"
+      ],
+      "store_prices": [
+        {
+          "store": "T-Market",
+          "price": 3.83,
+          "price_eur": 1.96,
+          "old_price": null,
+          "old_price_eur": null,
+          "discount_pct": null,
+          "source_type": "assortment"
+        }
+      ],
+      "best_price_store": "T-Market",
+      "best_price": 3.83,
+      "comparison_count": 1,
+      "product_id": "tmarket-банани-еквадор-кг-клас-i",
+      "name": "Банани, Еквадор, кг.(Клас I)",
+      "image": "https://cdn.metro-group.com/bg/bg_pim_311254001001_01.png?format=jpg&quality=80&dpi=72",
+      "category": "vegetable",
+      "emoji": "🥦",
+      "health_score": 7,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": true,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "diet_tags": [
+        "vegetarian"
+      ],
+      "macros": {
+        "kcal": 89,
+        "p": 1.1,
+        "f": 0.3,
+        "c": 23
+      },
+      "avg_price": 2.99,
+      "lowest_price": 2.52,
+      "lowest_price_date": "2026-10-22",
+      "price_history": [
+        [
+          "2026-05-16",
+          2.72,
+          3.6,
+          24
+        ],
+        [
+          "2026-10-22",
+          2.52,
+          3.6,
+          30
+        ],
+        [
+          "2026-11-09",
+          3.6,
+          null,
+          null
+        ],
+        [
+          "2026-11-10",
+          2.52,
+          3.6,
+          30
+        ],
+        [
+          "2026-12-07",
+          2.64,
+          3.6,
+          27
+        ],
+        [
+          "2026-12-08",
+          3.6,
+          null,
+          null
+        ],
+        [
+          "2026-12-09",
+          2.52,
+          3.83,
+          34
+        ],
+        [
+          "2026-12-15",
+          3.83,
+          null,
+          null
+        ]
+      ],
+      "price_seen_count": 8,
+      "price_signal": "wait"
+    },
+    {
       "store": "Kaufland",
       "address": null,
       "new_price": 3.99,
@@ -20216,152 +20302,6 @@ const OFFERS_DATA = {
       "price_history": [
         [
           "2026-11-23",
-          3.99,
-          null,
-          null
-        ]
-      ],
-      "price_seen_count": 1,
-      "price_signal": "buy"
-    },
-    {
-      "store": "T-Market",
-      "address": null,
-      "new_price": 3.99,
-      "new_price_eur": 2.04,
-      "old_price": null,
-      "old_price_eur": null,
-      "discount_pct": null,
-      "valid_from": null,
-      "valid_until": null,
-      "price_per_kg": null,
-      "price_per_kg_eur": null,
-      "source_type": "assortment",
-      "available_stores": [
-        "T-Market"
-      ],
-      "store_prices": [
-        {
-          "store": "T-Market",
-          "price": 3.99,
-          "price_eur": 2.04,
-          "old_price": null,
-          "old_price_eur": null,
-          "discount_pct": null,
-          "source_type": "assortment"
-        }
-      ],
-      "best_price_store": "T-Market",
-      "best_price": 3.99,
-      "comparison_count": 1,
-      "product_id": "tmarket-ябълки-златни-кг-полша-клас-i",
-      "name": "Ябълки Златни кг. Полша (Клас I )",
-      "image": "https://kaufland.media.schwarz/is/image/schwarz/00078285_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
-      "category": "vegetable",
-      "emoji": "🥦",
-      "health_score": 7,
-      "is_food": true,
-      "is_junk": false,
-      "is_healthy": true,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "macros": {
-        "kcal": 52,
-        "p": 0.3,
-        "f": 0.2,
-        "c": 14
-      },
-      "avg_price": 3.06,
-      "lowest_price": 2.13,
-      "lowest_price_date": "2026-11-17",
-      "price_history": [
-        [
-          "2026-11-17",
-          2.13,
-          3.99,
-          47
-        ],
-        [
-          "2026-11-24",
-          3.99,
-          null,
-          null
-        ],
-        [
-          "2026-12-07",
-          2.13,
-          3.99,
-          47
-        ],
-        [
-          "2026-12-08",
-          3.99,
-          null,
-          null
-        ]
-      ],
-      "price_seen_count": 4,
-      "price_signal": "wait"
-    },
-    {
-      "store": "T-Market",
-      "address": null,
-      "new_price": 3.99,
-      "new_price_eur": 2.04,
-      "old_price": null,
-      "old_price_eur": null,
-      "discount_pct": null,
-      "valid_from": null,
-      "valid_until": null,
-      "price_per_kg": null,
-      "price_per_kg_eur": null,
-      "source_type": "assortment",
-      "available_stores": [
-        "T-Market"
-      ],
-      "store_prices": [
-        {
-          "store": "T-Market",
-          "price": 3.99,
-          "price_eur": 2.04,
-          "old_price": null,
-          "old_price_eur": null,
-          "discount_pct": null,
-          "source_type": "assortment"
-        }
-      ],
-      "best_price_store": "T-Market",
-      "best_price": 3.99,
-      "comparison_count": 1,
-      "product_id": "tmarket-ябълки-червени-полша-кг-клас-i",
-      "name": "Ябълки червени,Полша кг. (Клас I)",
-      "image": "https://kaufland.media.schwarz/is/image/schwarz/00078285_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
-      "category": "vegetable",
-      "emoji": "🥦",
-      "health_score": 7,
-      "is_food": true,
-      "is_junk": false,
-      "is_healthy": true,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "macros": {
-        "kcal": 52,
-        "p": 0.3,
-        "f": 0.2,
-        "c": 14
-      },
-      "avg_price": 3.99,
-      "lowest_price": 3.99,
-      "lowest_price_date": "2026-05-16",
-      "price_history": [
-        [
-          "2026-05-16",
           3.99,
           null,
           null
@@ -20683,100 +20623,6 @@ const OFFERS_DATA = {
         ]
       ],
       "price_seen_count": 3,
-      "price_signal": "normal"
-    },
-    {
-      "store": "T-Market",
-      "address": null,
-      "new_price": 4.48,
-      "new_price_eur": 2.29,
-      "old_price": null,
-      "old_price_eur": null,
-      "discount_pct": null,
-      "valid_from": null,
-      "valid_until": null,
-      "price_per_kg": null,
-      "price_per_kg_eur": null,
-      "source_type": "assortment",
-      "available_stores": [
-        "T-Market"
-      ],
-      "store_prices": [
-        {
-          "store": "T-Market",
-          "price": 4.48,
-          "price_eur": 2.29,
-          "old_price": null,
-          "old_price_eur": null,
-          "discount_pct": null,
-          "source_type": "assortment"
-        }
-      ],
-      "best_price_store": "T-Market",
-      "best_price": 4.48,
-      "comparison_count": 1,
-      "product_id": "tmarket-червени-домати-кг-турция-клас-i",
-      "name": "Червени домати,кг. Турция Клас I",
-      "image": "https://kaufland.media.schwarz/is/image/schwarz/4049726102502_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
-      "category": "vegetable",
-      "emoji": "🥦",
-      "health_score": 7,
-      "is_food": true,
-      "is_junk": false,
-      "is_healthy": true,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "macros": {
-        "kcal": 18,
-        "p": 0.9,
-        "f": 0.2,
-        "c": 3.9
-      },
-      "avg_price": 4.37,
-      "lowest_price": 3.03,
-      "lowest_price_date": "2026-10-22",
-      "price_history": [
-        [
-          "2026-05-16",
-          6.43,
-          null,
-          null
-        ],
-        [
-          "2026-10-22",
-          3.03,
-          4.48,
-          32
-        ],
-        [
-          "2026-11-17",
-          3.89,
-          4.48,
-          13
-        ],
-        [
-          "2026-11-24",
-          4.48,
-          null,
-          null
-        ],
-        [
-          "2026-12-07",
-          3.89,
-          4.48,
-          13
-        ],
-        [
-          "2026-12-08",
-          4.48,
-          null,
-          null
-        ]
-      ],
-      "price_seen_count": 6,
       "price_signal": "normal"
     },
     {
@@ -22443,6 +22289,118 @@ const OFFERS_DATA = {
       "price_signal": "buy"
     },
     {
+      "store": "T-Market",
+      "address": null,
+      "new_price": 7.1,
+      "new_price_eur": 3.63,
+      "old_price": 8.35,
+      "old_price_eur": 4.27,
+      "discount_pct": 15,
+      "valid_from": "2026-12-15",
+      "valid_until": "2026-12-21",
+      "price_per_kg": 17.75,
+      "price_per_kg_eur": 9.08,
+      "source_type": "promo",
+      "available_stores": [
+        "T-Market"
+      ],
+      "store_prices": [
+        {
+          "store": "T-Market",
+          "price": 7.1,
+          "price_eur": 3.63,
+          "old_price": 8.35,
+          "old_price_eur": 4.27,
+          "discount_pct": 15,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "T-Market",
+      "best_price": 7.1,
+      "comparison_count": 1,
+      "product_id": "tmarket-краве-сирене-саяна-400гр-400g",
+      "weight_grams": 400,
+      "weight_raw": "400гр",
+      "name": "Краве сирене САЯНА 400гр",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/00048069C_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "dairy",
+      "emoji": "🥛",
+      "health_score": 7,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": true,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "diet_tags": [
+        "keto",
+        "vegetarian"
+      ],
+      "macros": {
+        "kcal": 264,
+        "p": 14,
+        "f": 22,
+        "c": 2
+      },
+      "avg_price": 7.46,
+      "lowest_price": 5.85,
+      "lowest_price_date": "2026-11-24",
+      "price_history": [
+        [
+          "2026-05-16",
+          7.9,
+          null,
+          null
+        ],
+        [
+          "2026-10-22",
+          8.35,
+          null,
+          null
+        ],
+        [
+          "2026-11-09",
+          7.1,
+          8.35,
+          15
+        ],
+        [
+          "2026-11-10",
+          8.35,
+          null,
+          null
+        ],
+        [
+          "2026-11-24",
+          5.85,
+          8.35,
+          30
+        ],
+        [
+          "2026-12-07",
+          6.69,
+          8.35,
+          20
+        ],
+        [
+          "2026-12-08",
+          8.35,
+          null,
+          null
+        ],
+        [
+          "2026-12-15",
+          7.1,
+          8.35,
+          15
+        ]
+      ],
+      "price_seen_count": 8,
+      "price_signal": "normal"
+    },
+    {
       "store": "Kaufland",
       "address": null,
       "new_price": 7.59,
@@ -22962,112 +22920,6 @@ const OFFERS_DATA = {
         ]
       ],
       "price_seen_count": 6,
-      "price_signal": "wait"
-    },
-    {
-      "store": "T-Market",
-      "address": null,
-      "new_price": 8.35,
-      "new_price_eur": 4.27,
-      "old_price": null,
-      "old_price_eur": null,
-      "discount_pct": null,
-      "valid_from": null,
-      "valid_until": null,
-      "price_per_kg": 20.87,
-      "price_per_kg_eur": 10.67,
-      "source_type": "assortment",
-      "available_stores": [
-        "T-Market"
-      ],
-      "store_prices": [
-        {
-          "store": "T-Market",
-          "price": 8.35,
-          "price_eur": 4.27,
-          "old_price": null,
-          "old_price_eur": null,
-          "discount_pct": null,
-          "source_type": "assortment"
-        }
-      ],
-      "best_price_store": "T-Market",
-      "best_price": 8.35,
-      "comparison_count": 1,
-      "product_id": "tmarket-краве-сирене-саяна-400гр-400g",
-      "weight_grams": 400,
-      "weight_raw": "400гр",
-      "name": "Краве сирене САЯНА 400гр",
-      "image": "https://kaufland.media.schwarz/is/image/schwarz/00048069C_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
-      "category": "dairy",
-      "emoji": "🥛",
-      "health_score": 7,
-      "is_food": true,
-      "is_junk": false,
-      "is_healthy": true,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "diet_tags": [
-        "keto",
-        "vegetarian"
-      ],
-      "macros": {
-        "kcal": 264,
-        "p": 14,
-        "f": 22,
-        "c": 2
-      },
-      "avg_price": 7.51,
-      "lowest_price": 5.85,
-      "lowest_price_date": "2026-11-24",
-      "price_history": [
-        [
-          "2026-05-16",
-          7.9,
-          null,
-          null
-        ],
-        [
-          "2026-10-22",
-          8.35,
-          null,
-          null
-        ],
-        [
-          "2026-11-09",
-          7.1,
-          8.35,
-          15
-        ],
-        [
-          "2026-11-10",
-          8.35,
-          null,
-          null
-        ],
-        [
-          "2026-11-24",
-          5.85,
-          8.35,
-          30
-        ],
-        [
-          "2026-12-07",
-          6.69,
-          8.35,
-          20
-        ],
-        [
-          "2026-12-08",
-          8.35,
-          null,
-          null
-        ]
-      ],
-      "price_seen_count": 7,
       "price_signal": "wait"
     },
     {
@@ -23923,15 +23775,15 @@ const OFFERS_DATA = {
     {
       "store": "T-Market",
       "address": null,
-      "new_price": 10.8,
-      "new_price_eur": 5.52,
+      "new_price": 10.89,
+      "new_price_eur": 5.57,
       "old_price": null,
       "old_price_eur": null,
       "discount_pct": null,
       "valid_from": null,
       "valid_until": null,
-      "price_per_kg": 27.0,
-      "price_per_kg_eur": 13.8,
+      "price_per_kg": 27.23,
+      "price_per_kg_eur": 13.92,
       "source_type": "assortment",
       "available_stores": [
         "T-Market"
@@ -23939,8 +23791,8 @@ const OFFERS_DATA = {
       "store_prices": [
         {
           "store": "T-Market",
-          "price": 10.8,
-          "price_eur": 5.52,
+          "price": 10.89,
+          "price_eur": 5.57,
           "old_price": null,
           "old_price_eur": null,
           "discount_pct": null,
@@ -23948,7 +23800,7 @@ const OFFERS_DATA = {
         }
       ],
       "best_price_store": "T-Market",
-      "best_price": 10.8,
+      "best_price": 10.89,
       "comparison_count": 1,
       "product_id": "tmarket-краве-сирене-булгарче-400-гр-400g",
       "weight_grams": 400,
@@ -23976,7 +23828,7 @@ const OFFERS_DATA = {
         "f": 22,
         "c": 2
       },
-      "avg_price": 9.49,
+      "avg_price": 9.66,
       "lowest_price": 7.02,
       "lowest_price_date": "2026-10-22",
       "price_history": [
@@ -24021,115 +23873,15 @@ const OFFERS_DATA = {
           10.8,
           null,
           null
-        ]
-      ],
-      "price_seen_count": 7,
-      "price_signal": "wait"
-    },
-    {
-      "store": "T-Market",
-      "address": null,
-      "new_price": 10.8,
-      "new_price_eur": 5.52,
-      "old_price": null,
-      "old_price_eur": null,
-      "discount_pct": null,
-      "valid_from": null,
-      "valid_until": null,
-      "price_per_kg": 27.0,
-      "price_per_kg_eur": 13.8,
-      "source_type": "assortment",
-      "available_stores": [
-        "T-Market"
-      ],
-      "store_prices": [
-        {
-          "store": "T-Market",
-          "price": 10.8,
-          "price_eur": 5.52,
-          "old_price": null,
-          "old_price_eur": null,
-          "discount_pct": null,
-          "source_type": "assortment"
-        }
-      ],
-      "best_price_store": "T-Market",
-      "best_price": 10.8,
-      "comparison_count": 1,
-      "product_id": "tmarket-краве-сирене-белииса-400г-400g",
-      "weight_grams": 400,
-      "weight_raw": "400г",
-      "name": "Краве сирене БЕЛИИСА 400г",
-      "image": "https://tmarketonline.bg/cdn/img/products/47615/krave-sirene-beliisa-na-gramaz-image_615d7096a7313.jpeg?width=1920&height=1920&v=1777589945",
-      "category": "dairy",
-      "emoji": "🥛",
-      "health_score": 7,
-      "is_food": true,
-      "is_junk": false,
-      "is_healthy": true,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "diet_tags": [
-        "keto",
-        "vegetarian"
-      ],
-      "macros": {
-        "kcal": 264,
-        "p": 14,
-        "f": 22,
-        "c": 2
-      },
-      "avg_price": 9.79,
-      "lowest_price": 8.64,
-      "lowest_price_date": "2026-12-07",
-      "price_history": [
-        [
-          "2026-05-16",
-          9.18,
-          10.8,
-          15
         ],
         [
-          "2026-10-22",
-          9.17,
-          10.8,
-          15
-        ],
-        [
-          "2026-11-09",
-          10.8,
-          null,
-          null
-        ],
-        [
-          "2026-11-10",
-          9.17,
-          10.8,
-          15
-        ],
-        [
-          "2026-11-17",
-          10.8,
-          null,
-          null
-        ],
-        [
-          "2026-12-07",
-          8.64,
-          10.8,
-          20
-        ],
-        [
-          "2026-12-08",
-          10.8,
+          "2026-12-15",
+          10.89,
           null,
           null
         ]
       ],
-      "price_seen_count": 7,
+      "price_seen_count": 8,
       "price_signal": "wait"
     },
     {
@@ -24294,6 +24046,118 @@ const OFFERS_DATA = {
         ]
       ],
       "price_seen_count": 4,
+      "price_signal": "wait"
+    },
+    {
+      "store": "T-Market",
+      "address": null,
+      "new_price": 11.15,
+      "new_price_eur": 5.7,
+      "old_price": null,
+      "old_price_eur": null,
+      "discount_pct": null,
+      "valid_from": null,
+      "valid_until": null,
+      "price_per_kg": 27.88,
+      "price_per_kg_eur": 14.25,
+      "source_type": "assortment",
+      "available_stores": [
+        "T-Market"
+      ],
+      "store_prices": [
+        {
+          "store": "T-Market",
+          "price": 11.15,
+          "price_eur": 5.7,
+          "old_price": null,
+          "old_price_eur": null,
+          "discount_pct": null,
+          "source_type": "assortment"
+        }
+      ],
+      "best_price_store": "T-Market",
+      "best_price": 11.15,
+      "comparison_count": 1,
+      "product_id": "tmarket-краве-сирене-белииса-400г-400g",
+      "weight_grams": 400,
+      "weight_raw": "400г",
+      "name": "Краве сирене БЕЛИИСА 400г",
+      "image": "https://tmarketonline.bg/cdn/img/products/47615/krave-sirene-beliisa-na-gramaz-image_615d7096a7313.jpeg?width=1920&height=1920&v=1777589945",
+      "category": "dairy",
+      "emoji": "🥛",
+      "health_score": 7,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": true,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "diet_tags": [
+        "keto",
+        "vegetarian"
+      ],
+      "macros": {
+        "kcal": 264,
+        "p": 14,
+        "f": 22,
+        "c": 2
+      },
+      "avg_price": 9.96,
+      "lowest_price": 8.64,
+      "lowest_price_date": "2026-12-07",
+      "price_history": [
+        [
+          "2026-05-16",
+          9.18,
+          10.8,
+          15
+        ],
+        [
+          "2026-10-22",
+          9.17,
+          10.8,
+          15
+        ],
+        [
+          "2026-11-09",
+          10.8,
+          null,
+          null
+        ],
+        [
+          "2026-11-10",
+          9.17,
+          10.8,
+          15
+        ],
+        [
+          "2026-11-17",
+          10.8,
+          null,
+          null
+        ],
+        [
+          "2026-12-07",
+          8.64,
+          10.8,
+          20
+        ],
+        [
+          "2026-12-08",
+          10.8,
+          null,
+          null
+        ],
+        [
+          "2026-12-15",
+          11.15,
+          null,
+          null
+        ]
+      ],
+      "price_seen_count": 8,
       "price_signal": "wait"
     },
     {
@@ -24609,118 +24473,6 @@ const OFFERS_DATA = {
       "price_signal": "buy"
     },
     {
-      "store": "T-Market",
-      "address": null,
-      "new_price": 12.5,
-      "new_price_eur": 6.39,
-      "old_price": 16.19,
-      "old_price_eur": 8.28,
-      "discount_pct": 23,
-      "valid_from": "2026-12-08",
-      "valid_until": "2026-12-14",
-      "price_per_kg": 17.86,
-      "price_per_kg_eur": 9.13,
-      "source_type": "promo",
-      "available_stores": [
-        "T-Market"
-      ],
-      "store_prices": [
-        {
-          "store": "T-Market",
-          "price": 12.5,
-          "price_eur": 6.39,
-          "old_price": 16.19,
-          "old_price_eur": 8.28,
-          "discount_pct": 23,
-          "source_type": "promo"
-        }
-      ],
-      "best_price_store": "T-Market",
-      "best_price": 12.5,
-      "comparison_count": 1,
-      "product_id": "tmarket-краве-сирене-маджаров-знп-700-г-700g",
-      "weight_grams": 700,
-      "weight_raw": "700 г",
-      "name": "Краве сирене МАДЖАРОВ ЗНП 700 г",
-      "image": "https://tmarketonline.bg/cdn/img/products/39893/krave-sirene-madzarov-po-bds-700-gr-6571d6c5555b4.jpeg?width=600&height=600&v=1777589990",
-      "category": "dairy",
-      "emoji": "🥛",
-      "health_score": 7,
-      "is_food": true,
-      "is_junk": false,
-      "is_healthy": true,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "diet_tags": [
-        "keto",
-        "vegetarian"
-      ],
-      "macros": {
-        "kcal": 264,
-        "p": 14,
-        "f": 22,
-        "c": 2
-      },
-      "avg_price": 14.4,
-      "lowest_price": 12.5,
-      "lowest_price_date": "2026-05-07",
-      "price_history": [
-        [
-          "2026-04-20",
-          16.19,
-          null,
-          null
-        ],
-        [
-          "2026-05-07",
-          12.5,
-          16.19,
-          23
-        ],
-        [
-          "2026-05-16",
-          16.19,
-          null,
-          null
-        ],
-        [
-          "2026-11-17",
-          12.5,
-          16.19,
-          23
-        ],
-        [
-          "2026-11-24",
-          16.19,
-          null,
-          null
-        ],
-        [
-          "2026-12-07",
-          12.95,
-          16.19,
-          20
-        ],
-        [
-          "2026-12-08",
-          16.19,
-          null,
-          null
-        ],
-        [
-          "2026-12-09",
-          12.5,
-          16.19,
-          23
-        ]
-      ],
-      "price_seen_count": 8,
-      "price_signal": "buy"
-    },
-    {
       "store": "Kaufland",
       "address": null,
       "new_price": 12.69,
@@ -24805,6 +24557,112 @@ const OFFERS_DATA = {
       ],
       "price_seen_count": 4,
       "price_signal": "buy"
+    },
+    {
+      "store": "T-Market",
+      "address": null,
+      "new_price": 12.93,
+      "new_price_eur": 6.61,
+      "old_price": 15.22,
+      "old_price_eur": 7.78,
+      "discount_pct": 15,
+      "valid_from": "2026-12-15",
+      "valid_until": "2026-12-21",
+      "price_per_kg": 18.47,
+      "price_per_kg_eur": 9.44,
+      "source_type": "promo",
+      "available_stores": [
+        "T-Market"
+      ],
+      "store_prices": [
+        {
+          "store": "T-Market",
+          "price": 12.93,
+          "price_eur": 6.61,
+          "old_price": 15.22,
+          "old_price_eur": 7.78,
+          "discount_pct": 15,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "T-Market",
+      "best_price": 12.93,
+      "comparison_count": 1,
+      "product_id": "tmarket-краве-сирене-саяна-знп-700гр-700g",
+      "weight_grams": 700,
+      "weight_raw": "700гр",
+      "name": "Краве сирене САЯНА ЗНП 700гр",
+      "image": "https://tmarketonline.bg/cdn/img/products/46457/krave-sirene-saana-bds-400-gr-685885d811227.jpeg?width=1920&height=1920&v=1777590020",
+      "category": "dairy",
+      "emoji": "🥛",
+      "health_score": 7,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": true,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "diet_tags": [
+        "keto",
+        "vegetarian"
+      ],
+      "macros": {
+        "kcal": 264,
+        "p": 14,
+        "f": 22,
+        "c": 2
+      },
+      "avg_price": 13.7,
+      "lowest_price": 12.17,
+      "lowest_price_date": "2026-12-07",
+      "price_history": [
+        [
+          "2026-05-16",
+          14.39,
+          null,
+          null
+        ],
+        [
+          "2026-10-22",
+          15.22,
+          null,
+          null
+        ],
+        [
+          "2026-11-09",
+          12.93,
+          15.22,
+          15
+        ],
+        [
+          "2026-11-10",
+          13.01,
+          15.22,
+          15
+        ],
+        [
+          "2026-12-07",
+          12.17,
+          15.22,
+          20
+        ],
+        [
+          "2026-12-08",
+          15.22,
+          null,
+          null
+        ],
+        [
+          "2026-12-15",
+          12.93,
+          15.22,
+          15
+        ]
+      ],
+      "price_seen_count": 7,
+      "price_signal": "normal"
     },
     {
       "store": "T-Market",
@@ -25223,6 +25081,216 @@ const OFFERS_DATA = {
     {
       "store": "T-Market",
       "address": null,
+      "new_price": 14.45,
+      "new_price_eur": 7.39,
+      "old_price": 17.0,
+      "old_price_eur": 8.69,
+      "discount_pct": 15,
+      "valid_from": "2026-12-15",
+      "valid_until": "2026-12-21",
+      "price_per_kg": 14.45,
+      "price_per_kg_eur": 7.39,
+      "source_type": "promo",
+      "available_stores": [
+        "T-Market"
+      ],
+      "store_prices": [
+        {
+          "store": "T-Market",
+          "price": 14.45,
+          "price_eur": 7.39,
+          "old_price": 17.0,
+          "old_price_eur": 8.69,
+          "discount_pct": 15,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "T-Market",
+      "best_price": 14.45,
+      "comparison_count": 1,
+      "product_id": "tmarket-краве-сирене-саяна-вак-кг",
+      "name": "*Краве сирене САЯНА вак,кг",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/00048069C_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "dairy",
+      "emoji": "🥛",
+      "health_score": 7,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": true,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "diet_tags": [
+        "keto",
+        "vegetarian"
+      ],
+      "macros": {
+        "kcal": 264,
+        "p": 14,
+        "f": 22,
+        "c": 2
+      },
+      "avg_price": 15.23,
+      "lowest_price": 12.5,
+      "lowest_price_date": "2026-11-17",
+      "price_history": [
+        [
+          "2026-05-16",
+          15.82,
+          null,
+          null
+        ],
+        [
+          "2026-11-09",
+          14.45,
+          17.0,
+          15
+        ],
+        [
+          "2026-11-10",
+          17.0,
+          null,
+          null
+        ],
+        [
+          "2026-11-17",
+          12.5,
+          17.0,
+          26
+        ],
+        [
+          "2026-11-24",
+          17.0,
+          null,
+          null
+        ],
+        [
+          "2026-12-07",
+          13.59,
+          17.0,
+          20
+        ],
+        [
+          "2026-12-08",
+          17.0,
+          null,
+          null
+        ],
+        [
+          "2026-12-15",
+          14.45,
+          17.0,
+          15
+        ]
+      ],
+      "price_seen_count": 8,
+      "price_signal": "normal"
+    },
+    {
+      "store": "T-Market",
+      "address": null,
+      "new_price": 14.53,
+      "new_price_eur": 7.43,
+      "old_price": 17.09,
+      "old_price_eur": 8.74,
+      "discount_pct": 15,
+      "valid_from": "2026-12-15",
+      "valid_until": "2026-12-21",
+      "price_per_kg": 18.16,
+      "price_per_kg_eur": 9.29,
+      "source_type": "promo",
+      "available_stores": [
+        "T-Market"
+      ],
+      "store_prices": [
+        {
+          "store": "T-Market",
+          "price": 14.53,
+          "price_eur": 7.43,
+          "old_price": 17.09,
+          "old_price_eur": 8.74,
+          "discount_pct": 15,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "T-Market",
+      "best_price": 14.53,
+      "comparison_count": 1,
+      "product_id": "tmarket-краве-сирене-саяна-знп-кутия-800гр-800g",
+      "weight_grams": 800,
+      "weight_raw": "800гр",
+      "name": "Краве сирене САЯНА ЗНП кутия 800гр",
+      "image": "https://tmarketonline.bg/cdn/img/products/48254/krave-sirene-saana-po-bds-v-kutia-800-gr-685885a4ea359.jpeg?width=1920&height=1920&v=1777590020",
+      "category": "dairy",
+      "emoji": "🥛",
+      "health_score": 7,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": true,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "diet_tags": [
+        "keto",
+        "vegetarian"
+      ],
+      "macros": {
+        "kcal": 264,
+        "p": 14,
+        "f": 22,
+        "c": 2
+      },
+      "avg_price": 15.67,
+      "lowest_price": 13.67,
+      "lowest_price_date": "2026-12-07",
+      "price_history": [
+        [
+          "2026-05-16",
+          17.09,
+          null,
+          null
+        ],
+        [
+          "2026-11-09",
+          14.53,
+          17.09,
+          15
+        ],
+        [
+          "2026-11-10",
+          17.09,
+          null,
+          null
+        ],
+        [
+          "2026-12-07",
+          13.67,
+          17.09,
+          20
+        ],
+        [
+          "2026-12-08",
+          17.09,
+          null,
+          null
+        ],
+        [
+          "2026-12-15",
+          14.53,
+          17.09,
+          15
+        ]
+      ],
+      "price_seen_count": 6,
+      "price_signal": "normal"
+    },
+    {
+      "store": "T-Market",
+      "address": null,
       "new_price": 14.92,
       "new_price_eur": 7.63,
       "old_price": null,
@@ -25435,106 +25503,6 @@ const OFFERS_DATA = {
     {
       "store": "T-Market",
       "address": null,
-      "new_price": 15.22,
-      "new_price_eur": 7.78,
-      "old_price": null,
-      "old_price_eur": null,
-      "discount_pct": null,
-      "valid_from": null,
-      "valid_until": null,
-      "price_per_kg": 21.74,
-      "price_per_kg_eur": 11.12,
-      "source_type": "assortment",
-      "available_stores": [
-        "T-Market"
-      ],
-      "store_prices": [
-        {
-          "store": "T-Market",
-          "price": 15.22,
-          "price_eur": 7.78,
-          "old_price": null,
-          "old_price_eur": null,
-          "discount_pct": null,
-          "source_type": "assortment"
-        }
-      ],
-      "best_price_store": "T-Market",
-      "best_price": 15.22,
-      "comparison_count": 1,
-      "product_id": "tmarket-краве-сирене-саяна-знп-700гр-700g",
-      "weight_grams": 700,
-      "weight_raw": "700гр",
-      "name": "Краве сирене САЯНА ЗНП 700гр",
-      "image": "https://tmarketonline.bg/cdn/img/products/46457/krave-sirene-saana-bds-400-gr-685885d811227.jpeg?width=1920&height=1920&v=1777590020",
-      "category": "dairy",
-      "emoji": "🥛",
-      "health_score": 7,
-      "is_food": true,
-      "is_junk": false,
-      "is_healthy": true,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "diet_tags": [
-        "keto",
-        "vegetarian"
-      ],
-      "macros": {
-        "kcal": 264,
-        "p": 14,
-        "f": 22,
-        "c": 2
-      },
-      "avg_price": 13.82,
-      "lowest_price": 12.17,
-      "lowest_price_date": "2026-12-07",
-      "price_history": [
-        [
-          "2026-05-16",
-          14.39,
-          null,
-          null
-        ],
-        [
-          "2026-10-22",
-          15.22,
-          null,
-          null
-        ],
-        [
-          "2026-11-09",
-          12.93,
-          15.22,
-          15
-        ],
-        [
-          "2026-11-10",
-          13.01,
-          15.22,
-          15
-        ],
-        [
-          "2026-12-07",
-          12.17,
-          15.22,
-          20
-        ],
-        [
-          "2026-12-08",
-          15.22,
-          null,
-          null
-        ]
-      ],
-      "price_seen_count": 6,
-      "price_signal": "wait"
-    },
-    {
-      "store": "T-Market",
-      "address": null,
       "new_price": 15.29,
       "new_price_eur": 7.82,
       "old_price": null,
@@ -25637,98 +25605,6 @@ const OFFERS_DATA = {
       ],
       "price_seen_count": 7,
       "price_signal": "normal"
-    },
-    {
-      "store": "T-Market",
-      "address": null,
-      "new_price": 15.29,
-      "new_price_eur": 7.82,
-      "old_price": null,
-      "old_price_eur": null,
-      "discount_pct": null,
-      "valid_from": null,
-      "valid_until": null,
-      "price_per_kg": 15.29,
-      "price_per_kg_eur": 7.82,
-      "source_type": "assortment",
-      "available_stores": [
-        "T-Market"
-      ],
-      "store_prices": [
-        {
-          "store": "T-Market",
-          "price": 15.29,
-          "price_eur": 7.82,
-          "old_price": null,
-          "old_price_eur": null,
-          "discount_pct": null,
-          "source_type": "assortment"
-        }
-      ],
-      "best_price_store": "T-Market",
-      "best_price": 15.29,
-      "comparison_count": 1,
-      "product_id": "tmarket-краве-сирене-дон-чепеларе-вак-кг",
-      "name": "*Краве сирене ДОН ЧЕПЕЛАРЕ вак,кг",
-      "image": "https://tmarketonline.bg/cdn/img/products/53118/krema-sirene-don-cepelare-125-g-656f8b64d1b3e.jpeg?width=600&height=600&v=1777589994",
-      "category": "dairy",
-      "emoji": "🥛",
-      "health_score": 7,
-      "is_food": true,
-      "is_junk": false,
-      "is_healthy": true,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "diet_tags": [
-        "keto",
-        "vegetarian"
-      ],
-      "macros": {
-        "kcal": 264,
-        "p": 14,
-        "f": 22,
-        "c": 2
-      },
-      "avg_price": 14.02,
-      "lowest_price": 12.11,
-      "lowest_price_date": "2026-11-10",
-      "price_history": [
-        [
-          "2026-05-16",
-          15.29,
-          null,
-          null
-        ],
-        [
-          "2026-11-10",
-          12.11,
-          15.29,
-          21
-        ],
-        [
-          "2026-11-17",
-          15.29,
-          null,
-          null
-        ],
-        [
-          "2026-12-07",
-          12.11,
-          15.29,
-          21
-        ],
-        [
-          "2026-12-08",
-          15.29,
-          null,
-          null
-        ]
-      ],
-      "price_seen_count": 5,
-      "price_signal": "wait"
     },
     {
       "store": "T-Market",
@@ -25893,6 +25769,118 @@ const OFFERS_DATA = {
       "price_signal": "normal"
     },
     {
+      "store": "T-Market",
+      "address": null,
+      "new_price": 16.19,
+      "new_price_eur": 8.28,
+      "old_price": null,
+      "old_price_eur": null,
+      "discount_pct": null,
+      "valid_from": null,
+      "valid_until": null,
+      "price_per_kg": 23.13,
+      "price_per_kg_eur": 11.83,
+      "source_type": "assortment",
+      "available_stores": [
+        "T-Market"
+      ],
+      "store_prices": [
+        {
+          "store": "T-Market",
+          "price": 16.19,
+          "price_eur": 8.28,
+          "old_price": null,
+          "old_price_eur": null,
+          "discount_pct": null,
+          "source_type": "assortment"
+        }
+      ],
+      "best_price_store": "T-Market",
+      "best_price": 16.19,
+      "comparison_count": 1,
+      "product_id": "tmarket-краве-сирене-маджаров-знп-700-г-700g",
+      "weight_grams": 700,
+      "weight_raw": "700 г",
+      "name": "Краве сирене МАДЖАРОВ ЗНП 700 г",
+      "image": "https://tmarketonline.bg/cdn/img/products/39893/krave-sirene-madzarov-po-bds-700-gr-6571d6c5555b4.jpeg?width=600&height=600&v=1777589990",
+      "category": "dairy",
+      "emoji": "🥛",
+      "health_score": 7,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": true,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "diet_tags": [
+        "keto",
+        "vegetarian"
+      ],
+      "macros": {
+        "kcal": 264,
+        "p": 14,
+        "f": 22,
+        "c": 2
+      },
+      "avg_price": 14.6,
+      "lowest_price": 12.5,
+      "lowest_price_date": "2026-05-07",
+      "price_history": [
+        [
+          "2026-05-07",
+          12.5,
+          16.19,
+          23
+        ],
+        [
+          "2026-05-16",
+          16.19,
+          null,
+          null
+        ],
+        [
+          "2026-11-17",
+          12.5,
+          16.19,
+          23
+        ],
+        [
+          "2026-11-24",
+          16.19,
+          null,
+          null
+        ],
+        [
+          "2026-12-07",
+          12.95,
+          16.19,
+          20
+        ],
+        [
+          "2026-12-08",
+          16.19,
+          null,
+          null
+        ],
+        [
+          "2026-12-09",
+          12.5,
+          16.19,
+          23
+        ],
+        [
+          "2026-12-15",
+          16.19,
+          null,
+          null
+        ]
+      ],
+      "price_seen_count": 9,
+      "price_signal": "wait"
+    },
+    {
       "store": "Kaufland",
       "address": null,
       "new_price": 16.35,
@@ -25969,15 +25957,15 @@ const OFFERS_DATA = {
     {
       "store": "T-Market",
       "address": null,
-      "new_price": 17.0,
-      "new_price_eur": 8.69,
+      "new_price": 16.45,
+      "new_price_eur": 8.41,
       "old_price": null,
       "old_price_eur": null,
       "discount_pct": null,
       "valid_from": null,
       "valid_until": null,
-      "price_per_kg": 17.0,
-      "price_per_kg_eur": 8.69,
+      "price_per_kg": 16.45,
+      "price_per_kg_eur": 8.41,
       "source_type": "assortment",
       "available_stores": [
         "T-Market"
@@ -25985,8 +25973,8 @@ const OFFERS_DATA = {
       "store_prices": [
         {
           "store": "T-Market",
-          "price": 17.0,
-          "price_eur": 8.69,
+          "price": 16.45,
+          "price_eur": 8.41,
           "old_price": null,
           "old_price_eur": null,
           "discount_pct": null,
@@ -25994,11 +25982,11 @@ const OFFERS_DATA = {
         }
       ],
       "best_price_store": "T-Market",
-      "best_price": 17.0,
+      "best_price": 16.45,
       "comparison_count": 1,
-      "product_id": "tmarket-краве-сирене-саяна-вак-кг",
-      "name": "*Краве сирене САЯНА вак,кг",
-      "image": "https://kaufland.media.schwarz/is/image/schwarz/00048069C_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "product_id": "tmarket-краве-сирене-дон-чепеларе-вак-кг",
+      "name": "*Краве сирене ДОН ЧЕПЕЛАРЕ вак,кг",
+      "image": "https://tmarketonline.bg/cdn/img/products/53118/krema-sirene-don-cepelare-125-g-656f8b64d1b3e.jpeg?width=600&height=600&v=1777589994",
       "category": "dairy",
       "emoji": "🥛",
       "health_score": 7,
@@ -26020,54 +26008,48 @@ const OFFERS_DATA = {
         "f": 22,
         "c": 2
       },
-      "avg_price": 15.34,
-      "lowest_price": 12.5,
-      "lowest_price_date": "2026-11-17",
+      "avg_price": 14.42,
+      "lowest_price": 12.11,
+      "lowest_price_date": "2026-11-10",
       "price_history": [
         [
           "2026-05-16",
-          15.82,
+          15.29,
           null,
           null
-        ],
-        [
-          "2026-11-09",
-          14.45,
-          17.0,
-          15
         ],
         [
           "2026-11-10",
-          17.0,
-          null,
-          null
+          12.11,
+          15.29,
+          21
         ],
         [
           "2026-11-17",
-          12.5,
-          17.0,
-          26
-        ],
-        [
-          "2026-11-24",
-          17.0,
+          15.29,
           null,
           null
         ],
         [
           "2026-12-07",
-          13.59,
-          17.0,
-          20
+          12.11,
+          15.29,
+          21
         ],
         [
           "2026-12-08",
-          17.0,
+          15.29,
+          null,
+          null
+        ],
+        [
+          "2026-12-15",
+          16.45,
           null,
           null
         ]
       ],
-      "price_seen_count": 7,
+      "price_seen_count": 6,
       "price_signal": "wait"
     },
     {
@@ -26244,100 +26226,6 @@ const OFFERS_DATA = {
         ]
       ],
       "price_seen_count": 3,
-      "price_signal": "normal"
-    },
-    {
-      "store": "T-Market",
-      "address": null,
-      "new_price": 17.09,
-      "new_price_eur": 8.74,
-      "old_price": null,
-      "old_price_eur": null,
-      "discount_pct": null,
-      "valid_from": null,
-      "valid_until": null,
-      "price_per_kg": 21.36,
-      "price_per_kg_eur": 10.92,
-      "source_type": "assortment",
-      "available_stores": [
-        "T-Market"
-      ],
-      "store_prices": [
-        {
-          "store": "T-Market",
-          "price": 17.09,
-          "price_eur": 8.74,
-          "old_price": null,
-          "old_price_eur": null,
-          "discount_pct": null,
-          "source_type": "assortment"
-        }
-      ],
-      "best_price_store": "T-Market",
-      "best_price": 17.09,
-      "comparison_count": 1,
-      "product_id": "tmarket-краве-сирене-саяна-знп-кутия-800гр-800g",
-      "weight_grams": 800,
-      "weight_raw": "800гр",
-      "name": "Краве сирене САЯНА ЗНП кутия 800гр",
-      "image": "https://tmarketonline.bg/cdn/img/products/48254/krave-sirene-saana-po-bds-v-kutia-800-gr-685885a4ea359.jpeg?width=1920&height=1920&v=1777590020",
-      "category": "dairy",
-      "emoji": "🥛",
-      "health_score": 7,
-      "is_food": true,
-      "is_junk": false,
-      "is_healthy": true,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "diet_tags": [
-        "keto",
-        "vegetarian"
-      ],
-      "macros": {
-        "kcal": 264,
-        "p": 14,
-        "f": 22,
-        "c": 2
-      },
-      "avg_price": 15.89,
-      "lowest_price": 13.67,
-      "lowest_price_date": "2026-12-07",
-      "price_history": [
-        [
-          "2026-05-16",
-          17.09,
-          null,
-          null
-        ],
-        [
-          "2026-11-09",
-          14.53,
-          17.09,
-          15
-        ],
-        [
-          "2026-11-10",
-          17.09,
-          null,
-          null
-        ],
-        [
-          "2026-12-07",
-          13.67,
-          17.09,
-          20
-        ],
-        [
-          "2026-12-08",
-          17.09,
-          null,
-          null
-        ]
-      ],
-      "price_seen_count": 5,
       "price_signal": "normal"
     },
     {
@@ -31021,81 +30909,6 @@ const OFFERS_DATA = {
     {
       "store": "T-Market",
       "address": null,
-      "new_price": 2.41,
-      "new_price_eur": 1.23,
-      "old_price": null,
-      "old_price_eur": null,
-      "discount_pct": null,
-      "valid_from": null,
-      "valid_until": null,
-      "price_per_kg": 3.44,
-      "price_per_kg_eur": 1.76,
-      "source_type": "assortment",
-      "available_stores": [
-        "T-Market"
-      ],
-      "store_prices": [
-        {
-          "store": "T-Market",
-          "price": 2.41,
-          "price_eur": 1.23,
-          "old_price": null,
-          "old_price_eur": null,
-          "discount_pct": null,
-          "source_type": "assortment"
-        }
-      ],
-      "best_price_store": "T-Market",
-      "best_price": 2.41,
-      "comparison_count": 1,
-      "product_id": "tmarket-хляб-аетос-бял-700г-700g",
-      "weight_grams": 700,
-      "weight_raw": "700г",
-      "name": "Хляб АЕТОС бял 700г",
-      "image": "https://tmarketonline.bg/cdn/img/products/45483/hlab-simid-bal-narazan-650gr-image_5f8853412609f.jpeg?width=1920&height=1920&v=1777589930",
-      "category": "bread",
-      "emoji": "🍞",
-      "health_score": 6,
-      "is_food": true,
-      "is_junk": false,
-      "is_healthy": true,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "diet_tags": [
-        "budget"
-      ],
-      "macros": {
-        "kcal": 265,
-        "p": 9,
-        "f": 3.2,
-        "c": 49
-      },
-      "avg_price": 2.33,
-      "lowest_price": 2.25,
-      "lowest_price_date": "2026-10-22",
-      "price_history": [
-        [
-          "2026-10-22",
-          2.25,
-          null,
-          null
-        ],
-        [
-          "2026-11-17",
-          2.41,
-          null,
-          null
-        ]
-      ],
-      "price_seen_count": 2,
-      "price_signal": "normal"
-    },
-    {
-      "store": "T-Market",
-      "address": null,
       "new_price": 2.48,
       "new_price_eur": 1.27,
       "old_price": null,
@@ -31889,90 +31702,6 @@ const OFFERS_DATA = {
       "price_signal": "buy"
     },
     {
-      "store": "T-Market",
-      "address": null,
-      "new_price": 3.31,
-      "new_price_eur": 1.69,
-      "old_price": 4.5,
-      "old_price_eur": 2.3,
-      "discount_pct": 26,
-      "valid_from": "2026-12-08",
-      "valid_until": "2026-12-14",
-      "price_per_kg": 8.27,
-      "price_per_kg_eur": 4.23,
-      "source_type": "promo",
-      "available_stores": [
-        "T-Market"
-      ],
-      "store_prices": [
-        {
-          "store": "T-Market",
-          "price": 3.31,
-          "price_eur": 1.69,
-          "old_price": 4.5,
-          "old_price_eur": 2.3,
-          "discount_pct": 26,
-          "source_type": "promo"
-        }
-      ],
-      "best_price_store": "T-Market",
-      "best_price": 3.31,
-      "comparison_count": 1,
-      "product_id": "tmarket-грах-bonduelle-400гр-400g",
-      "weight_grams": 400,
-      "weight_raw": "400гр",
-      "name": "Грах BONDUELLE 400гр",
-      "image": "https://glovo.dhmedia.io/image/global-catalog-glovo/nv-global-catalog/xe/53150b65-a545-4d20-bbbf-e781d0716707.png",
-      "category": "legume",
-      "emoji": "🫘",
-      "health_score": 6,
-      "is_food": true,
-      "is_junk": false,
-      "is_healthy": true,
-      "is_high_protein": false,
-      "is_good_carb": true,
-      "is_good_fat": false,
-      "is_bulk_worthy": true,
-      "is_long_lasting": true,
-      "macros": {
-        "kcal": 81,
-        "p": 5.4,
-        "f": 0.4,
-        "c": 14
-      },
-      "avg_price": 3.95,
-      "lowest_price": 3.31,
-      "lowest_price_date": "2026-12-08",
-      "price_history": [
-        [
-          "2026-05-16",
-          4.5,
-          null,
-          null
-        ],
-        [
-          "2026-11-10",
-          3.5,
-          4.5,
-          22
-        ],
-        [
-          "2026-11-17",
-          4.5,
-          null,
-          null
-        ],
-        [
-          "2026-12-08",
-          3.31,
-          4.5,
-          26
-        ]
-      ],
-      "price_seen_count": 4,
-      "price_signal": "buy"
-    },
-    {
       "store": "Kaufland",
       "address": null,
       "new_price": 3.48,
@@ -32081,82 +31810,6 @@ const OFFERS_DATA = {
         ]
       ],
       "price_seen_count": 8,
-      "price_signal": "buy"
-    },
-    {
-      "store": "T-Market",
-      "address": null,
-      "new_price": 3.5,
-      "new_price_eur": 1.79,
-      "old_price": 4.99,
-      "old_price_eur": 2.55,
-      "discount_pct": 30,
-      "valid_from": "2026-12-08",
-      "valid_until": "2026-12-14",
-      "price_per_kg": 3.5,
-      "price_per_kg_eur": 1.79,
-      "source_type": "promo",
-      "available_stores": [
-        "T-Market"
-      ],
-      "store_prices": [
-        {
-          "store": "T-Market",
-          "price": 3.5,
-          "price_eur": 1.79,
-          "old_price": 4.99,
-          "old_price_eur": 2.55,
-          "discount_pct": 30,
-          "source_type": "promo"
-        }
-      ],
-      "best_price_store": "T-Market",
-      "best_price": 3.5,
-      "comparison_count": 1,
-      "product_id": "tmarket-ориз-fiorre-бисерен-1кг-1000g",
-      "weight_grams": 1000,
-      "weight_raw": "1кг",
-      "name": "Ориз FIORRE Бисерен 1кг",
-      "image": "https://tmarketonline.bg/cdn/img/products/40364/oriz-fiorre-biseren-1-kg-6412e3bd0294a.jpeg?width=1920&height=1920&v=1777589969",
-      "category": "grain",
-      "emoji": "🌾",
-      "health_score": 6,
-      "is_food": true,
-      "is_junk": false,
-      "is_healthy": true,
-      "is_high_protein": false,
-      "is_good_carb": true,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": true,
-      "diet_tags": [
-        "vegetarian",
-        "budget"
-      ],
-      "macros": {
-        "kcal": 130,
-        "p": 2.7,
-        "f": 0.3,
-        "c": 28
-      },
-      "avg_price": 4.25,
-      "lowest_price": 3.5,
-      "lowest_price_date": "2026-12-08",
-      "price_history": [
-        [
-          "2026-05-16",
-          4.99,
-          null,
-          null
-        ],
-        [
-          "2026-12-08",
-          3.5,
-          4.99,
-          30
-        ]
-      ],
-      "price_seen_count": 2,
       "price_signal": "buy"
     },
     {
@@ -32417,6 +32070,178 @@ const OFFERS_DATA = {
       ],
       "price_seen_count": 3,
       "price_signal": "normal"
+    },
+    {
+      "store": "T-Market",
+      "address": null,
+      "new_price": 4.5,
+      "new_price_eur": 2.3,
+      "old_price": null,
+      "old_price_eur": null,
+      "discount_pct": null,
+      "valid_from": null,
+      "valid_until": null,
+      "price_per_kg": 11.25,
+      "price_per_kg_eur": 5.75,
+      "source_type": "assortment",
+      "available_stores": [
+        "T-Market"
+      ],
+      "store_prices": [
+        {
+          "store": "T-Market",
+          "price": 4.5,
+          "price_eur": 2.3,
+          "old_price": null,
+          "old_price_eur": null,
+          "discount_pct": null,
+          "source_type": "assortment"
+        }
+      ],
+      "best_price_store": "T-Market",
+      "best_price": 4.5,
+      "comparison_count": 1,
+      "product_id": "tmarket-грах-bonduelle-400гр-400g",
+      "weight_grams": 400,
+      "weight_raw": "400гр",
+      "name": "Грах BONDUELLE 400гр",
+      "image": "https://glovo.dhmedia.io/image/global-catalog-glovo/nv-global-catalog/xe/53150b65-a545-4d20-bbbf-e781d0716707.png",
+      "category": "legume",
+      "emoji": "🫘",
+      "health_score": 6,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": true,
+      "is_high_protein": false,
+      "is_good_carb": true,
+      "is_good_fat": false,
+      "is_bulk_worthy": true,
+      "is_long_lasting": true,
+      "macros": {
+        "kcal": 81,
+        "p": 5.4,
+        "f": 0.4,
+        "c": 14
+      },
+      "avg_price": 4.06,
+      "lowest_price": 3.31,
+      "lowest_price_date": "2026-12-08",
+      "price_history": [
+        [
+          "2026-05-16",
+          4.5,
+          null,
+          null
+        ],
+        [
+          "2026-11-10",
+          3.5,
+          4.5,
+          22
+        ],
+        [
+          "2026-11-17",
+          4.5,
+          null,
+          null
+        ],
+        [
+          "2026-12-08",
+          3.31,
+          4.5,
+          26
+        ],
+        [
+          "2026-12-15",
+          4.5,
+          null,
+          null
+        ]
+      ],
+      "price_seen_count": 5,
+      "price_signal": "wait"
+    },
+    {
+      "store": "T-Market",
+      "address": null,
+      "new_price": 4.99,
+      "new_price_eur": 2.55,
+      "old_price": null,
+      "old_price_eur": null,
+      "discount_pct": null,
+      "valid_from": null,
+      "valid_until": null,
+      "price_per_kg": 4.99,
+      "price_per_kg_eur": 2.55,
+      "source_type": "assortment",
+      "available_stores": [
+        "T-Market"
+      ],
+      "store_prices": [
+        {
+          "store": "T-Market",
+          "price": 4.99,
+          "price_eur": 2.55,
+          "old_price": null,
+          "old_price_eur": null,
+          "discount_pct": null,
+          "source_type": "assortment"
+        }
+      ],
+      "best_price_store": "T-Market",
+      "best_price": 4.99,
+      "comparison_count": 1,
+      "product_id": "tmarket-ориз-fiorre-бисерен-1кг-1000g",
+      "weight_grams": 1000,
+      "weight_raw": "1кг",
+      "name": "Ориз FIORRE Бисерен 1кг",
+      "image": "https://tmarketonline.bg/cdn/img/products/40364/oriz-fiorre-biseren-1-kg-6412e3bd0294a.jpeg?width=1920&height=1920&v=1777589969",
+      "category": "grain",
+      "emoji": "🌾",
+      "health_score": 6,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": true,
+      "is_high_protein": false,
+      "is_good_carb": true,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": true,
+      "diet_tags": [
+        "vegetarian",
+        "budget"
+      ],
+      "macros": {
+        "kcal": 130,
+        "p": 2.7,
+        "f": 0.3,
+        "c": 28
+      },
+      "avg_price": 4.49,
+      "lowest_price": 3.5,
+      "lowest_price_date": "2026-12-08",
+      "price_history": [
+        [
+          "2026-05-16",
+          4.99,
+          null,
+          null
+        ],
+        [
+          "2026-12-08",
+          3.5,
+          4.99,
+          30
+        ],
+        [
+          "2026-12-15",
+          4.99,
+          null,
+          null
+        ]
+      ],
+      "price_seen_count": 3,
+      "price_signal": "wait"
     },
     {
       "store": "T-Market",
@@ -34014,6 +33839,100 @@ const OFFERS_DATA = {
       "price_signal": "buy"
     },
     {
+      "store": "T-Market",
+      "address": null,
+      "new_price": 0.76,
+      "new_price_eur": 0.39,
+      "old_price": 1.0,
+      "old_price_eur": 0.51,
+      "discount_pct": 24,
+      "valid_from": "2026-12-15",
+      "valid_until": "2026-12-21",
+      "price_per_kg": null,
+      "price_per_kg_eur": null,
+      "source_type": "promo",
+      "available_stores": [
+        "T-Market"
+      ],
+      "store_prices": [
+        {
+          "store": "T-Market",
+          "price": 0.76,
+          "price_eur": 0.39,
+          "old_price": 1.0,
+          "old_price_eur": 0.51,
+          "discount_pct": 24,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "T-Market",
+      "best_price": 0.76,
+      "comparison_count": 1,
+      "product_id": "tmarket-кроасан-с-масло-тт-бр",
+      "name": "Кроасан с масло ТТ бр",
+      "image": "https://tmarketonline.bg/cdn/img/products/55937/kroasan-s-maslo-mini-tt-br-686afce4c0cb2.jpeg?width=600&height=600&v=1777590017",
+      "category": "grain",
+      "emoji": "🌾",
+      "health_score": 5,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": true,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": true,
+      "macros": {
+        "kcal": 717,
+        "p": 0.9,
+        "f": 81,
+        "c": 0.1
+      },
+      "avg_price": 0.88,
+      "lowest_price": 0.76,
+      "lowest_price_date": "2026-10-22",
+      "price_history": [
+        [
+          "2026-05-16",
+          1.0,
+          null,
+          null
+        ],
+        [
+          "2026-10-22",
+          0.76,
+          1.0,
+          24
+        ],
+        [
+          "2026-11-09",
+          1.0,
+          null,
+          null
+        ],
+        [
+          "2026-11-17",
+          0.76,
+          1.0,
+          24
+        ],
+        [
+          "2026-11-24",
+          1.0,
+          null,
+          null
+        ],
+        [
+          "2026-12-15",
+          0.76,
+          1.0,
+          24
+        ]
+      ],
+      "price_seen_count": 6,
+      "price_signal": "buy"
+    },
+    {
       "store": "Kaufland",
       "address": null,
       "new_price": 0.89,
@@ -34514,94 +34433,6 @@ const OFFERS_DATA = {
       ],
       "price_seen_count": 3,
       "price_signal": "buy"
-    },
-    {
-      "store": "T-Market",
-      "address": null,
-      "new_price": 1.0,
-      "new_price_eur": 0.51,
-      "old_price": null,
-      "old_price_eur": null,
-      "discount_pct": null,
-      "valid_from": null,
-      "valid_until": null,
-      "price_per_kg": null,
-      "price_per_kg_eur": null,
-      "source_type": "assortment",
-      "available_stores": [
-        "T-Market"
-      ],
-      "store_prices": [
-        {
-          "store": "T-Market",
-          "price": 1.0,
-          "price_eur": 0.51,
-          "old_price": null,
-          "old_price_eur": null,
-          "discount_pct": null,
-          "source_type": "assortment"
-        }
-      ],
-      "best_price_store": "T-Market",
-      "best_price": 1.0,
-      "comparison_count": 1,
-      "product_id": "tmarket-кроасан-с-масло-тт-бр",
-      "name": "Кроасан с масло ТТ бр",
-      "image": "https://tmarketonline.bg/cdn/img/products/55937/kroasan-s-maslo-mini-tt-br-686afce4c0cb2.jpeg?width=600&height=600&v=1777590017",
-      "category": "grain",
-      "emoji": "🌾",
-      "health_score": 5,
-      "is_food": true,
-      "is_junk": false,
-      "is_healthy": true,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": true,
-      "macros": {
-        "kcal": 717,
-        "p": 0.9,
-        "f": 81,
-        "c": 0.1
-      },
-      "avg_price": 0.9,
-      "lowest_price": 0.76,
-      "lowest_price_date": "2026-10-22",
-      "price_history": [
-        [
-          "2026-05-16",
-          1.0,
-          null,
-          null
-        ],
-        [
-          "2026-10-22",
-          0.76,
-          1.0,
-          24
-        ],
-        [
-          "2026-11-09",
-          1.0,
-          null,
-          null
-        ],
-        [
-          "2026-11-17",
-          0.76,
-          1.0,
-          24
-        ],
-        [
-          "2026-11-24",
-          1.0,
-          null,
-          null
-        ]
-      ],
-      "price_seen_count": 5,
-      "price_signal": "wait"
     },
     {
       "store": "T-Market",
@@ -35760,6 +35591,276 @@ const OFFERS_DATA = {
       "price_signal": "buy"
     },
     {
+      "store": "T-Market",
+      "address": null,
+      "new_price": 1.35,
+      "new_price_eur": 0.69,
+      "old_price": 2.35,
+      "old_price_eur": 1.2,
+      "discount_pct": 43,
+      "valid_from": "2026-12-15",
+      "valid_until": "2026-12-21",
+      "price_per_kg": 15.0,
+      "price_per_kg_eur": 7.67,
+      "source_type": "promo",
+      "available_stores": [
+        "T-Market"
+      ],
+      "store_prices": [
+        {
+          "store": "T-Market",
+          "price": 1.35,
+          "price_eur": 0.69,
+          "old_price": 2.35,
+          "old_price_eur": 1.2,
+          "discount_pct": 43,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "T-Market",
+      "best_price": 1.35,
+      "comparison_count": 1,
+      "product_id": "tmarket-сапун-palmolive-massage-90гр-90g",
+      "weight_grams": 90,
+      "weight_raw": "90гр",
+      "name": "Сапун PALMOLIVE Massage 90гр",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/3800024049255_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "hygiene",
+      "emoji": "🧴",
+      "health_score": 5,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": true,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": true,
+      "avg_price": 1.85,
+      "lowest_price": 1.35,
+      "lowest_price_date": "2026-10-22",
+      "price_history": [
+        [
+          "2026-05-16",
+          2.35,
+          null,
+          null
+        ],
+        [
+          "2026-10-22",
+          1.35,
+          2.35,
+          43
+        ],
+        [
+          "2026-11-09",
+          2.35,
+          null,
+          null
+        ],
+        [
+          "2026-11-17",
+          1.35,
+          2.35,
+          43
+        ],
+        [
+          "2026-11-24",
+          2.35,
+          null,
+          null
+        ],
+        [
+          "2026-12-15",
+          1.35,
+          2.35,
+          43
+        ]
+      ],
+      "price_seen_count": 6,
+      "price_signal": "buy"
+    },
+    {
+      "store": "T-Market",
+      "address": null,
+      "new_price": 1.35,
+      "new_price_eur": 0.69,
+      "old_price": 2.35,
+      "old_price_eur": 1.2,
+      "discount_pct": 43,
+      "valid_from": "2026-12-15",
+      "valid_until": "2026-12-21",
+      "price_per_kg": 15.0,
+      "price_per_kg_eur": 7.67,
+      "source_type": "promo",
+      "available_stores": [
+        "T-Market"
+      ],
+      "store_prices": [
+        {
+          "store": "T-Market",
+          "price": 1.35,
+          "price_eur": 0.69,
+          "old_price": 2.35,
+          "old_price_eur": 1.2,
+          "discount_pct": 43,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "T-Market",
+      "best_price": 1.35,
+      "comparison_count": 1,
+      "product_id": "tmarket-сапун-palmolive-camomile-vit-e-90гр-90g",
+      "weight_grams": 90,
+      "weight_raw": "90гр",
+      "name": "Сапун PALMOLIVE Camomile&Vit. E 90гр",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/3800024049255_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "hygiene",
+      "emoji": "🧴",
+      "health_score": 5,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": true,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": true,
+      "avg_price": 1.85,
+      "lowest_price": 1.35,
+      "lowest_price_date": "2026-10-22",
+      "price_history": [
+        [
+          "2026-05-16",
+          2.35,
+          null,
+          null
+        ],
+        [
+          "2026-10-22",
+          1.35,
+          2.35,
+          43
+        ],
+        [
+          "2026-11-09",
+          2.35,
+          null,
+          null
+        ],
+        [
+          "2026-11-17",
+          1.35,
+          2.35,
+          43
+        ],
+        [
+          "2026-11-24",
+          2.35,
+          null,
+          null
+        ],
+        [
+          "2026-12-15",
+          1.35,
+          2.35,
+          43
+        ]
+      ],
+      "price_seen_count": 6,
+      "price_signal": "buy"
+    },
+    {
+      "store": "T-Market",
+      "address": null,
+      "new_price": 1.35,
+      "new_price_eur": 0.69,
+      "old_price": 2.35,
+      "old_price_eur": 1.2,
+      "discount_pct": 43,
+      "valid_from": "2026-12-15",
+      "valid_until": "2026-12-21",
+      "price_per_kg": 15.0,
+      "price_per_kg_eur": 7.67,
+      "source_type": "promo",
+      "available_stores": [
+        "T-Market"
+      ],
+      "store_prices": [
+        {
+          "store": "T-Market",
+          "price": 1.35,
+          "price_eur": 0.69,
+          "old_price": 2.35,
+          "old_price_eur": 1.2,
+          "discount_pct": 43,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "T-Market",
+      "best_price": 1.35,
+      "comparison_count": 1,
+      "product_id": "tmarket-сапун-palmolive-milk-honey-90гр-90g",
+      "weight_grams": 90,
+      "weight_raw": "90гр",
+      "name": "Сапун PALMOLIVE Milk&Honey 90гр",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/3800024049255_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "hygiene",
+      "emoji": "🧴",
+      "health_score": 5,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": true,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": true,
+      "avg_price": 1.85,
+      "lowest_price": 1.35,
+      "lowest_price_date": "2026-10-22",
+      "price_history": [
+        [
+          "2026-05-16",
+          2.35,
+          null,
+          null
+        ],
+        [
+          "2026-10-22",
+          1.35,
+          2.35,
+          43
+        ],
+        [
+          "2026-11-09",
+          2.35,
+          null,
+          null
+        ],
+        [
+          "2026-11-17",
+          1.35,
+          2.35,
+          43
+        ],
+        [
+          "2026-11-24",
+          2.35,
+          null,
+          null
+        ],
+        [
+          "2026-12-15",
+          1.35,
+          2.35,
+          43
+        ]
+      ],
+      "price_seen_count": 6,
+      "price_signal": "buy"
+    },
+    {
       "store": "Kaufland",
       "address": null,
       "new_price": 1.49,
@@ -36505,13 +36606,13 @@ const OFFERS_DATA = {
       "address": null,
       "new_price": 1.74,
       "new_price_eur": 0.89,
-      "old_price": 3.56,
-      "old_price_eur": 1.82,
-      "discount_pct": 51,
-      "valid_from": "2026-12-08",
-      "valid_until": "2026-12-14",
-      "price_per_kg": 3.48,
-      "price_per_kg_eur": 1.78,
+      "old_price": 2.25,
+      "old_price_eur": 1.15,
+      "discount_pct": 23,
+      "valid_from": "2026-12-15",
+      "valid_until": "2026-12-21",
+      "price_per_kg": 1.74,
+      "price_per_kg_eur": 0.89,
       "source_type": "promo",
       "available_stores": [
         "T-Market"
@@ -36521,20 +36622,20 @@ const OFFERS_DATA = {
           "store": "T-Market",
           "price": 1.74,
           "price_eur": 0.89,
-          "old_price": 3.56,
-          "old_price_eur": 1.82,
-          "discount_pct": 51,
+          "old_price": 2.25,
+          "old_price_eur": 1.15,
+          "discount_pct": 23,
           "source_type": "promo"
         }
       ],
       "best_price_store": "T-Market",
       "best_price": 1.74,
       "comparison_count": 1,
-      "product_id": "tmarket-спагети-divella-ristorante-500г-500g",
-      "weight_grams": 500,
-      "weight_raw": "500г",
-      "name": "Спагети DIVELLA ristorante 500г",
-      "image": "https://tmarketonline.bg/cdn/img/products/48869/spageti-divella-ristorante-500gr-62f3d726f34e2.jpeg?width=600&height=600&v=1777589959",
+      "product_id": "tmarket-брашно-софия-мел-eкстра-1-кг-1000g",
+      "weight_grams": 1000,
+      "weight_raw": "1 кг",
+      "name": "Брашно СОФИЯ МЕЛ eкстра 1 кг",
+      "image": "https://tmarketonline.bg/cdn/img/products/40221/brasno-sofia-mel-ekstra-1-kg-69384c1d1be89.png?width=600&height=600&v=1777590028",
       "category": "grain",
       "emoji": "🌾",
       "health_score": 5,
@@ -36542,7 +36643,7 @@ const OFFERS_DATA = {
       "is_junk": false,
       "is_healthy": true,
       "is_high_protein": false,
-      "is_good_carb": true,
+      "is_good_carb": false,
       "is_good_fat": false,
       "is_bulk_worthy": false,
       "is_long_lasting": true,
@@ -36550,347 +36651,50 @@ const OFFERS_DATA = {
         "budget"
       ],
       "macros": {
-        "kcal": 131,
-        "p": 5,
-        "f": 1.1,
-        "c": 25
+        "kcal": 364,
+        "p": 10,
+        "f": 1,
+        "c": 76
       },
-      "avg_price": 2.66,
+      "avg_price": 2.0,
       "lowest_price": 1.74,
-      "lowest_price_date": "2026-12-08",
+      "lowest_price_date": "2026-10-22",
       "price_history": [
         [
-          "2026-05-16",
-          3.56,
+          "2026-04-20",
+          2.25,
           null,
           null
         ],
         [
           "2026-10-22",
-          1.78,
-          3.56,
-          50
+          1.74,
+          2.25,
+          23
         ],
         [
           "2026-11-09",
-          3.56,
+          2.25,
           null,
           null
-        ],
-        [
-          "2026-11-10",
-          1.78,
-          3.56,
-          50
         ],
         [
           "2026-11-17",
-          3.56,
-          null,
-          null
-        ],
-        [
-          "2026-12-08",
           1.74,
-          3.56,
-          51
-        ]
-      ],
-      "price_seen_count": 6,
-      "price_signal": "buy"
-    },
-    {
-      "store": "T-Market",
-      "address": null,
-      "new_price": 1.74,
-      "new_price_eur": 0.89,
-      "old_price": 3.56,
-      "old_price_eur": 1.82,
-      "discount_pct": 51,
-      "valid_from": "2026-12-08",
-      "valid_until": "2026-12-14",
-      "price_per_kg": 3.48,
-      "price_per_kg_eur": 1.78,
-      "source_type": "promo",
-      "available_stores": [
-        "T-Market"
-      ],
-      "store_prices": [
-        {
-          "store": "T-Market",
-          "price": 1.74,
-          "price_eur": 0.89,
-          "old_price": 3.56,
-          "old_price_eur": 1.82,
-          "discount_pct": 51,
-          "source_type": "promo"
-        }
-      ],
-      "best_price_store": "T-Market",
-      "best_price": 1.74,
-      "comparison_count": 1,
-      "product_id": "tmarket-макарони-divella-pene-rigate-500г-500g",
-      "weight_grams": 500,
-      "weight_raw": "500г",
-      "name": "Макарони DIVELLA Pene Rigate 500г",
-      "image": "https://tmarketonline.bg/cdn/img/products/48870/makaroni-divella-pene-rigate-500gr-62f3d76ee71e9.jpeg?width=600&height=600&v=1777589959",
-      "category": "grain",
-      "emoji": "🌾",
-      "health_score": 5,
-      "is_food": true,
-      "is_junk": false,
-      "is_healthy": true,
-      "is_high_protein": false,
-      "is_good_carb": true,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": true,
-      "diet_tags": [
-        "budget"
-      ],
-      "macros": {
-        "kcal": 131,
-        "p": 5,
-        "f": 1.1,
-        "c": 25
-      },
-      "avg_price": 2.66,
-      "lowest_price": 1.74,
-      "lowest_price_date": "2026-12-08",
-      "price_history": [
+          2.25,
+          23
+        ],
         [
-          "2026-05-16",
-          3.56,
+          "2026-11-24",
+          2.25,
           null,
           null
         ],
         [
-          "2026-10-22",
-          1.78,
-          3.56,
-          50
-        ],
-        [
-          "2026-11-09",
-          3.56,
-          null,
-          null
-        ],
-        [
-          "2026-11-10",
-          1.78,
-          3.56,
-          50
-        ],
-        [
-          "2026-11-17",
-          3.56,
-          null,
-          null
-        ],
-        [
-          "2026-12-08",
+          "2026-12-15",
           1.74,
-          3.56,
-          51
-        ]
-      ],
-      "price_seen_count": 6,
-      "price_signal": "buy"
-    },
-    {
-      "store": "T-Market",
-      "address": null,
-      "new_price": 1.74,
-      "new_price_eur": 0.89,
-      "old_price": 3.56,
-      "old_price_eur": 1.82,
-      "discount_pct": 51,
-      "valid_from": "2026-12-08",
-      "valid_until": "2026-12-14",
-      "price_per_kg": 3.48,
-      "price_per_kg_eur": 1.78,
-      "source_type": "promo",
-      "available_stores": [
-        "T-Market"
-      ],
-      "store_prices": [
-        {
-          "store": "T-Market",
-          "price": 1.74,
-          "price_eur": 0.89,
-          "old_price": 3.56,
-          "old_price_eur": 1.82,
-          "discount_pct": 51,
-          "source_type": "promo"
-        }
-      ],
-      "best_price_store": "T-Market",
-      "best_price": 1.74,
-      "comparison_count": 1,
-      "product_id": "tmarket-макарони-divella-gomiti-500г-500g",
-      "weight_grams": 500,
-      "weight_raw": "500г",
-      "name": "Макарони DIVELLA Gomiti 500г",
-      "image": "https://tmarketonline.bg/cdn/img/products/48871/makaroni-divella-gomiti-500gr-62f3d7c7599be.jpeg?width=600&height=600&v=1777589959",
-      "category": "grain",
-      "emoji": "🌾",
-      "health_score": 5,
-      "is_food": true,
-      "is_junk": false,
-      "is_healthy": true,
-      "is_high_protein": false,
-      "is_good_carb": true,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": true,
-      "diet_tags": [
-        "budget"
-      ],
-      "macros": {
-        "kcal": 131,
-        "p": 5,
-        "f": 1.1,
-        "c": 25
-      },
-      "avg_price": 2.66,
-      "lowest_price": 1.74,
-      "lowest_price_date": "2026-12-08",
-      "price_history": [
-        [
-          "2026-05-16",
-          3.56,
-          null,
-          null
-        ],
-        [
-          "2026-10-22",
-          1.78,
-          3.56,
-          50
-        ],
-        [
-          "2026-11-09",
-          3.56,
-          null,
-          null
-        ],
-        [
-          "2026-11-10",
-          1.78,
-          3.56,
-          50
-        ],
-        [
-          "2026-11-17",
-          3.56,
-          null,
-          null
-        ],
-        [
-          "2026-12-08",
-          1.74,
-          3.56,
-          51
-        ]
-      ],
-      "price_seen_count": 6,
-      "price_signal": "buy"
-    },
-    {
-      "store": "T-Market",
-      "address": null,
-      "new_price": 1.74,
-      "new_price_eur": 0.89,
-      "old_price": 3.56,
-      "old_price_eur": 1.82,
-      "discount_pct": 51,
-      "valid_from": "2026-12-08",
-      "valid_until": "2026-12-14",
-      "price_per_kg": 3.48,
-      "price_per_kg_eur": 1.78,
-      "source_type": "promo",
-      "available_stores": [
-        "T-Market"
-      ],
-      "store_prices": [
-        {
-          "store": "T-Market",
-          "price": 1.74,
-          "price_eur": 0.89,
-          "old_price": 3.56,
-          "old_price_eur": 1.82,
-          "discount_pct": 51,
-          "source_type": "promo"
-        }
-      ],
-      "best_price_store": "T-Market",
-      "best_price": 1.74,
-      "comparison_count": 1,
-      "product_id": "tmarket-макарони-divella-fusilli-500г-500g",
-      "weight_grams": 500,
-      "weight_raw": "500г",
-      "name": "Макарони DIVELLA Fusilli 500г",
-      "image": "https://tmarketonline.bg/cdn/img/products/48880/makaroni-divella-palnozarnesti-500-gr-62f3dade07263.jpeg?width=600&height=600&v=1777589957",
-      "category": "grain",
-      "emoji": "🌾",
-      "health_score": 5,
-      "is_food": true,
-      "is_junk": false,
-      "is_healthy": true,
-      "is_high_protein": false,
-      "is_good_carb": true,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": true,
-      "diet_tags": [
-        "budget"
-      ],
-      "macros": {
-        "kcal": 131,
-        "p": 5,
-        "f": 1.1,
-        "c": 25
-      },
-      "avg_price": 2.66,
-      "lowest_price": 1.74,
-      "lowest_price_date": "2026-12-08",
-      "price_history": [
-        [
-          "2026-05-16",
-          3.56,
-          null,
-          null
-        ],
-        [
-          "2026-10-22",
-          1.78,
-          3.56,
-          50
-        ],
-        [
-          "2026-11-09",
-          3.56,
-          null,
-          null
-        ],
-        [
-          "2026-11-10",
-          1.78,
-          3.56,
-          50
-        ],
-        [
-          "2026-11-17",
-          3.56,
-          null,
-          null
-        ],
-        [
-          "2026-12-08",
-          1.74,
-          3.56,
-          51
+          2.25,
+          23
         ]
       ],
       "price_seen_count": 6,
@@ -37519,6 +37323,664 @@ const OFFERS_DATA = {
       "price_signal": "wait"
     },
     {
+      "store": "T-Market",
+      "address": null,
+      "new_price": 1.94,
+      "new_price_eur": 0.99,
+      "old_price": 5.46,
+      "old_price_eur": 2.79,
+      "discount_pct": 64,
+      "valid_from": "2026-12-15",
+      "valid_until": "2026-12-21",
+      "price_per_kg": null,
+      "price_per_kg_eur": null,
+      "source_type": "promo",
+      "available_stores": [
+        "T-Market"
+      ],
+      "store_prices": [
+        {
+          "store": "T-Market",
+          "price": 1.94,
+          "price_eur": 0.99,
+          "old_price": 5.46,
+          "old_price_eur": 2.79,
+          "discount_pct": 64,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "T-Market",
+      "best_price": 1.94,
+      "comparison_count": 1,
+      "product_id": "tmarket-лимони-турция-кг-клас-i-2",
+      "name": "Лимони, Турция кг.(Клас I)",
+      "image": "images/foods/apple.svg",
+      "category": "vegetable",
+      "emoji": "🥦",
+      "health_score": 5,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": true,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "macros": {
+        "kcal": 29,
+        "p": 1.1,
+        "f": 0.3,
+        "c": 9
+      },
+      "avg_price": 3.82,
+      "lowest_price": 1.94,
+      "lowest_price_date": "2026-11-17",
+      "price_history": [
+        [
+          "2026-11-09",
+          2.33,
+          6.2,
+          62
+        ],
+        [
+          "2026-11-10",
+          6.2,
+          null,
+          null
+        ],
+        [
+          "2026-11-17",
+          1.94,
+          6.2,
+          69
+        ],
+        [
+          "2026-11-24",
+          6.2,
+          null,
+          null
+        ],
+        [
+          "2026-12-07",
+          1.94,
+          6.2,
+          69
+        ],
+        [
+          "2026-12-08",
+          6.2,
+          null,
+          null
+        ],
+        [
+          "2026-12-15",
+          1.94,
+          5.46,
+          64
+        ]
+      ],
+      "price_seen_count": 7,
+      "price_signal": "buy"
+    },
+    {
+      "store": "T-Market",
+      "address": null,
+      "new_price": 1.94,
+      "new_price_eur": 0.99,
+      "old_price": 2.99,
+      "old_price_eur": 1.53,
+      "discount_pct": 35,
+      "valid_from": "2026-12-15",
+      "valid_until": "2026-12-21",
+      "price_per_kg": 3.88,
+      "price_per_kg_eur": 1.98,
+      "source_type": "promo",
+      "available_stores": [
+        "T-Market"
+      ],
+      "store_prices": [
+        {
+          "store": "T-Market",
+          "price": 1.94,
+          "price_eur": 0.99,
+          "old_price": 2.99,
+          "old_price_eur": 1.53,
+          "discount_pct": 35,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "T-Market",
+      "best_price": 1.94,
+      "comparison_count": 1,
+      "product_id": "tmarket-макарони-stella-пружини-аморозо-500г-500g",
+      "weight_grams": 500,
+      "weight_raw": "500г",
+      "name": "Макарони STELLA пружини аморозо 500г",
+      "image": "https://tmarketonline.bg/cdn/img/products/46670/makaroni-stella-pruzini-amorozo-500gr-image_604f5cdeb7f58.jpeg?width=1920&height=1920&v=1777589937",
+      "category": "grain",
+      "emoji": "🌾",
+      "health_score": 5,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": true,
+      "is_high_protein": false,
+      "is_good_carb": true,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": true,
+      "diet_tags": [
+        "budget"
+      ],
+      "macros": {
+        "kcal": 131,
+        "p": 5,
+        "f": 1.1,
+        "c": 25
+      },
+      "avg_price": 2.48,
+      "lowest_price": 1.94,
+      "lowest_price_date": "2026-11-17",
+      "price_history": [
+        [
+          "2026-05-16",
+          2.52,
+          2.99,
+          16
+        ],
+        [
+          "2026-10-22",
+          2.99,
+          null,
+          null
+        ],
+        [
+          "2026-11-17",
+          1.94,
+          2.99,
+          35
+        ],
+        [
+          "2026-11-24",
+          2.99,
+          null,
+          null
+        ],
+        [
+          "2026-12-15",
+          1.94,
+          2.99,
+          35
+        ]
+      ],
+      "price_seen_count": 5,
+      "price_signal": "buy"
+    },
+    {
+      "store": "T-Market",
+      "address": null,
+      "new_price": 1.94,
+      "new_price_eur": 0.99,
+      "old_price": 2.99,
+      "old_price_eur": 1.53,
+      "discount_pct": 35,
+      "valid_from": "2026-12-15",
+      "valid_until": "2026-12-21",
+      "price_per_kg": 3.88,
+      "price_per_kg_eur": 1.98,
+      "source_type": "promo",
+      "available_stores": [
+        "T-Market"
+      ],
+      "store_prices": [
+        {
+          "store": "T-Market",
+          "price": 1.94,
+          "price_eur": 0.99,
+          "old_price": 2.99,
+          "old_price_eur": 1.53,
+          "discount_pct": 35,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "T-Market",
+      "best_price": 1.94,
+      "comparison_count": 1,
+      "product_id": "tmarket-макарони-stella-спирали-500г-500g",
+      "weight_grams": 500,
+      "weight_raw": "500г",
+      "name": "Макарони STELLA спирали 500г",
+      "image": "https://tmarketonline.bg/cdn/img/products/40159/makaroni-stella-spirali-500-g-image_5ea2d8e60b91a.png?width=600&height=600&v=1777589884",
+      "category": "grain",
+      "emoji": "🌾",
+      "health_score": 5,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": true,
+      "is_high_protein": false,
+      "is_good_carb": true,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": true,
+      "diet_tags": [
+        "budget"
+      ],
+      "macros": {
+        "kcal": 131,
+        "p": 5,
+        "f": 1.1,
+        "c": 25
+      },
+      "avg_price": 2.48,
+      "lowest_price": 1.94,
+      "lowest_price_date": "2026-11-17",
+      "price_history": [
+        [
+          "2026-05-16",
+          2.52,
+          2.99,
+          16
+        ],
+        [
+          "2026-10-22",
+          2.99,
+          null,
+          null
+        ],
+        [
+          "2026-11-17",
+          1.94,
+          2.99,
+          35
+        ],
+        [
+          "2026-11-24",
+          2.99,
+          null,
+          null
+        ],
+        [
+          "2026-12-15",
+          1.94,
+          2.99,
+          35
+        ]
+      ],
+      "price_seen_count": 5,
+      "price_signal": "buy"
+    },
+    {
+      "store": "T-Market",
+      "address": null,
+      "new_price": 1.94,
+      "new_price_eur": 0.99,
+      "old_price": 2.99,
+      "old_price_eur": 1.53,
+      "discount_pct": 35,
+      "valid_from": "2026-12-15",
+      "valid_until": "2026-12-21",
+      "price_per_kg": 3.88,
+      "price_per_kg_eur": 1.98,
+      "source_type": "promo",
+      "available_stores": [
+        "T-Market"
+      ],
+      "store_prices": [
+        {
+          "store": "T-Market",
+          "price": 1.94,
+          "price_eur": 0.99,
+          "old_price": 2.99,
+          "old_price_eur": 1.53,
+          "discount_pct": 35,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "T-Market",
+      "best_price": 1.94,
+      "comparison_count": 1,
+      "product_id": "tmarket-спагетини-stella-пълнозърнeсти-500г-500g",
+      "weight_grams": 500,
+      "weight_raw": "500г",
+      "name": "Спагетини STELLA пълнозърнeсти 500г",
+      "image": "https://tmarketonline.bg/cdn/img/products/40186/spagetini-stella-palnozarnesti-500-g-image_5ea2d9061a076.jpeg?width=600&height=600&v=1777589880",
+      "category": "grain",
+      "emoji": "🌾",
+      "health_score": 5,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": true,
+      "is_high_protein": false,
+      "is_good_carb": true,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": true,
+      "diet_tags": [
+        "budget"
+      ],
+      "macros": {
+        "kcal": 131,
+        "p": 5,
+        "f": 1.1,
+        "c": 25
+      },
+      "avg_price": 2.48,
+      "lowest_price": 1.94,
+      "lowest_price_date": "2026-11-17",
+      "price_history": [
+        [
+          "2026-05-16",
+          2.52,
+          2.99,
+          16
+        ],
+        [
+          "2026-10-22",
+          2.99,
+          null,
+          null
+        ],
+        [
+          "2026-11-17",
+          1.94,
+          2.99,
+          35
+        ],
+        [
+          "2026-11-24",
+          2.99,
+          null,
+          null
+        ],
+        [
+          "2026-12-15",
+          1.94,
+          2.99,
+          35
+        ]
+      ],
+      "price_seen_count": 5,
+      "price_signal": "buy"
+    },
+    {
+      "store": "T-Market",
+      "address": null,
+      "new_price": 1.94,
+      "new_price_eur": 0.99,
+      "old_price": 2.99,
+      "old_price_eur": 1.53,
+      "discount_pct": 35,
+      "valid_from": "2026-12-15",
+      "valid_until": "2026-12-21",
+      "price_per_kg": 3.88,
+      "price_per_kg_eur": 1.98,
+      "source_type": "promo",
+      "available_stores": [
+        "T-Market"
+      ],
+      "store_prices": [
+        {
+          "store": "T-Market",
+          "price": 1.94,
+          "price_eur": 0.99,
+          "old_price": 2.99,
+          "old_price_eur": 1.53,
+          "discount_pct": 35,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "T-Market",
+      "best_price": 1.94,
+      "comparison_count": 1,
+      "product_id": "tmarket-макарони-stella-пълнозърн-фусили-500г-500g",
+      "weight_grams": 500,
+      "weight_raw": "500г",
+      "name": "Макарони STELLA пълнозърн.фусили 500г",
+      "image": "https://tmarketonline.bg/cdn/img/products/46674/makaroni-stella-palnozarn-fusili-500gr-image_604f5ce28748e.jpeg?width=600&height=600&v=1777589937",
+      "category": "grain",
+      "emoji": "🌾",
+      "health_score": 5,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": true,
+      "is_high_protein": false,
+      "is_good_carb": true,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": true,
+      "diet_tags": [
+        "budget"
+      ],
+      "macros": {
+        "kcal": 131,
+        "p": 5,
+        "f": 1.1,
+        "c": 25
+      },
+      "avg_price": 2.48,
+      "lowest_price": 1.94,
+      "lowest_price_date": "2026-11-17",
+      "price_history": [
+        [
+          "2026-05-16",
+          2.52,
+          2.99,
+          16
+        ],
+        [
+          "2026-10-22",
+          2.99,
+          null,
+          null
+        ],
+        [
+          "2026-11-17",
+          1.94,
+          2.99,
+          35
+        ],
+        [
+          "2026-11-24",
+          2.99,
+          null,
+          null
+        ],
+        [
+          "2026-12-15",
+          1.94,
+          2.99,
+          35
+        ]
+      ],
+      "price_seen_count": 5,
+      "price_signal": "buy"
+    },
+    {
+      "store": "T-Market",
+      "address": null,
+      "new_price": 1.94,
+      "new_price_eur": 0.99,
+      "old_price": 2.99,
+      "old_price_eur": 1.53,
+      "discount_pct": 35,
+      "valid_from": "2026-12-15",
+      "valid_until": "2026-12-21",
+      "price_per_kg": 3.88,
+      "price_per_kg_eur": 1.98,
+      "source_type": "promo",
+      "available_stores": [
+        "T-Market"
+      ],
+      "store_prices": [
+        {
+          "store": "T-Market",
+          "price": 1.94,
+          "price_eur": 0.99,
+          "old_price": 2.99,
+          "old_price_eur": 1.53,
+          "discount_pct": 35,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "T-Market",
+      "best_price": 1.94,
+      "comparison_count": 1,
+      "product_id": "tmarket-спагети-stella-no10-500г-500g",
+      "weight_grams": 500,
+      "weight_raw": "500г",
+      "name": "Спагети STELLA No10 500г",
+      "image": "https://tmarketonline.bg/cdn/img/products/46669/spageti-stella-lenti-500gr-image_604f5cde8cb20.jpeg?width=600&height=600&v=1777589937",
+      "category": "grain",
+      "emoji": "🌾",
+      "health_score": 5,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": true,
+      "is_high_protein": false,
+      "is_good_carb": true,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": true,
+      "diet_tags": [
+        "budget"
+      ],
+      "macros": {
+        "kcal": 131,
+        "p": 5,
+        "f": 1.1,
+        "c": 25
+      },
+      "avg_price": 2.48,
+      "lowest_price": 1.94,
+      "lowest_price_date": "2026-11-17",
+      "price_history": [
+        [
+          "2026-05-16",
+          2.52,
+          2.99,
+          16
+        ],
+        [
+          "2026-10-22",
+          2.99,
+          null,
+          null
+        ],
+        [
+          "2026-11-17",
+          1.94,
+          2.99,
+          35
+        ],
+        [
+          "2026-11-24",
+          2.99,
+          null,
+          null
+        ],
+        [
+          "2026-12-15",
+          1.94,
+          2.99,
+          35
+        ]
+      ],
+      "price_seen_count": 5,
+      "price_signal": "buy"
+    },
+    {
+      "store": "T-Market",
+      "address": null,
+      "new_price": 1.94,
+      "new_price_eur": 0.99,
+      "old_price": 2.99,
+      "old_price_eur": 1.53,
+      "discount_pct": 35,
+      "valid_from": "2026-12-15",
+      "valid_until": "2026-12-21",
+      "price_per_kg": 3.88,
+      "price_per_kg_eur": 1.98,
+      "source_type": "promo",
+      "available_stores": [
+        "T-Market"
+      ],
+      "store_prices": [
+        {
+          "store": "T-Market",
+          "price": 1.94,
+          "price_eur": 0.99,
+          "old_price": 2.99,
+          "old_price_eur": 1.53,
+          "discount_pct": 35,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "T-Market",
+      "best_price": 1.94,
+      "comparison_count": 1,
+      "product_id": "tmarket-макарони-stella-мидички-500г-500g",
+      "weight_grams": 500,
+      "weight_raw": "500г",
+      "name": "Макарони STELLA мидички 500г",
+      "image": "https://tmarketonline.bg/cdn/img/products/40162/makaroni-stella-midicki-500-g-image_5ea4189353424.jpeg?width=600&height=600&v=1777589887",
+      "category": "protein",
+      "emoji": "🍗",
+      "health_score": 5,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": true,
+      "is_high_protein": false,
+      "is_good_carb": true,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "diet_tags": [
+        "budget"
+      ],
+      "macros": {
+        "kcal": 131,
+        "p": 5,
+        "f": 1.1,
+        "c": 25
+      },
+      "avg_price": 2.48,
+      "lowest_price": 1.94,
+      "lowest_price_date": "2026-11-17",
+      "price_history": [
+        [
+          "2026-05-16",
+          2.52,
+          2.99,
+          16
+        ],
+        [
+          "2026-10-22",
+          2.99,
+          null,
+          null
+        ],
+        [
+          "2026-11-17",
+          1.94,
+          2.99,
+          35
+        ],
+        [
+          "2026-11-24",
+          2.99,
+          null,
+          null
+        ],
+        [
+          "2026-12-15",
+          1.94,
+          2.99,
+          35
+        ]
+      ],
+      "price_seen_count": 5,
+      "price_signal": "buy"
+    },
+    {
       "store": "Kaufland",
       "address": null,
       "new_price": 1.95,
@@ -37980,6 +38442,87 @@ const OFFERS_DATA = {
     {
       "store": "T-Market",
       "address": null,
+      "new_price": 2.05,
+      "new_price_eur": 1.05,
+      "old_price": null,
+      "old_price_eur": null,
+      "discount_pct": null,
+      "valid_from": null,
+      "valid_until": null,
+      "price_per_kg": 5.12,
+      "price_per_kg_eur": 2.62,
+      "source_type": "assortment",
+      "available_stores": [
+        "T-Market"
+      ],
+      "store_prices": [
+        {
+          "store": "T-Market",
+          "price": 2.05,
+          "price_eur": 1.05,
+          "old_price": null,
+          "old_price_eur": null,
+          "discount_pct": null,
+          "source_type": "assortment"
+        }
+      ],
+      "best_price_store": "T-Market",
+      "best_price": 2.05,
+      "comparison_count": 1,
+      "product_id": "tmarket-пробиотично-кис-мляко-bifipro-2-9-400гр-400g",
+      "weight_grams": 400,
+      "weight_raw": "400гр",
+      "name": "Пробиотично кис.мляко BiFiPro 2.9% 400гр",
+      "image": "https://glovo.dhmedia.io/image/global-catalog-glovo/nv-global-catalog/xe/c09e1a9a-d1b0-4f75-be15-9ef0d341b501.png",
+      "category": "dairy",
+      "emoji": "🥛",
+      "health_score": 5,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": true,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "diet_tags": [
+        "budget"
+      ],
+      "macros": {
+        "kcal": 60,
+        "p": 3.2,
+        "f": 3.2,
+        "c": 4.8
+      },
+      "avg_price": 1.95,
+      "lowest_price": 1.74,
+      "lowest_price_date": "2026-11-17",
+      "price_history": [
+        [
+          "2026-05-16",
+          2.05,
+          null,
+          null
+        ],
+        [
+          "2026-11-17",
+          1.74,
+          2.05,
+          15
+        ],
+        [
+          "2026-11-24",
+          2.05,
+          null,
+          null
+        ]
+      ],
+      "price_seen_count": 3,
+      "price_signal": "normal"
+    },
+    {
+      "store": "T-Market",
+      "address": null,
       "new_price": 2.15,
       "new_price_eur": 1.1,
       "old_price": null,
@@ -38214,99 +38757,6 @@ const OFFERS_DATA = {
     {
       "store": "T-Market",
       "address": null,
-      "new_price": 2.25,
-      "new_price_eur": 1.15,
-      "old_price": null,
-      "old_price_eur": null,
-      "discount_pct": null,
-      "valid_from": null,
-      "valid_until": null,
-      "price_per_kg": 2.25,
-      "price_per_kg_eur": 1.15,
-      "source_type": "assortment",
-      "available_stores": [
-        "T-Market"
-      ],
-      "store_prices": [
-        {
-          "store": "T-Market",
-          "price": 2.25,
-          "price_eur": 1.15,
-          "old_price": null,
-          "old_price_eur": null,
-          "discount_pct": null,
-          "source_type": "assortment"
-        }
-      ],
-      "best_price_store": "T-Market",
-      "best_price": 2.25,
-      "comparison_count": 1,
-      "product_id": "tmarket-брашно-софия-мел-eкстра-1-кг-1000g",
-      "weight_grams": 1000,
-      "weight_raw": "1 кг",
-      "name": "Брашно СОФИЯ МЕЛ eкстра 1 кг",
-      "image": "https://tmarketonline.bg/cdn/img/products/40221/brasno-sofia-mel-ekstra-1-kg-69384c1d1be89.png?width=600&height=600&v=1777590028",
-      "category": "grain",
-      "emoji": "🌾",
-      "health_score": 5,
-      "is_food": true,
-      "is_junk": false,
-      "is_healthy": true,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": true,
-      "diet_tags": [
-        "budget"
-      ],
-      "macros": {
-        "kcal": 364,
-        "p": 10,
-        "f": 1,
-        "c": 76
-      },
-      "avg_price": 2.05,
-      "lowest_price": 1.74,
-      "lowest_price_date": "2026-10-22",
-      "price_history": [
-        [
-          "2026-04-20",
-          2.25,
-          null,
-          null
-        ],
-        [
-          "2026-10-22",
-          1.74,
-          2.25,
-          23
-        ],
-        [
-          "2026-11-09",
-          2.25,
-          null,
-          null
-        ],
-        [
-          "2026-11-17",
-          1.74,
-          2.25,
-          23
-        ],
-        [
-          "2026-11-24",
-          2.25,
-          null,
-          null
-        ]
-      ],
-      "price_seen_count": 5,
-      "price_signal": "wait"
-    },
-    {
-      "store": "T-Market",
-      "address": null,
       "new_price": 2.29,
       "new_price_eur": 1.17,
       "old_price": null,
@@ -38363,93 +38813,6 @@ const OFFERS_DATA = {
       ],
       "price_seen_count": 1,
       "price_signal": "buy"
-    },
-    {
-      "store": "T-Market",
-      "address": null,
-      "new_price": 2.33,
-      "new_price_eur": 1.19,
-      "old_price": 3.56,
-      "old_price_eur": 1.82,
-      "discount_pct": 35,
-      "valid_from": "2026-12-08",
-      "valid_until": "2026-12-14",
-      "price_per_kg": 4.66,
-      "price_per_kg_eur": 2.38,
-      "source_type": "promo",
-      "available_stores": [
-        "T-Market"
-      ],
-      "store_prices": [
-        {
-          "store": "T-Market",
-          "price": 2.33,
-          "price_eur": 1.19,
-          "old_price": 3.56,
-          "old_price_eur": 1.82,
-          "discount_pct": 35,
-          "source_type": "promo"
-        }
-      ],
-      "best_price_store": "T-Market",
-      "best_price": 2.33,
-      "comparison_count": 1,
-      "product_id": "tmarket-макарони-divella-пълнозърнести-500-гр-500g",
-      "weight_grams": 500,
-      "weight_raw": "500 гр",
-      "name": "Макарони DIVELLA пълнозърнести 500 гр",
-      "image": "https://tmarketonline.bg/cdn/img/products/48880/makaroni-divella-palnozarnesti-500-gr-62f3dade07263.jpeg?width=1920&height=1920&v=1777589957",
-      "category": "grain",
-      "emoji": "🌾",
-      "health_score": 5,
-      "is_food": true,
-      "is_junk": false,
-      "is_healthy": true,
-      "is_high_protein": false,
-      "is_good_carb": true,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": true,
-      "diet_tags": [
-        "budget"
-      ],
-      "macros": {
-        "kcal": 131,
-        "p": 5,
-        "f": 1.1,
-        "c": 25
-      },
-      "avg_price": 2.81,
-      "lowest_price": 1.78,
-      "lowest_price_date": "2026-10-22",
-      "price_history": [
-        [
-          "2026-05-16",
-          3.56,
-          null,
-          null
-        ],
-        [
-          "2026-10-22",
-          1.78,
-          3.56,
-          50
-        ],
-        [
-          "2026-11-09",
-          3.56,
-          null,
-          null
-        ],
-        [
-          "2026-12-08",
-          2.33,
-          3.56,
-          35
-        ]
-      ],
-      "price_seen_count": 4,
-      "price_signal": "good"
     },
     {
       "store": "T-Market",
@@ -38531,258 +38894,6 @@ const OFFERS_DATA = {
       ],
       "price_seen_count": 3,
       "price_signal": "normal"
-    },
-    {
-      "store": "T-Market",
-      "address": null,
-      "new_price": 2.35,
-      "new_price_eur": 1.2,
-      "old_price": null,
-      "old_price_eur": null,
-      "discount_pct": null,
-      "valid_from": null,
-      "valid_until": null,
-      "price_per_kg": 26.11,
-      "price_per_kg_eur": 13.35,
-      "source_type": "assortment",
-      "available_stores": [
-        "T-Market"
-      ],
-      "store_prices": [
-        {
-          "store": "T-Market",
-          "price": 2.35,
-          "price_eur": 1.2,
-          "old_price": null,
-          "old_price_eur": null,
-          "discount_pct": null,
-          "source_type": "assortment"
-        }
-      ],
-      "best_price_store": "T-Market",
-      "best_price": 2.35,
-      "comparison_count": 1,
-      "product_id": "tmarket-сапун-palmolive-massage-90гр-90g",
-      "weight_grams": 90,
-      "weight_raw": "90гр",
-      "name": "Сапун PALMOLIVE Massage 90гр",
-      "image": "https://kaufland.media.schwarz/is/image/schwarz/3800024049255_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
-      "category": "hygiene",
-      "emoji": "🧴",
-      "health_score": 5,
-      "is_food": true,
-      "is_junk": false,
-      "is_healthy": true,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": true,
-      "avg_price": 1.95,
-      "lowest_price": 1.35,
-      "lowest_price_date": "2026-10-22",
-      "price_history": [
-        [
-          "2026-05-16",
-          2.35,
-          null,
-          null
-        ],
-        [
-          "2026-10-22",
-          1.35,
-          2.35,
-          43
-        ],
-        [
-          "2026-11-09",
-          2.35,
-          null,
-          null
-        ],
-        [
-          "2026-11-17",
-          1.35,
-          2.35,
-          43
-        ],
-        [
-          "2026-11-24",
-          2.35,
-          null,
-          null
-        ]
-      ],
-      "price_seen_count": 5,
-      "price_signal": "wait"
-    },
-    {
-      "store": "T-Market",
-      "address": null,
-      "new_price": 2.35,
-      "new_price_eur": 1.2,
-      "old_price": null,
-      "old_price_eur": null,
-      "discount_pct": null,
-      "valid_from": null,
-      "valid_until": null,
-      "price_per_kg": 26.11,
-      "price_per_kg_eur": 13.35,
-      "source_type": "assortment",
-      "available_stores": [
-        "T-Market"
-      ],
-      "store_prices": [
-        {
-          "store": "T-Market",
-          "price": 2.35,
-          "price_eur": 1.2,
-          "old_price": null,
-          "old_price_eur": null,
-          "discount_pct": null,
-          "source_type": "assortment"
-        }
-      ],
-      "best_price_store": "T-Market",
-      "best_price": 2.35,
-      "comparison_count": 1,
-      "product_id": "tmarket-сапун-palmolive-camomile-vit-e-90гр-90g",
-      "weight_grams": 90,
-      "weight_raw": "90гр",
-      "name": "Сапун PALMOLIVE Camomile&Vit. E 90гр",
-      "image": "https://kaufland.media.schwarz/is/image/schwarz/3800024049255_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
-      "category": "hygiene",
-      "emoji": "🧴",
-      "health_score": 5,
-      "is_food": true,
-      "is_junk": false,
-      "is_healthy": true,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": true,
-      "avg_price": 1.95,
-      "lowest_price": 1.35,
-      "lowest_price_date": "2026-10-22",
-      "price_history": [
-        [
-          "2026-05-16",
-          2.35,
-          null,
-          null
-        ],
-        [
-          "2026-10-22",
-          1.35,
-          2.35,
-          43
-        ],
-        [
-          "2026-11-09",
-          2.35,
-          null,
-          null
-        ],
-        [
-          "2026-11-17",
-          1.35,
-          2.35,
-          43
-        ],
-        [
-          "2026-11-24",
-          2.35,
-          null,
-          null
-        ]
-      ],
-      "price_seen_count": 5,
-      "price_signal": "wait"
-    },
-    {
-      "store": "T-Market",
-      "address": null,
-      "new_price": 2.35,
-      "new_price_eur": 1.2,
-      "old_price": null,
-      "old_price_eur": null,
-      "discount_pct": null,
-      "valid_from": null,
-      "valid_until": null,
-      "price_per_kg": 26.11,
-      "price_per_kg_eur": 13.35,
-      "source_type": "assortment",
-      "available_stores": [
-        "T-Market"
-      ],
-      "store_prices": [
-        {
-          "store": "T-Market",
-          "price": 2.35,
-          "price_eur": 1.2,
-          "old_price": null,
-          "old_price_eur": null,
-          "discount_pct": null,
-          "source_type": "assortment"
-        }
-      ],
-      "best_price_store": "T-Market",
-      "best_price": 2.35,
-      "comparison_count": 1,
-      "product_id": "tmarket-сапун-palmolive-milk-honey-90гр-90g",
-      "weight_grams": 90,
-      "weight_raw": "90гр",
-      "name": "Сапун PALMOLIVE Milk&Honey 90гр",
-      "image": "https://kaufland.media.schwarz/is/image/schwarz/3800024049255_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
-      "category": "hygiene",
-      "emoji": "🧴",
-      "health_score": 5,
-      "is_food": true,
-      "is_junk": false,
-      "is_healthy": true,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": true,
-      "avg_price": 1.95,
-      "lowest_price": 1.35,
-      "lowest_price_date": "2026-10-22",
-      "price_history": [
-        [
-          "2026-05-16",
-          2.35,
-          null,
-          null
-        ],
-        [
-          "2026-10-22",
-          1.35,
-          2.35,
-          43
-        ],
-        [
-          "2026-11-09",
-          2.35,
-          null,
-          null
-        ],
-        [
-          "2026-11-17",
-          1.35,
-          2.35,
-          43
-        ],
-        [
-          "2026-11-24",
-          2.35,
-          null,
-          null
-        ]
-      ],
-      "price_seen_count": 5,
-      "price_signal": "wait"
     },
     {
       "store": "Kaufland",
@@ -39318,6 +39429,93 @@ const OFFERS_DATA = {
     {
       "store": "T-Market",
       "address": null,
+      "new_price": 2.52,
+      "new_price_eur": 1.29,
+      "old_price": 2.88,
+      "old_price_eur": 1.47,
+      "discount_pct": 12,
+      "valid_from": "2026-12-15",
+      "valid_until": "2026-12-21",
+      "price_per_kg": 2.52,
+      "price_per_kg_eur": 1.29,
+      "source_type": "promo",
+      "available_stores": [
+        "T-Market"
+      ],
+      "store_prices": [
+        {
+          "store": "T-Market",
+          "price": 2.52,
+          "price_eur": 1.29,
+          "old_price": 2.88,
+          "old_price_eur": 1.47,
+          "discount_pct": 12,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "T-Market",
+      "best_price": 2.52,
+      "comparison_count": 1,
+      "product_id": "tmarket-прясно-мляко-mizo-3-5-1л-1000g",
+      "weight_grams": 1000,
+      "weight_raw": "1л",
+      "name": "Прясно мляко MIZO 3.5% 1л",
+      "image": "https://tmarketonline.bg/cdn/img/products/55586/prasno-mlako-mizo-1-5--1-l-682b8d4588527.png?width=1920&height=1920&v=1777590013",
+      "category": "dairy",
+      "emoji": "🥛",
+      "health_score": 5,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": true,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "diet_tags": [
+        "budget"
+      ],
+      "macros": {
+        "kcal": 60,
+        "p": 3.2,
+        "f": 3.2,
+        "c": 4.8
+      },
+      "avg_price": 2.64,
+      "lowest_price": 2.52,
+      "lowest_price_date": "2026-05-16",
+      "price_history": [
+        [
+          "2026-05-16",
+          2.52,
+          2.88,
+          12
+        ],
+        [
+          "2026-10-22",
+          2.64,
+          2.88,
+          8
+        ],
+        [
+          "2026-11-10",
+          2.88,
+          null,
+          null
+        ],
+        [
+          "2026-12-15",
+          2.52,
+          2.88,
+          12
+        ]
+      ],
+      "price_seen_count": 4,
+      "price_signal": "buy"
+    },
+    {
+      "store": "T-Market",
+      "address": null,
       "new_price": 2.54,
       "new_price_eur": 1.3,
       "old_price": null,
@@ -39807,15 +40005,15 @@ const OFFERS_DATA = {
     {
       "store": "T-Market",
       "address": null,
-      "new_price": 2.72,
-      "new_price_eur": 1.39,
-      "old_price": 3.05,
-      "old_price_eur": 1.56,
-      "discount_pct": 11,
-      "valid_from": "2026-12-08",
-      "valid_until": "2026-12-14",
-      "price_per_kg": 2.72,
-      "price_per_kg_eur": 1.39,
+      "new_price": 2.76,
+      "new_price_eur": 1.41,
+      "old_price": 3.25,
+      "old_price_eur": 1.66,
+      "discount_pct": 15,
+      "valid_from": "2026-12-15",
+      "valid_until": "2026-12-21",
+      "price_per_kg": 2.76,
+      "price_per_kg_eur": 1.41,
       "source_type": "promo",
       "available_stores": [
         "T-Market"
@@ -39823,22 +40021,22 @@ const OFFERS_DATA = {
       "store_prices": [
         {
           "store": "T-Market",
-          "price": 2.72,
-          "price_eur": 1.39,
-          "old_price": 3.05,
-          "old_price_eur": 1.56,
-          "discount_pct": 11,
+          "price": 2.76,
+          "price_eur": 1.41,
+          "old_price": 3.25,
+          "old_price_eur": 1.66,
+          "discount_pct": 15,
           "source_type": "promo"
         }
       ],
       "best_price_store": "T-Market",
-      "best_price": 2.72,
+      "best_price": 2.76,
       "comparison_count": 1,
-      "product_id": "tmarket-прясно-мляко-верея-3-1л-1000g",
+      "product_id": "tmarket-прясно-мляко-саяна-3-1л-1000g",
       "weight_grams": 1000,
       "weight_raw": "1л",
-      "name": "Прясно мляко ВЕРЕЯ 3% 1л",
-      "image": "https://tmarketonline.bg/cdn/img/products/39848/prasno-mlako-verea-1-5--1-l-63f77deabb022.jpeg?width=1920&height=1920&v=1777589969",
+      "name": "Прясно мляко САЯНА 3% 1л",
+      "image": "https://tmarketonline.bg/cdn/img/products/39987/prasno-mlako-saana-3--1-l-image_5ea2d6a3e00b3.png?width=1920&height=1920&v=1777589883",
       "category": "dairy",
       "emoji": "🥛",
       "health_score": 5,
@@ -39859,36 +40057,42 @@ const OFFERS_DATA = {
         "f": 3.2,
         "c": 4.8
       },
-      "avg_price": 2.89,
-      "lowest_price": 2.72,
+      "avg_price": 2.99,
+      "lowest_price": 2.76,
       "lowest_price_date": "2026-11-09",
       "price_history": [
         [
           "2026-05-16",
-          3.05,
+          3.25,
           null,
           null
         ],
         [
           "2026-11-09",
-          2.72,
-          3.05,
-          11
+          2.76,
+          3.25,
+          15
         ],
         [
           "2026-11-10",
-          3.05,
+          2.91,
+          3.25,
+          10
+        ],
+        [
+          "2026-12-07",
+          3.25,
           null,
           null
         ],
         [
-          "2026-12-08",
-          2.72,
-          3.05,
-          11
+          "2026-12-15",
+          2.76,
+          3.25,
+          15
         ]
       ],
-      "price_seen_count": 4,
+      "price_seen_count": 5,
       "price_signal": "buy"
     },
     {
@@ -40025,87 +40229,6 @@ const OFFERS_DATA = {
       ],
       "price_seen_count": 2,
       "price_signal": "buy"
-    },
-    {
-      "store": "T-Market",
-      "address": null,
-      "new_price": 2.88,
-      "new_price_eur": 1.47,
-      "old_price": null,
-      "old_price_eur": null,
-      "discount_pct": null,
-      "valid_from": null,
-      "valid_until": null,
-      "price_per_kg": 2.88,
-      "price_per_kg_eur": 1.47,
-      "source_type": "assortment",
-      "available_stores": [
-        "T-Market"
-      ],
-      "store_prices": [
-        {
-          "store": "T-Market",
-          "price": 2.88,
-          "price_eur": 1.47,
-          "old_price": null,
-          "old_price_eur": null,
-          "discount_pct": null,
-          "source_type": "assortment"
-        }
-      ],
-      "best_price_store": "T-Market",
-      "best_price": 2.88,
-      "comparison_count": 1,
-      "product_id": "tmarket-прясно-мляко-mizo-3-5-1л-1000g",
-      "weight_grams": 1000,
-      "weight_raw": "1л",
-      "name": "Прясно мляко MIZO 3.5% 1л",
-      "image": "https://tmarketonline.bg/cdn/img/products/55586/prasno-mlako-mizo-1-5--1-l-682b8d4588527.png?width=1920&height=1920&v=1777590013",
-      "category": "dairy",
-      "emoji": "🥛",
-      "health_score": 5,
-      "is_food": true,
-      "is_junk": false,
-      "is_healthy": true,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "diet_tags": [
-        "budget"
-      ],
-      "macros": {
-        "kcal": 60,
-        "p": 3.2,
-        "f": 3.2,
-        "c": 4.8
-      },
-      "avg_price": 2.68,
-      "lowest_price": 2.52,
-      "lowest_price_date": "2026-05-16",
-      "price_history": [
-        [
-          "2026-05-16",
-          2.52,
-          2.88,
-          12
-        ],
-        [
-          "2026-10-22",
-          2.64,
-          2.88,
-          8
-        ],
-        [
-          "2026-11-10",
-          2.88,
-          null,
-          null
-        ]
-      ],
-      "price_seen_count": 3,
-      "price_signal": "normal"
     },
     {
       "store": "Kaufland",
@@ -40267,528 +40390,6 @@ const OFFERS_DATA = {
       "discount_pct": null,
       "valid_from": null,
       "valid_until": null,
-      "price_per_kg": 5.98,
-      "price_per_kg_eur": 3.06,
-      "source_type": "assortment",
-      "available_stores": [
-        "T-Market"
-      ],
-      "store_prices": [
-        {
-          "store": "T-Market",
-          "price": 2.99,
-          "price_eur": 1.53,
-          "old_price": null,
-          "old_price_eur": null,
-          "discount_pct": null,
-          "source_type": "assortment"
-        }
-      ],
-      "best_price_store": "T-Market",
-      "best_price": 2.99,
-      "comparison_count": 1,
-      "product_id": "tmarket-макарони-stella-пружини-аморозо-500г-500g",
-      "weight_grams": 500,
-      "weight_raw": "500г",
-      "name": "Макарони STELLA пружини аморозо 500г",
-      "image": "https://tmarketonline.bg/cdn/img/products/46670/makaroni-stella-pruzini-amorozo-500gr-image_604f5cdeb7f58.jpeg?width=1920&height=1920&v=1777589937",
-      "category": "grain",
-      "emoji": "🌾",
-      "health_score": 5,
-      "is_food": true,
-      "is_junk": false,
-      "is_healthy": true,
-      "is_high_protein": false,
-      "is_good_carb": true,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": true,
-      "diet_tags": [
-        "budget"
-      ],
-      "macros": {
-        "kcal": 131,
-        "p": 5,
-        "f": 1.1,
-        "c": 25
-      },
-      "avg_price": 2.61,
-      "lowest_price": 1.94,
-      "lowest_price_date": "2026-11-17",
-      "price_history": [
-        [
-          "2026-05-16",
-          2.52,
-          2.99,
-          16
-        ],
-        [
-          "2026-10-22",
-          2.99,
-          null,
-          null
-        ],
-        [
-          "2026-11-17",
-          1.94,
-          2.99,
-          35
-        ],
-        [
-          "2026-11-24",
-          2.99,
-          null,
-          null
-        ]
-      ],
-      "price_seen_count": 4,
-      "price_signal": "wait"
-    },
-    {
-      "store": "T-Market",
-      "address": null,
-      "new_price": 2.99,
-      "new_price_eur": 1.53,
-      "old_price": null,
-      "old_price_eur": null,
-      "discount_pct": null,
-      "valid_from": null,
-      "valid_until": null,
-      "price_per_kg": 5.98,
-      "price_per_kg_eur": 3.06,
-      "source_type": "assortment",
-      "available_stores": [
-        "T-Market"
-      ],
-      "store_prices": [
-        {
-          "store": "T-Market",
-          "price": 2.99,
-          "price_eur": 1.53,
-          "old_price": null,
-          "old_price_eur": null,
-          "discount_pct": null,
-          "source_type": "assortment"
-        }
-      ],
-      "best_price_store": "T-Market",
-      "best_price": 2.99,
-      "comparison_count": 1,
-      "product_id": "tmarket-макарони-stella-спирали-500г-500g",
-      "weight_grams": 500,
-      "weight_raw": "500г",
-      "name": "Макарони STELLA спирали 500г",
-      "image": "https://tmarketonline.bg/cdn/img/products/40159/makaroni-stella-spirali-500-g-image_5ea2d8e60b91a.png?width=600&height=600&v=1777589884",
-      "category": "grain",
-      "emoji": "🌾",
-      "health_score": 5,
-      "is_food": true,
-      "is_junk": false,
-      "is_healthy": true,
-      "is_high_protein": false,
-      "is_good_carb": true,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": true,
-      "diet_tags": [
-        "budget"
-      ],
-      "macros": {
-        "kcal": 131,
-        "p": 5,
-        "f": 1.1,
-        "c": 25
-      },
-      "avg_price": 2.61,
-      "lowest_price": 1.94,
-      "lowest_price_date": "2026-11-17",
-      "price_history": [
-        [
-          "2026-05-16",
-          2.52,
-          2.99,
-          16
-        ],
-        [
-          "2026-10-22",
-          2.99,
-          null,
-          null
-        ],
-        [
-          "2026-11-17",
-          1.94,
-          2.99,
-          35
-        ],
-        [
-          "2026-11-24",
-          2.99,
-          null,
-          null
-        ]
-      ],
-      "price_seen_count": 4,
-      "price_signal": "wait"
-    },
-    {
-      "store": "T-Market",
-      "address": null,
-      "new_price": 2.99,
-      "new_price_eur": 1.53,
-      "old_price": null,
-      "old_price_eur": null,
-      "discount_pct": null,
-      "valid_from": null,
-      "valid_until": null,
-      "price_per_kg": 5.98,
-      "price_per_kg_eur": 3.06,
-      "source_type": "assortment",
-      "available_stores": [
-        "T-Market"
-      ],
-      "store_prices": [
-        {
-          "store": "T-Market",
-          "price": 2.99,
-          "price_eur": 1.53,
-          "old_price": null,
-          "old_price_eur": null,
-          "discount_pct": null,
-          "source_type": "assortment"
-        }
-      ],
-      "best_price_store": "T-Market",
-      "best_price": 2.99,
-      "comparison_count": 1,
-      "product_id": "tmarket-спагетини-stella-пълнозърнeсти-500г-500g",
-      "weight_grams": 500,
-      "weight_raw": "500г",
-      "name": "Спагетини STELLA пълнозърнeсти 500г",
-      "image": "https://tmarketonline.bg/cdn/img/products/40186/spagetini-stella-palnozarnesti-500-g-image_5ea2d9061a076.jpeg?width=600&height=600&v=1777589880",
-      "category": "grain",
-      "emoji": "🌾",
-      "health_score": 5,
-      "is_food": true,
-      "is_junk": false,
-      "is_healthy": true,
-      "is_high_protein": false,
-      "is_good_carb": true,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": true,
-      "diet_tags": [
-        "budget"
-      ],
-      "macros": {
-        "kcal": 131,
-        "p": 5,
-        "f": 1.1,
-        "c": 25
-      },
-      "avg_price": 2.61,
-      "lowest_price": 1.94,
-      "lowest_price_date": "2026-11-17",
-      "price_history": [
-        [
-          "2026-05-16",
-          2.52,
-          2.99,
-          16
-        ],
-        [
-          "2026-10-22",
-          2.99,
-          null,
-          null
-        ],
-        [
-          "2026-11-17",
-          1.94,
-          2.99,
-          35
-        ],
-        [
-          "2026-11-24",
-          2.99,
-          null,
-          null
-        ]
-      ],
-      "price_seen_count": 4,
-      "price_signal": "wait"
-    },
-    {
-      "store": "T-Market",
-      "address": null,
-      "new_price": 2.99,
-      "new_price_eur": 1.53,
-      "old_price": null,
-      "old_price_eur": null,
-      "discount_pct": null,
-      "valid_from": null,
-      "valid_until": null,
-      "price_per_kg": 5.98,
-      "price_per_kg_eur": 3.06,
-      "source_type": "assortment",
-      "available_stores": [
-        "T-Market"
-      ],
-      "store_prices": [
-        {
-          "store": "T-Market",
-          "price": 2.99,
-          "price_eur": 1.53,
-          "old_price": null,
-          "old_price_eur": null,
-          "discount_pct": null,
-          "source_type": "assortment"
-        }
-      ],
-      "best_price_store": "T-Market",
-      "best_price": 2.99,
-      "comparison_count": 1,
-      "product_id": "tmarket-макарони-stella-пълнозърн-фусили-500г-500g",
-      "weight_grams": 500,
-      "weight_raw": "500г",
-      "name": "Макарони STELLA пълнозърн.фусили 500г",
-      "image": "https://tmarketonline.bg/cdn/img/products/46674/makaroni-stella-palnozarn-fusili-500gr-image_604f5ce28748e.jpeg?width=600&height=600&v=1777589937",
-      "category": "grain",
-      "emoji": "🌾",
-      "health_score": 5,
-      "is_food": true,
-      "is_junk": false,
-      "is_healthy": true,
-      "is_high_protein": false,
-      "is_good_carb": true,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": true,
-      "diet_tags": [
-        "budget"
-      ],
-      "macros": {
-        "kcal": 131,
-        "p": 5,
-        "f": 1.1,
-        "c": 25
-      },
-      "avg_price": 2.61,
-      "lowest_price": 1.94,
-      "lowest_price_date": "2026-11-17",
-      "price_history": [
-        [
-          "2026-05-16",
-          2.52,
-          2.99,
-          16
-        ],
-        [
-          "2026-10-22",
-          2.99,
-          null,
-          null
-        ],
-        [
-          "2026-11-17",
-          1.94,
-          2.99,
-          35
-        ],
-        [
-          "2026-11-24",
-          2.99,
-          null,
-          null
-        ]
-      ],
-      "price_seen_count": 4,
-      "price_signal": "wait"
-    },
-    {
-      "store": "T-Market",
-      "address": null,
-      "new_price": 2.99,
-      "new_price_eur": 1.53,
-      "old_price": null,
-      "old_price_eur": null,
-      "discount_pct": null,
-      "valid_from": null,
-      "valid_until": null,
-      "price_per_kg": 5.98,
-      "price_per_kg_eur": 3.06,
-      "source_type": "assortment",
-      "available_stores": [
-        "T-Market"
-      ],
-      "store_prices": [
-        {
-          "store": "T-Market",
-          "price": 2.99,
-          "price_eur": 1.53,
-          "old_price": null,
-          "old_price_eur": null,
-          "discount_pct": null,
-          "source_type": "assortment"
-        }
-      ],
-      "best_price_store": "T-Market",
-      "best_price": 2.99,
-      "comparison_count": 1,
-      "product_id": "tmarket-спагети-stella-no10-500г-500g",
-      "weight_grams": 500,
-      "weight_raw": "500г",
-      "name": "Спагети STELLA No10 500г",
-      "image": "https://tmarketonline.bg/cdn/img/products/46669/spageti-stella-lenti-500gr-image_604f5cde8cb20.jpeg?width=600&height=600&v=1777589937",
-      "category": "grain",
-      "emoji": "🌾",
-      "health_score": 5,
-      "is_food": true,
-      "is_junk": false,
-      "is_healthy": true,
-      "is_high_protein": false,
-      "is_good_carb": true,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": true,
-      "diet_tags": [
-        "budget"
-      ],
-      "macros": {
-        "kcal": 131,
-        "p": 5,
-        "f": 1.1,
-        "c": 25
-      },
-      "avg_price": 2.61,
-      "lowest_price": 1.94,
-      "lowest_price_date": "2026-11-17",
-      "price_history": [
-        [
-          "2026-05-16",
-          2.52,
-          2.99,
-          16
-        ],
-        [
-          "2026-10-22",
-          2.99,
-          null,
-          null
-        ],
-        [
-          "2026-11-17",
-          1.94,
-          2.99,
-          35
-        ],
-        [
-          "2026-11-24",
-          2.99,
-          null,
-          null
-        ]
-      ],
-      "price_seen_count": 4,
-      "price_signal": "wait"
-    },
-    {
-      "store": "T-Market",
-      "address": null,
-      "new_price": 2.99,
-      "new_price_eur": 1.53,
-      "old_price": null,
-      "old_price_eur": null,
-      "discount_pct": null,
-      "valid_from": null,
-      "valid_until": null,
-      "price_per_kg": 5.98,
-      "price_per_kg_eur": 3.06,
-      "source_type": "assortment",
-      "available_stores": [
-        "T-Market"
-      ],
-      "store_prices": [
-        {
-          "store": "T-Market",
-          "price": 2.99,
-          "price_eur": 1.53,
-          "old_price": null,
-          "old_price_eur": null,
-          "discount_pct": null,
-          "source_type": "assortment"
-        }
-      ],
-      "best_price_store": "T-Market",
-      "best_price": 2.99,
-      "comparison_count": 1,
-      "product_id": "tmarket-макарони-stella-мидички-500г-500g",
-      "weight_grams": 500,
-      "weight_raw": "500г",
-      "name": "Макарони STELLA мидички 500г",
-      "image": "https://tmarketonline.bg/cdn/img/products/40162/makaroni-stella-midicki-500-g-image_5ea4189353424.jpeg?width=600&height=600&v=1777589887",
-      "category": "protein",
-      "emoji": "🍗",
-      "health_score": 5,
-      "is_food": true,
-      "is_junk": false,
-      "is_healthy": true,
-      "is_high_protein": false,
-      "is_good_carb": true,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "diet_tags": [
-        "budget"
-      ],
-      "macros": {
-        "kcal": 131,
-        "p": 5,
-        "f": 1.1,
-        "c": 25
-      },
-      "avg_price": 2.61,
-      "lowest_price": 1.94,
-      "lowest_price_date": "2026-11-17",
-      "price_history": [
-        [
-          "2026-05-16",
-          2.52,
-          2.99,
-          16
-        ],
-        [
-          "2026-10-22",
-          2.99,
-          null,
-          null
-        ],
-        [
-          "2026-11-17",
-          1.94,
-          2.99,
-          35
-        ],
-        [
-          "2026-11-24",
-          2.99,
-          null,
-          null
-        ]
-      ],
-      "price_seen_count": 4,
-      "price_signal": "wait"
-    },
-    {
-      "store": "T-Market",
-      "address": null,
-      "new_price": 2.99,
-      "new_price_eur": 1.53,
-      "old_price": null,
-      "old_price_eur": null,
-      "discount_pct": null,
-      "valid_from": null,
-      "valid_until": null,
       "price_per_kg": 149.5,
       "price_per_kg_eur": 76.44,
       "source_type": "assortment",
@@ -40837,6 +40438,270 @@ const OFFERS_DATA = {
         ]
       ],
       "price_seen_count": 1,
+      "price_signal": "buy"
+    },
+    {
+      "store": "T-Market",
+      "address": null,
+      "new_price": 3.05,
+      "new_price_eur": 1.56,
+      "old_price": null,
+      "old_price_eur": null,
+      "discount_pct": null,
+      "valid_from": null,
+      "valid_until": null,
+      "price_per_kg": 3.05,
+      "price_per_kg_eur": 1.56,
+      "source_type": "assortment",
+      "available_stores": [
+        "T-Market"
+      ],
+      "store_prices": [
+        {
+          "store": "T-Market",
+          "price": 3.05,
+          "price_eur": 1.56,
+          "old_price": null,
+          "old_price_eur": null,
+          "discount_pct": null,
+          "source_type": "assortment"
+        }
+      ],
+      "best_price_store": "T-Market",
+      "best_price": 3.05,
+      "comparison_count": 1,
+      "product_id": "tmarket-прясно-мляко-верея-3-1л-1000g",
+      "weight_grams": 1000,
+      "weight_raw": "1л",
+      "name": "Прясно мляко ВЕРЕЯ 3% 1л",
+      "image": "https://tmarketonline.bg/cdn/img/products/39848/prasno-mlako-verea-1-5--1-l-63f77deabb022.jpeg?width=1920&height=1920&v=1777589969",
+      "category": "dairy",
+      "emoji": "🥛",
+      "health_score": 5,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": true,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "diet_tags": [
+        "budget"
+      ],
+      "macros": {
+        "kcal": 60,
+        "p": 3.2,
+        "f": 3.2,
+        "c": 4.8
+      },
+      "avg_price": 2.92,
+      "lowest_price": 2.72,
+      "lowest_price_date": "2026-11-09",
+      "price_history": [
+        [
+          "2026-05-16",
+          3.05,
+          null,
+          null
+        ],
+        [
+          "2026-11-09",
+          2.72,
+          3.05,
+          11
+        ],
+        [
+          "2026-11-10",
+          3.05,
+          null,
+          null
+        ],
+        [
+          "2026-12-08",
+          2.72,
+          3.05,
+          11
+        ],
+        [
+          "2026-12-15",
+          3.05,
+          null,
+          null
+        ]
+      ],
+      "price_seen_count": 5,
+      "price_signal": "normal"
+    },
+    {
+      "store": "T-Market",
+      "address": null,
+      "new_price": 3.11,
+      "new_price_eur": 1.59,
+      "old_price": 3.7,
+      "old_price_eur": 1.89,
+      "discount_pct": 16,
+      "valid_from": "2026-12-15",
+      "valid_until": "2026-12-21",
+      "price_per_kg": 3.11,
+      "price_per_kg_eur": 1.59,
+      "source_type": "promo",
+      "available_stores": [
+        "T-Market"
+      ],
+      "store_prices": [
+        {
+          "store": "T-Market",
+          "price": 3.11,
+          "price_eur": 1.59,
+          "old_price": 3.7,
+          "old_price_eur": 1.89,
+          "discount_pct": 16,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "T-Market",
+      "best_price": 3.11,
+      "comparison_count": 1,
+      "product_id": "tmarket-олио-добруджа-слънчогледово-1л-1000g",
+      "weight_grams": 1000,
+      "weight_raw": "1л",
+      "name": "Олио ДОБРУДЖА слънчогледово, 1л",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/00039341_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+      "category": "fat",
+      "emoji": "🫒",
+      "health_score": 5,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": true,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": true,
+      "is_long_lasting": true,
+      "diet_tags": [
+        "budget"
+      ],
+      "macros": {
+        "kcal": 584,
+        "p": 21,
+        "f": 51,
+        "c": 20
+      },
+      "avg_price": 3.41,
+      "lowest_price": 3.11,
+      "lowest_price_date": "2026-11-17",
+      "price_history": [
+        [
+          "2026-11-09",
+          3.7,
+          null,
+          null
+        ],
+        [
+          "2026-11-17",
+          3.11,
+          3.7,
+          16
+        ],
+        [
+          "2026-11-24",
+          3.7,
+          null,
+          null
+        ],
+        [
+          "2026-12-15",
+          3.11,
+          3.7,
+          16
+        ]
+      ],
+      "price_seen_count": 4,
+      "price_signal": "buy"
+    },
+    {
+      "store": "T-Market",
+      "address": null,
+      "new_price": 3.13,
+      "new_price_eur": 1.6,
+      "old_price": 3.68,
+      "old_price_eur": 1.88,
+      "discount_pct": 15,
+      "valid_from": "2026-12-15",
+      "valid_until": "2026-12-21",
+      "price_per_kg": 25.04,
+      "price_per_kg_eur": 12.8,
+      "source_type": "promo",
+      "available_stores": [
+        "T-Market"
+      ],
+      "store_prices": [
+        {
+          "store": "T-Market",
+          "price": 3.13,
+          "price_eur": 1.6,
+          "old_price": 3.68,
+          "old_price_eur": 1.88,
+          "discount_pct": 15,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "T-Market",
+      "best_price": 3.13,
+      "comparison_count": 1,
+      "product_id": "tmarket-краве-масло-саяна-82-125гр-125g",
+      "weight_grams": 125,
+      "weight_raw": "125гр",
+      "name": "Краве масло САЯНА 82%, 125гр",
+      "image": "https://glovo.dhmedia.io/image/global-catalog-glovo/nv-global-catalog/xe/2058fdf8-806c-47c0-8752-d6485d055dad.png",
+      "category": "dairy",
+      "emoji": "🥛",
+      "health_score": 5,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": true,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": true,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "macros": {
+        "kcal": 717,
+        "p": 0.9,
+        "f": 81,
+        "c": 0.1
+      },
+      "avg_price": 3.41,
+      "lowest_price": 3.13,
+      "lowest_price_date": "2026-11-09",
+      "price_history": [
+        [
+          "2026-05-16",
+          3.68,
+          null,
+          null
+        ],
+        [
+          "2026-11-09",
+          3.13,
+          3.68,
+          15
+        ],
+        [
+          "2026-11-10",
+          3.68,
+          null,
+          null
+        ],
+        [
+          "2026-12-15",
+          3.13,
+          3.68,
+          15
+        ]
+      ],
+      "price_seen_count": 4,
       "price_signal": "buy"
     },
     {
@@ -41200,93 +41065,6 @@ const OFFERS_DATA = {
       "price_signal": "buy"
     },
     {
-      "store": "T-Market",
-      "address": null,
-      "new_price": 3.25,
-      "new_price_eur": 1.66,
-      "old_price": null,
-      "old_price_eur": null,
-      "discount_pct": null,
-      "valid_from": null,
-      "valid_until": null,
-      "price_per_kg": 3.25,
-      "price_per_kg_eur": 1.66,
-      "source_type": "assortment",
-      "available_stores": [
-        "T-Market"
-      ],
-      "store_prices": [
-        {
-          "store": "T-Market",
-          "price": 3.25,
-          "price_eur": 1.66,
-          "old_price": null,
-          "old_price_eur": null,
-          "discount_pct": null,
-          "source_type": "assortment"
-        }
-      ],
-      "best_price_store": "T-Market",
-      "best_price": 3.25,
-      "comparison_count": 1,
-      "product_id": "tmarket-прясно-мляко-саяна-3-1л-1000g",
-      "weight_grams": 1000,
-      "weight_raw": "1л",
-      "name": "Прясно мляко САЯНА 3% 1л",
-      "image": "https://tmarketonline.bg/cdn/img/products/39987/prasno-mlako-saana-3--1-l-image_5ea2d6a3e00b3.png?width=1920&height=1920&v=1777589883",
-      "category": "dairy",
-      "emoji": "🥛",
-      "health_score": 5,
-      "is_food": true,
-      "is_junk": false,
-      "is_healthy": true,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "diet_tags": [
-        "budget"
-      ],
-      "macros": {
-        "kcal": 60,
-        "p": 3.2,
-        "f": 3.2,
-        "c": 4.8
-      },
-      "avg_price": 3.04,
-      "lowest_price": 2.76,
-      "lowest_price_date": "2026-11-09",
-      "price_history": [
-        [
-          "2026-05-16",
-          3.25,
-          null,
-          null
-        ],
-        [
-          "2026-11-09",
-          2.76,
-          3.25,
-          15
-        ],
-        [
-          "2026-11-10",
-          2.91,
-          3.25,
-          10
-        ],
-        [
-          "2026-12-07",
-          3.25,
-          null,
-          null
-        ]
-      ],
-      "price_seen_count": 4,
-      "price_signal": "normal"
-    },
-    {
       "store": "Kaufland",
       "address": null,
       "new_price": 3.29,
@@ -41442,89 +41220,515 @@ const OFFERS_DATA = {
     {
       "store": "T-Market",
       "address": null,
-      "new_price": 3.5,
-      "new_price_eur": 1.79,
-      "old_price": 3.99,
-      "old_price_eur": 2.04,
-      "discount_pct": 12,
-      "valid_from": "2026-12-08",
-      "valid_until": "2026-12-14",
-      "price_per_kg": 3.5,
-      "price_per_kg_eur": 1.79,
-      "source_type": "promo",
+      "new_price": 3.56,
+      "new_price_eur": 1.82,
+      "old_price": null,
+      "old_price_eur": null,
+      "discount_pct": null,
+      "valid_from": null,
+      "valid_until": null,
+      "price_per_kg": 7.12,
+      "price_per_kg_eur": 3.64,
+      "source_type": "assortment",
       "available_stores": [
         "T-Market"
       ],
       "store_prices": [
         {
           "store": "T-Market",
-          "price": 3.5,
-          "price_eur": 1.79,
-          "old_price": 3.99,
-          "old_price_eur": 2.04,
-          "discount_pct": 12,
-          "source_type": "promo"
+          "price": 3.56,
+          "price_eur": 1.82,
+          "old_price": null,
+          "old_price_eur": null,
+          "discount_pct": null,
+          "source_type": "assortment"
         }
       ],
       "best_price_store": "T-Market",
-      "best_price": 3.5,
+      "best_price": 3.56,
       "comparison_count": 1,
-      "product_id": "tmarket-олио-калиакра-слънчогледово-1л-1000g",
-      "weight_grams": 1000,
-      "weight_raw": "1л",
-      "name": "Олио КАЛИАКРА слънчогледово 1л",
-      "image": "https://kaufland.media.schwarz/is/image/schwarz/00039341_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
-      "category": "fat",
-      "emoji": "🫒",
+      "product_id": "tmarket-спагети-divella-ristorante-500г-500g",
+      "weight_grams": 500,
+      "weight_raw": "500г",
+      "name": "Спагети DIVELLA ristorante 500г",
+      "image": "https://tmarketonline.bg/cdn/img/products/48869/spageti-divella-ristorante-500gr-62f3d726f34e2.jpeg?width=600&height=600&v=1777589959",
+      "category": "grain",
+      "emoji": "🌾",
       "health_score": 5,
       "is_food": true,
       "is_junk": false,
       "is_healthy": true,
       "is_high_protein": false,
-      "is_good_carb": false,
+      "is_good_carb": true,
       "is_good_fat": false,
-      "is_bulk_worthy": true,
+      "is_bulk_worthy": false,
       "is_long_lasting": true,
       "diet_tags": [
         "budget"
       ],
       "macros": {
-        "kcal": 584,
-        "p": 21,
-        "f": 51,
-        "c": 20
+        "kcal": 131,
+        "p": 5,
+        "f": 1.1,
+        "c": 25
       },
-      "avg_price": 3.73,
-      "lowest_price": 3.42,
-      "lowest_price_date": "2026-11-09",
+      "avg_price": 2.79,
+      "lowest_price": 1.74,
+      "lowest_price_date": "2026-12-08",
       "price_history": [
         [
           "2026-05-16",
-          3.99,
+          3.56,
           null,
           null
         ],
         [
+          "2026-10-22",
+          1.78,
+          3.56,
+          50
+        ],
+        [
           "2026-11-09",
-          3.42,
-          3.99,
-          14
+          3.56,
+          null,
+          null
         ],
         [
           "2026-11-10",
-          3.99,
+          1.78,
+          3.56,
+          50
+        ],
+        [
+          "2026-11-17",
+          3.56,
           null,
           null
         ],
         [
           "2026-12-08",
-          3.5,
-          3.99,
-          12
+          1.74,
+          3.56,
+          51
+        ],
+        [
+          "2026-12-15",
+          3.56,
+          null,
+          null
         ]
       ],
-      "price_seen_count": 4,
-      "price_signal": "buy"
+      "price_seen_count": 7,
+      "price_signal": "wait"
+    },
+    {
+      "store": "T-Market",
+      "address": null,
+      "new_price": 3.56,
+      "new_price_eur": 1.82,
+      "old_price": null,
+      "old_price_eur": null,
+      "discount_pct": null,
+      "valid_from": null,
+      "valid_until": null,
+      "price_per_kg": 7.12,
+      "price_per_kg_eur": 3.64,
+      "source_type": "assortment",
+      "available_stores": [
+        "T-Market"
+      ],
+      "store_prices": [
+        {
+          "store": "T-Market",
+          "price": 3.56,
+          "price_eur": 1.82,
+          "old_price": null,
+          "old_price_eur": null,
+          "discount_pct": null,
+          "source_type": "assortment"
+        }
+      ],
+      "best_price_store": "T-Market",
+      "best_price": 3.56,
+      "comparison_count": 1,
+      "product_id": "tmarket-макарони-divella-pene-rigate-500г-500g",
+      "weight_grams": 500,
+      "weight_raw": "500г",
+      "name": "Макарони DIVELLA Pene Rigate 500г",
+      "image": "https://tmarketonline.bg/cdn/img/products/48870/makaroni-divella-pene-rigate-500gr-62f3d76ee71e9.jpeg?width=600&height=600&v=1777589959",
+      "category": "grain",
+      "emoji": "🌾",
+      "health_score": 5,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": true,
+      "is_high_protein": false,
+      "is_good_carb": true,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": true,
+      "diet_tags": [
+        "budget"
+      ],
+      "macros": {
+        "kcal": 131,
+        "p": 5,
+        "f": 1.1,
+        "c": 25
+      },
+      "avg_price": 2.79,
+      "lowest_price": 1.74,
+      "lowest_price_date": "2026-12-08",
+      "price_history": [
+        [
+          "2026-05-16",
+          3.56,
+          null,
+          null
+        ],
+        [
+          "2026-10-22",
+          1.78,
+          3.56,
+          50
+        ],
+        [
+          "2026-11-09",
+          3.56,
+          null,
+          null
+        ],
+        [
+          "2026-11-10",
+          1.78,
+          3.56,
+          50
+        ],
+        [
+          "2026-11-17",
+          3.56,
+          null,
+          null
+        ],
+        [
+          "2026-12-08",
+          1.74,
+          3.56,
+          51
+        ],
+        [
+          "2026-12-15",
+          3.56,
+          null,
+          null
+        ]
+      ],
+      "price_seen_count": 7,
+      "price_signal": "wait"
+    },
+    {
+      "store": "T-Market",
+      "address": null,
+      "new_price": 3.56,
+      "new_price_eur": 1.82,
+      "old_price": null,
+      "old_price_eur": null,
+      "discount_pct": null,
+      "valid_from": null,
+      "valid_until": null,
+      "price_per_kg": 7.12,
+      "price_per_kg_eur": 3.64,
+      "source_type": "assortment",
+      "available_stores": [
+        "T-Market"
+      ],
+      "store_prices": [
+        {
+          "store": "T-Market",
+          "price": 3.56,
+          "price_eur": 1.82,
+          "old_price": null,
+          "old_price_eur": null,
+          "discount_pct": null,
+          "source_type": "assortment"
+        }
+      ],
+      "best_price_store": "T-Market",
+      "best_price": 3.56,
+      "comparison_count": 1,
+      "product_id": "tmarket-макарони-divella-gomiti-500г-500g",
+      "weight_grams": 500,
+      "weight_raw": "500г",
+      "name": "Макарони DIVELLA Gomiti 500г",
+      "image": "https://tmarketonline.bg/cdn/img/products/48871/makaroni-divella-gomiti-500gr-62f3d7c7599be.jpeg?width=600&height=600&v=1777589959",
+      "category": "grain",
+      "emoji": "🌾",
+      "health_score": 5,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": true,
+      "is_high_protein": false,
+      "is_good_carb": true,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": true,
+      "diet_tags": [
+        "budget"
+      ],
+      "macros": {
+        "kcal": 131,
+        "p": 5,
+        "f": 1.1,
+        "c": 25
+      },
+      "avg_price": 2.79,
+      "lowest_price": 1.74,
+      "lowest_price_date": "2026-12-08",
+      "price_history": [
+        [
+          "2026-05-16",
+          3.56,
+          null,
+          null
+        ],
+        [
+          "2026-10-22",
+          1.78,
+          3.56,
+          50
+        ],
+        [
+          "2026-11-09",
+          3.56,
+          null,
+          null
+        ],
+        [
+          "2026-11-10",
+          1.78,
+          3.56,
+          50
+        ],
+        [
+          "2026-11-17",
+          3.56,
+          null,
+          null
+        ],
+        [
+          "2026-12-08",
+          1.74,
+          3.56,
+          51
+        ],
+        [
+          "2026-12-15",
+          3.56,
+          null,
+          null
+        ]
+      ],
+      "price_seen_count": 7,
+      "price_signal": "wait"
+    },
+    {
+      "store": "T-Market",
+      "address": null,
+      "new_price": 3.56,
+      "new_price_eur": 1.82,
+      "old_price": null,
+      "old_price_eur": null,
+      "discount_pct": null,
+      "valid_from": null,
+      "valid_until": null,
+      "price_per_kg": 7.12,
+      "price_per_kg_eur": 3.64,
+      "source_type": "assortment",
+      "available_stores": [
+        "T-Market"
+      ],
+      "store_prices": [
+        {
+          "store": "T-Market",
+          "price": 3.56,
+          "price_eur": 1.82,
+          "old_price": null,
+          "old_price_eur": null,
+          "discount_pct": null,
+          "source_type": "assortment"
+        }
+      ],
+      "best_price_store": "T-Market",
+      "best_price": 3.56,
+      "comparison_count": 1,
+      "product_id": "tmarket-макарони-divella-fusilli-500г-500g",
+      "weight_grams": 500,
+      "weight_raw": "500г",
+      "name": "Макарони DIVELLA Fusilli 500г",
+      "image": "https://tmarketonline.bg/cdn/img/products/48880/makaroni-divella-palnozarnesti-500-gr-62f3dade07263.jpeg?width=600&height=600&v=1777589957",
+      "category": "grain",
+      "emoji": "🌾",
+      "health_score": 5,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": true,
+      "is_high_protein": false,
+      "is_good_carb": true,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": true,
+      "diet_tags": [
+        "budget"
+      ],
+      "macros": {
+        "kcal": 131,
+        "p": 5,
+        "f": 1.1,
+        "c": 25
+      },
+      "avg_price": 2.79,
+      "lowest_price": 1.74,
+      "lowest_price_date": "2026-12-08",
+      "price_history": [
+        [
+          "2026-05-16",
+          3.56,
+          null,
+          null
+        ],
+        [
+          "2026-10-22",
+          1.78,
+          3.56,
+          50
+        ],
+        [
+          "2026-11-09",
+          3.56,
+          null,
+          null
+        ],
+        [
+          "2026-11-10",
+          1.78,
+          3.56,
+          50
+        ],
+        [
+          "2026-11-17",
+          3.56,
+          null,
+          null
+        ],
+        [
+          "2026-12-08",
+          1.74,
+          3.56,
+          51
+        ],
+        [
+          "2026-12-15",
+          3.56,
+          null,
+          null
+        ]
+      ],
+      "price_seen_count": 7,
+      "price_signal": "wait"
+    },
+    {
+      "store": "T-Market",
+      "address": null,
+      "new_price": 3.56,
+      "new_price_eur": 1.82,
+      "old_price": null,
+      "old_price_eur": null,
+      "discount_pct": null,
+      "valid_from": null,
+      "valid_until": null,
+      "price_per_kg": 7.12,
+      "price_per_kg_eur": 3.64,
+      "source_type": "assortment",
+      "available_stores": [
+        "T-Market"
+      ],
+      "store_prices": [
+        {
+          "store": "T-Market",
+          "price": 3.56,
+          "price_eur": 1.82,
+          "old_price": null,
+          "old_price_eur": null,
+          "discount_pct": null,
+          "source_type": "assortment"
+        }
+      ],
+      "best_price_store": "T-Market",
+      "best_price": 3.56,
+      "comparison_count": 1,
+      "product_id": "tmarket-макарони-divella-пълнозърнести-500-гр-500g",
+      "weight_grams": 500,
+      "weight_raw": "500 гр",
+      "name": "Макарони DIVELLA пълнозърнести 500 гр",
+      "image": "https://tmarketonline.bg/cdn/img/products/48880/makaroni-divella-palnozarnesti-500-gr-62f3dade07263.jpeg?width=1920&height=1920&v=1777589957",
+      "category": "grain",
+      "emoji": "🌾",
+      "health_score": 5,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": true,
+      "is_high_protein": false,
+      "is_good_carb": true,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": true,
+      "diet_tags": [
+        "budget"
+      ],
+      "macros": {
+        "kcal": 131,
+        "p": 5,
+        "f": 1.1,
+        "c": 25
+      },
+      "avg_price": 2.96,
+      "lowest_price": 1.78,
+      "lowest_price_date": "2026-10-22",
+      "price_history": [
+        [
+          "2026-05-16",
+          3.56,
+          null,
+          null
+        ],
+        [
+          "2026-10-22",
+          1.78,
+          3.56,
+          50
+        ],
+        [
+          "2026-11-09",
+          3.56,
+          null,
+          null
+        ],
+        [
+          "2026-12-08",
+          2.33,
+          3.56,
+          35
+        ],
+        [
+          "2026-12-15",
+          3.56,
+          null,
+          null
+        ]
+      ],
+      "price_seen_count": 5,
+      "price_signal": "wait"
     },
     {
       "store": "Kaufland",
@@ -41878,84 +42082,6 @@ const OFFERS_DATA = {
       "price_signal": "wait"
     },
     {
-      "store": "T-Market",
-      "address": null,
-      "new_price": 3.68,
-      "new_price_eur": 1.88,
-      "old_price": null,
-      "old_price_eur": null,
-      "discount_pct": null,
-      "valid_from": null,
-      "valid_until": null,
-      "price_per_kg": 29.44,
-      "price_per_kg_eur": 15.05,
-      "source_type": "assortment",
-      "available_stores": [
-        "T-Market"
-      ],
-      "store_prices": [
-        {
-          "store": "T-Market",
-          "price": 3.68,
-          "price_eur": 1.88,
-          "old_price": null,
-          "old_price_eur": null,
-          "discount_pct": null,
-          "source_type": "assortment"
-        }
-      ],
-      "best_price_store": "T-Market",
-      "best_price": 3.68,
-      "comparison_count": 1,
-      "product_id": "tmarket-краве-масло-саяна-82-125гр-125g",
-      "weight_grams": 125,
-      "weight_raw": "125гр",
-      "name": "Краве масло САЯНА 82%, 125гр",
-      "image": "https://glovo.dhmedia.io/image/global-catalog-glovo/nv-global-catalog/xe/2058fdf8-806c-47c0-8752-d6485d055dad.png",
-      "category": "dairy",
-      "emoji": "🥛",
-      "health_score": 5,
-      "is_food": true,
-      "is_junk": false,
-      "is_healthy": true,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": true,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "macros": {
-        "kcal": 717,
-        "p": 0.9,
-        "f": 81,
-        "c": 0.1
-      },
-      "avg_price": 3.5,
-      "lowest_price": 3.13,
-      "lowest_price_date": "2026-11-09",
-      "price_history": [
-        [
-          "2026-05-16",
-          3.68,
-          null,
-          null
-        ],
-        [
-          "2026-11-09",
-          3.13,
-          3.68,
-          15
-        ],
-        [
-          "2026-11-10",
-          3.68,
-          null,
-          null
-        ]
-      ],
-      "price_seen_count": 3,
-      "price_signal": "normal"
-    },
-    {
       "store": "Kaufland",
       "address": null,
       "new_price": 3.69,
@@ -42088,87 +42214,6 @@ const OFFERS_DATA = {
       ],
       "price_seen_count": 1,
       "price_signal": "buy"
-    },
-    {
-      "store": "T-Market",
-      "address": null,
-      "new_price": 3.7,
-      "new_price_eur": 1.89,
-      "old_price": null,
-      "old_price_eur": null,
-      "discount_pct": null,
-      "valid_from": null,
-      "valid_until": null,
-      "price_per_kg": 3.7,
-      "price_per_kg_eur": 1.89,
-      "source_type": "assortment",
-      "available_stores": [
-        "T-Market"
-      ],
-      "store_prices": [
-        {
-          "store": "T-Market",
-          "price": 3.7,
-          "price_eur": 1.89,
-          "old_price": null,
-          "old_price_eur": null,
-          "discount_pct": null,
-          "source_type": "assortment"
-        }
-      ],
-      "best_price_store": "T-Market",
-      "best_price": 3.7,
-      "comparison_count": 1,
-      "product_id": "tmarket-олио-добруджа-слънчогледово-1л-1000g",
-      "weight_grams": 1000,
-      "weight_raw": "1л",
-      "name": "Олио ДОБРУДЖА слънчогледово, 1л",
-      "image": "https://kaufland.media.schwarz/is/image/schwarz/00039341_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
-      "category": "fat",
-      "emoji": "🫒",
-      "health_score": 5,
-      "is_food": true,
-      "is_junk": false,
-      "is_healthy": true,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": true,
-      "is_long_lasting": true,
-      "diet_tags": [
-        "budget"
-      ],
-      "macros": {
-        "kcal": 584,
-        "p": 21,
-        "f": 51,
-        "c": 20
-      },
-      "avg_price": 3.5,
-      "lowest_price": 3.11,
-      "lowest_price_date": "2026-11-17",
-      "price_history": [
-        [
-          "2026-11-09",
-          3.7,
-          null,
-          null
-        ],
-        [
-          "2026-11-17",
-          3.11,
-          3.7,
-          16
-        ],
-        [
-          "2026-11-24",
-          3.7,
-          null,
-          null
-        ]
-      ],
-      "price_seen_count": 3,
-      "price_signal": "normal"
     },
     {
       "store": "Kaufland",
@@ -42324,75 +42369,6 @@ const OFFERS_DATA = {
       "image": "https://cdn.metro-group.com/bg/bg_pim_341809003001_01?format=jpg&quality=80&dpi=72"
     },
     {
-      "store": "T-Market",
-      "address": null,
-      "new_price": 3.85,
-      "new_price_eur": 1.97,
-      "old_price": null,
-      "old_price_eur": null,
-      "discount_pct": null,
-      "valid_from": null,
-      "valid_until": null,
-      "price_per_kg": 3.85,
-      "price_per_kg_eur": 1.97,
-      "source_type": "assortment",
-      "available_stores": [
-        "T-Market"
-      ],
-      "store_prices": [
-        {
-          "store": "T-Market",
-          "price": 3.85,
-          "price_eur": 1.97,
-          "old_price": null,
-          "old_price_eur": null,
-          "discount_pct": null,
-          "source_type": "assortment"
-        }
-      ],
-      "best_price_store": "T-Market",
-      "best_price": 3.85,
-      "comparison_count": 1,
-      "product_id": "tmarket-прясно-мляко-елби-3-6-1л-1000g",
-      "weight_grams": 1000,
-      "weight_raw": "1л",
-      "name": "Прясно мляко ЕЛБИ 3.6% 1л",
-      "image": "https://tmarketonline.bg/cdn/img/products/50231/prasno-mlako-elbi-3-6--1-l-6405081b3cb5a.jpeg?width=1920&height=1920&v=1777589970",
-      "category": "dairy",
-      "emoji": "🥛",
-      "health_score": 5,
-      "is_food": true,
-      "is_junk": false,
-      "is_healthy": true,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "diet_tags": [
-        "budget"
-      ],
-      "macros": {
-        "kcal": 60,
-        "p": 3.2,
-        "f": 3.2,
-        "c": 4.8
-      },
-      "avg_price": 3.85,
-      "lowest_price": 3.85,
-      "lowest_price_date": "2026-05-16",
-      "price_history": [
-        [
-          "2026-05-16",
-          3.85,
-          null,
-          null
-        ]
-      ],
-      "price_seen_count": 1,
-      "price_signal": "buy"
-    },
-    {
       "store": "Kaufland",
       "address": null,
       "new_price": 3.88,
@@ -42535,6 +42511,78 @@ const OFFERS_DATA = {
           3.88,
           4.59,
           15
+        ]
+      ],
+      "price_seen_count": 2,
+      "price_signal": "buy"
+    },
+    {
+      "store": "T-Market",
+      "address": null,
+      "new_price": 3.89,
+      "new_price_eur": 1.99,
+      "old_price": 4.75,
+      "old_price_eur": 2.43,
+      "discount_pct": 18,
+      "valid_from": "2026-12-15",
+      "valid_until": "2026-12-24",
+      "price_per_kg": 8.46,
+      "price_per_kg_eur": 4.33,
+      "source_type": "promo",
+      "available_stores": [
+        "T-Market"
+      ],
+      "store_prices": [
+        {
+          "store": "T-Market",
+          "price": 3.89,
+          "price_eur": 1.99,
+          "old_price": 4.75,
+          "old_price_eur": 2.43,
+          "discount_pct": 18,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "T-Market",
+      "best_price": 3.89,
+      "comparison_count": 1,
+      "product_id": "tmarket-вита-баница-с-тиква-тт-460-г-460g",
+      "weight_grams": 460,
+      "weight_raw": "460 г",
+      "name": "Вита баница с тиква ТТ 460 г",
+      "image": "https://tmarketonline.bg/cdn/img/products/53323/vita-banica-s-tikva-460-g-657c600d99b73.jpeg?width=600&height=600&v=1777589993",
+      "category": "vegetable",
+      "emoji": "🥦",
+      "health_score": 5,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": true,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "macros": {
+        "kcal": 26,
+        "p": 1,
+        "f": 0.1,
+        "c": 7
+      },
+      "avg_price": 4.32,
+      "lowest_price": 3.89,
+      "lowest_price_date": "2026-12-15",
+      "price_history": [
+        [
+          "2026-12-08",
+          4.75,
+          null,
+          null
+        ],
+        [
+          "2026-12-15",
+          3.89,
+          4.75,
+          18
         ]
       ],
       "price_seen_count": 2,
@@ -43199,6 +43247,99 @@ const OFFERS_DATA = {
       "price_signal": "wait"
     },
     {
+      "store": "T-Market",
+      "address": null,
+      "new_price": 3.99,
+      "new_price_eur": 2.04,
+      "old_price": null,
+      "old_price_eur": null,
+      "discount_pct": null,
+      "valid_from": null,
+      "valid_until": null,
+      "price_per_kg": 3.99,
+      "price_per_kg_eur": 2.04,
+      "source_type": "assortment",
+      "available_stores": [
+        "T-Market"
+      ],
+      "store_prices": [
+        {
+          "store": "T-Market",
+          "price": 3.99,
+          "price_eur": 2.04,
+          "old_price": null,
+          "old_price_eur": null,
+          "discount_pct": null,
+          "source_type": "assortment"
+        }
+      ],
+      "best_price_store": "T-Market",
+      "best_price": 3.99,
+      "comparison_count": 1,
+      "product_id": "tmarket-олио-калиакра-слънчогледово-1л-1000g",
+      "weight_grams": 1000,
+      "weight_raw": "1л",
+      "name": "Олио КАЛИАКРА слънчогледово 1л",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/00039341_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+      "category": "fat",
+      "emoji": "🫒",
+      "health_score": 5,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": true,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": true,
+      "is_long_lasting": true,
+      "diet_tags": [
+        "budget"
+      ],
+      "macros": {
+        "kcal": 584,
+        "p": 21,
+        "f": 51,
+        "c": 20
+      },
+      "avg_price": 3.78,
+      "lowest_price": 3.42,
+      "lowest_price_date": "2026-11-09",
+      "price_history": [
+        [
+          "2026-05-16",
+          3.99,
+          null,
+          null
+        ],
+        [
+          "2026-11-09",
+          3.42,
+          3.99,
+          14
+        ],
+        [
+          "2026-11-10",
+          3.99,
+          null,
+          null
+        ],
+        [
+          "2026-12-08",
+          3.5,
+          3.99,
+          12
+        ],
+        [
+          "2026-12-15",
+          3.99,
+          null,
+          null
+        ]
+      ],
+      "price_seen_count": 5,
+      "price_signal": "normal"
+    },
+    {
       "store": "Kaufland",
       "address": null,
       "new_price": 4.09,
@@ -43541,6 +43682,84 @@ const OFFERS_DATA = {
         ],
         [
           "2026-12-08",
+          4.46,
+          null,
+          null
+        ]
+      ],
+      "price_seen_count": 3,
+      "price_signal": "normal"
+    },
+    {
+      "store": "T-Market",
+      "address": null,
+      "new_price": 4.46,
+      "new_price_eur": 2.28,
+      "old_price": null,
+      "old_price_eur": null,
+      "discount_pct": null,
+      "valid_from": null,
+      "valid_until": null,
+      "price_per_kg": 23.47,
+      "price_per_kg_eur": 12.0,
+      "source_type": "assortment",
+      "available_stores": [
+        "T-Market"
+      ],
+      "store_prices": [
+        {
+          "store": "T-Market",
+          "price": 4.46,
+          "price_eur": 2.28,
+          "old_price": null,
+          "old_price_eur": null,
+          "discount_pct": null,
+          "source_type": "assortment"
+        }
+      ],
+      "best_price_store": "T-Market",
+      "best_price": 4.46,
+      "comparison_count": 1,
+      "product_id": "tmarket-пюре-gerber-зел-тел-макарони-190г-190g",
+      "weight_grams": 190,
+      "weight_raw": "190г",
+      "name": "Пюре GERBER зел/тел/макарони 190г",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/20868619_626?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "grain",
+      "emoji": "🌾",
+      "health_score": 5,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": true,
+      "is_high_protein": false,
+      "is_good_carb": true,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": true,
+      "macros": {
+        "kcal": 131,
+        "p": 5,
+        "f": 1.1,
+        "c": 25
+      },
+      "avg_price": 4.16,
+      "lowest_price": 3.56,
+      "lowest_price_date": "2026-12-07",
+      "price_history": [
+        [
+          "2026-05-16",
+          4.46,
+          null,
+          null
+        ],
+        [
+          "2026-12-07",
+          3.56,
+          4.46,
+          20
+        ],
+        [
+          "2026-12-15",
           4.46,
           null,
           null
@@ -43988,72 +44207,6 @@ const OFFERS_DATA = {
       ],
       "price_seen_count": 6,
       "price_signal": "wait"
-    },
-    {
-      "store": "T-Market",
-      "address": null,
-      "new_price": 4.75,
-      "new_price_eur": 2.43,
-      "old_price": null,
-      "old_price_eur": null,
-      "discount_pct": null,
-      "valid_from": null,
-      "valid_until": null,
-      "price_per_kg": 10.33,
-      "price_per_kg_eur": 5.28,
-      "source_type": "assortment",
-      "available_stores": [
-        "T-Market"
-      ],
-      "store_prices": [
-        {
-          "store": "T-Market",
-          "price": 4.75,
-          "price_eur": 2.43,
-          "old_price": null,
-          "old_price_eur": null,
-          "discount_pct": null,
-          "source_type": "assortment"
-        }
-      ],
-      "best_price_store": "T-Market",
-      "best_price": 4.75,
-      "comparison_count": 1,
-      "product_id": "tmarket-вита-баница-с-тиква-тт-460-г-460g",
-      "weight_grams": 460,
-      "weight_raw": "460 г",
-      "name": "Вита баница с тиква ТТ 460 г",
-      "image": "https://tmarketonline.bg/cdn/img/products/53323/vita-banica-s-tikva-460-g-657c600d99b73.jpeg?width=600&height=600&v=1777589993",
-      "category": "vegetable",
-      "emoji": "🥦",
-      "health_score": 5,
-      "is_food": true,
-      "is_junk": false,
-      "is_healthy": true,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "macros": {
-        "kcal": 26,
-        "p": 1,
-        "f": 0.1,
-        "c": 7
-      },
-      "avg_price": 4.75,
-      "lowest_price": 4.75,
-      "lowest_price_date": "2026-12-08",
-      "price_history": [
-        [
-          "2026-12-08",
-          4.75,
-          null,
-          null
-        ]
-      ],
-      "price_seen_count": 1,
-      "price_signal": "buy"
     },
     {
       "store": "Kaufland",
@@ -45096,276 +45249,6 @@ const OFFERS_DATA = {
       "price_signal": "good"
     },
     {
-      "store": "T-Market",
-      "address": null,
-      "new_price": 5.26,
-      "new_price_eur": 2.69,
-      "old_price": 6.81,
-      "old_price_eur": 3.48,
-      "discount_pct": 23,
-      "valid_from": "2026-12-08",
-      "valid_until": "2026-12-14",
-      "price_per_kg": 26.3,
-      "price_per_kg_eur": 13.45,
-      "source_type": "promo",
-      "available_stores": [
-        "T-Market"
-      ],
-      "store_prices": [
-        {
-          "store": "T-Market",
-          "price": 5.26,
-          "price_eur": 2.69,
-          "old_price": 6.81,
-          "old_price_eur": 3.48,
-          "discount_pct": 23,
-          "source_type": "promo"
-        }
-      ],
-      "best_price_store": "T-Market",
-      "best_price": 5.26,
-      "comparison_count": 1,
-      "product_id": "tmarket-кафе-nova-brasilia-класик-200гр-200g",
-      "weight_grams": 200,
-      "weight_raw": "200гр",
-      "name": "Кафе NOVA BRASILIA класик 200гр",
-      "image": "https://tmarketonline.bg/cdn/img/products/39502/kafe-nova-brasilia-klasik-100-gr-6479cfbbac215.png?width=1920&height=1920&v=1777589979",
-      "category": "drinks",
-      "emoji": "🍺",
-      "health_score": 5,
-      "is_food": true,
-      "is_junk": false,
-      "is_healthy": true,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "avg_price": 5.99,
-      "lowest_price": 4.99,
-      "lowest_price_date": "2026-11-17",
-      "price_history": [
-        [
-          "2026-05-16",
-          6.81,
-          null,
-          null
-        ],
-        [
-          "2026-10-22",
-          5.26,
-          6.81,
-          23
-        ],
-        [
-          "2026-11-09",
-          6.81,
-          null,
-          null
-        ],
-        [
-          "2026-11-17",
-          4.99,
-          6.81,
-          27
-        ],
-        [
-          "2026-11-24",
-          6.81,
-          null,
-          null
-        ],
-        [
-          "2026-12-08",
-          5.26,
-          6.81,
-          23
-        ]
-      ],
-      "price_seen_count": 6,
-      "price_signal": "good"
-    },
-    {
-      "store": "T-Market",
-      "address": null,
-      "new_price": 5.26,
-      "new_price_eur": 2.69,
-      "old_price": 6.81,
-      "old_price_eur": 3.48,
-      "discount_pct": 23,
-      "valid_from": "2026-12-08",
-      "valid_until": "2026-12-14",
-      "price_per_kg": 26.3,
-      "price_per_kg_eur": 13.45,
-      "source_type": "promo",
-      "available_stores": [
-        "T-Market"
-      ],
-      "store_prices": [
-        {
-          "store": "T-Market",
-          "price": 5.26,
-          "price_eur": 2.69,
-          "old_price": 6.81,
-          "old_price_eur": 3.48,
-          "discount_pct": 23,
-          "source_type": "promo"
-        }
-      ],
-      "best_price_store": "T-Market",
-      "best_price": 5.26,
-      "comparison_count": 1,
-      "product_id": "tmarket-кафе-nova-brasilia-джезве-200гр-200g",
-      "weight_grams": 200,
-      "weight_raw": "200гр",
-      "name": "Кафе NOVA BRASILIA джезве 200гр",
-      "image": "https://tmarketonline.bg/cdn/img/products/39506/kafe-nova-brasilia-dzezve-200-g-6479d041081c1.png?width=1920&height=1920&v=1777589976",
-      "category": "drinks",
-      "emoji": "🍺",
-      "health_score": 5,
-      "is_food": true,
-      "is_junk": false,
-      "is_healthy": true,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "avg_price": 5.99,
-      "lowest_price": 4.99,
-      "lowest_price_date": "2026-11-17",
-      "price_history": [
-        [
-          "2026-05-16",
-          6.81,
-          null,
-          null
-        ],
-        [
-          "2026-10-22",
-          5.26,
-          6.81,
-          23
-        ],
-        [
-          "2026-11-09",
-          6.81,
-          null,
-          null
-        ],
-        [
-          "2026-11-17",
-          4.99,
-          6.81,
-          27
-        ],
-        [
-          "2026-11-24",
-          6.81,
-          null,
-          null
-        ],
-        [
-          "2026-12-08",
-          5.26,
-          6.81,
-          23
-        ]
-      ],
-      "price_seen_count": 6,
-      "price_signal": "good"
-    },
-    {
-      "store": "T-Market",
-      "address": null,
-      "new_price": 5.26,
-      "new_price_eur": 2.69,
-      "old_price": 6.81,
-      "old_price_eur": 3.48,
-      "discount_pct": 23,
-      "valid_from": "2026-12-08",
-      "valid_until": "2026-12-14",
-      "price_per_kg": 26.3,
-      "price_per_kg_eur": 13.45,
-      "source_type": "promo",
-      "available_stores": [
-        "T-Market"
-      ],
-      "store_prices": [
-        {
-          "store": "T-Market",
-          "price": 5.26,
-          "price_eur": 2.69,
-          "old_price": 6.81,
-          "old_price_eur": 3.48,
-          "discount_pct": 23,
-          "source_type": "promo"
-        }
-      ],
-      "best_price_store": "T-Market",
-      "best_price": 5.26,
-      "comparison_count": 1,
-      "product_id": "tmarket-кафе-nova-brasilia-espresso-gold-200гр-200g",
-      "weight_grams": 200,
-      "weight_raw": "200гр",
-      "name": "Кафе NOVA BRASILIA Espresso Gold 200гр",
-      "category": "drinks",
-      "emoji": "🍺",
-      "health_score": 5,
-      "is_food": true,
-      "is_junk": false,
-      "is_healthy": true,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "avg_price": 5.99,
-      "lowest_price": 4.99,
-      "lowest_price_date": "2026-11-17",
-      "price_history": [
-        [
-          "2026-05-16",
-          6.81,
-          null,
-          null
-        ],
-        [
-          "2026-10-22",
-          5.26,
-          6.81,
-          23
-        ],
-        [
-          "2026-11-09",
-          6.81,
-          null,
-          null
-        ],
-        [
-          "2026-11-17",
-          4.99,
-          6.81,
-          27
-        ],
-        [
-          "2026-11-24",
-          6.81,
-          null,
-          null
-        ],
-        [
-          "2026-12-08",
-          5.26,
-          6.81,
-          23
-        ]
-      ],
-      "price_seen_count": 6,
-      "price_signal": "good",
-      "image": "https://tmarketonline.bg/cdn/img/products/41794/raztvorimo-kafe-nova-brasilia-krema-18-g-image_5f27c0bb56711.jpeg?width=600&height=600&v=1777589896"
-    },
-    {
       "store": "Kaufland",
       "address": null,
       "new_price": 5.35,
@@ -45709,96 +45592,6 @@ const OFFERS_DATA = {
       "price_signal": "buy"
     },
     {
-      "store": "T-Market",
-      "address": null,
-      "new_price": 5.57,
-      "new_price_eur": 2.85,
-      "old_price": 6.55,
-      "old_price_eur": 3.35,
-      "discount_pct": 15,
-      "valid_from": "2026-12-08",
-      "valid_until": "2026-12-14",
-      "price_per_kg": 27.85,
-      "price_per_kg_eur": 14.24,
-      "source_type": "promo",
-      "available_stores": [
-        "T-Market"
-      ],
-      "store_prices": [
-        {
-          "store": "T-Market",
-          "price": 5.57,
-          "price_eur": 2.85,
-          "old_price": 6.55,
-          "old_price_eur": 3.35,
-          "discount_pct": 15,
-          "source_type": "promo"
-        }
-      ],
-      "best_price_store": "T-Market",
-      "best_price": 5.57,
-      "comparison_count": 1,
-      "product_id": "tmarket-кашкавал-от-краве-мляко-мургаш-200г-200g",
-      "weight_grams": 200,
-      "weight_raw": "200г",
-      "name": "Кашкавал от краве мляко МУРГАШ 200г",
-      "image": "https://tmarketonline.bg/cdn/img/products/49144/kaskaval-ot-krave-mlako-murgas-200g-63317c8ac9f01.jpeg?width=600&height=600&v=1777589960",
-      "category": "dairy",
-      "emoji": "🥛",
-      "health_score": 5,
-      "is_food": true,
-      "is_junk": false,
-      "is_healthy": true,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "macros": {
-        "kcal": 350,
-        "p": 25,
-        "f": 27,
-        "c": 1
-      },
-      "avg_price": 6.07,
-      "lowest_price": 5.57,
-      "lowest_price_date": "2026-12-08",
-      "price_history": [
-        [
-          "2026-04-20",
-          6.28,
-          null,
-          null
-        ],
-        [
-          "2026-10-22",
-          5.65,
-          6.28,
-          10
-        ],
-        [
-          "2026-11-09",
-          6.28,
-          null,
-          null
-        ],
-        [
-          "2026-11-17",
-          6.55,
-          null,
-          null
-        ],
-        [
-          "2026-12-08",
-          5.57,
-          6.55,
-          15
-        ]
-      ],
-      "price_seen_count": 5,
-      "price_signal": "buy"
-    },
-    {
       "store": "Kaufland",
       "address": null,
       "new_price": 5.59,
@@ -45854,102 +45647,6 @@ const OFFERS_DATA = {
         ]
       ],
       "price_seen_count": 1,
-      "price_signal": "buy"
-    },
-    {
-      "store": "T-Market",
-      "address": null,
-      "new_price": 5.85,
-      "new_price_eur": 2.99,
-      "old_price": 8.63,
-      "old_price_eur": 4.41,
-      "discount_pct": 32,
-      "valid_from": "2026-12-08",
-      "valid_until": "2026-12-14",
-      "price_per_kg": 29.25,
-      "price_per_kg_eur": 14.96,
-      "source_type": "promo",
-      "available_stores": [
-        "T-Market"
-      ],
-      "store_prices": [
-        {
-          "store": "T-Market",
-          "price": 5.85,
-          "price_eur": 2.99,
-          "old_price": 8.63,
-          "old_price_eur": 4.41,
-          "discount_pct": 32,
-          "source_type": "promo"
-        }
-      ],
-      "best_price_store": "T-Market",
-      "best_price": 5.85,
-      "comparison_count": 1,
-      "product_id": "tmarket-краве-масло-president-82-200гр-200g",
-      "weight_grams": 200,
-      "weight_raw": "200гр",
-      "name": "Краве масло PRESIDENT 82% 200гр",
-      "image": "https://glovo.dhmedia.io/image/global-catalog-glovo/nv-global-catalog/xe/2058fdf8-806c-47c0-8752-d6485d055dad.png",
-      "category": "dairy",
-      "emoji": "🥛",
-      "health_score": 5,
-      "is_food": true,
-      "is_junk": false,
-      "is_healthy": true,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": true,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "macros": {
-        "kcal": 717,
-        "p": 0.9,
-        "f": 81,
-        "c": 0.1
-      },
-      "avg_price": 7.24,
-      "lowest_price": 5.85,
-      "lowest_price_date": "2026-10-22",
-      "price_history": [
-        [
-          "2026-05-16",
-          8.63,
-          null,
-          null
-        ],
-        [
-          "2026-10-22",
-          5.85,
-          8.63,
-          32
-        ],
-        [
-          "2026-11-09",
-          8.63,
-          null,
-          null
-        ],
-        [
-          "2026-11-10",
-          5.85,
-          8.63,
-          32
-        ],
-        [
-          "2026-11-17",
-          8.63,
-          null,
-          null
-        ],
-        [
-          "2026-12-08",
-          5.85,
-          8.63,
-          32
-        ]
-      ],
-      "price_seen_count": 6,
       "price_signal": "buy"
     },
     {
@@ -46509,100 +46206,6 @@ const OFFERS_DATA = {
     {
       "store": "T-Market",
       "address": null,
-      "new_price": 6.2,
-      "new_price_eur": 3.17,
-      "old_price": null,
-      "old_price_eur": null,
-      "discount_pct": null,
-      "valid_from": null,
-      "valid_until": null,
-      "price_per_kg": null,
-      "price_per_kg_eur": null,
-      "source_type": "assortment",
-      "available_stores": [
-        "T-Market"
-      ],
-      "store_prices": [
-        {
-          "store": "T-Market",
-          "price": 6.2,
-          "price_eur": 3.17,
-          "old_price": null,
-          "old_price_eur": null,
-          "discount_pct": null,
-          "source_type": "assortment"
-        }
-      ],
-      "best_price_store": "T-Market",
-      "best_price": 6.2,
-      "comparison_count": 1,
-      "product_id": "tmarket-лимони-турция-кг-клас-i-2",
-      "name": "Лимони, Турция кг.(Клас I)",
-      "image": "images/foods/apple.svg",
-      "category": "vegetable",
-      "emoji": "🥦",
-      "health_score": 5,
-      "is_food": true,
-      "is_junk": false,
-      "is_healthy": true,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "macros": {
-        "kcal": 29,
-        "p": 1.1,
-        "f": 0.3,
-        "c": 9
-      },
-      "avg_price": 4.14,
-      "lowest_price": 1.94,
-      "lowest_price_date": "2026-11-17",
-      "price_history": [
-        [
-          "2026-11-09",
-          2.33,
-          6.2,
-          62
-        ],
-        [
-          "2026-11-10",
-          6.2,
-          null,
-          null
-        ],
-        [
-          "2026-11-17",
-          1.94,
-          6.2,
-          69
-        ],
-        [
-          "2026-11-24",
-          6.2,
-          null,
-          null
-        ],
-        [
-          "2026-12-07",
-          1.94,
-          6.2,
-          69
-        ],
-        [
-          "2026-12-08",
-          6.2,
-          null,
-          null
-        ]
-      ],
-      "price_seen_count": 6,
-      "price_signal": "wait"
-    },
-    {
-      "store": "T-Market",
-      "address": null,
       "new_price": 6.36,
       "new_price_eur": 3.25,
       "old_price": null,
@@ -46826,6 +46429,102 @@ const OFFERS_DATA = {
         ]
       ],
       "price_seen_count": 2,
+      "price_signal": "normal"
+    },
+    {
+      "store": "T-Market",
+      "address": null,
+      "new_price": 6.55,
+      "new_price_eur": 3.35,
+      "old_price": null,
+      "old_price_eur": null,
+      "discount_pct": null,
+      "valid_from": null,
+      "valid_until": null,
+      "price_per_kg": 32.75,
+      "price_per_kg_eur": 16.74,
+      "source_type": "assortment",
+      "available_stores": [
+        "T-Market"
+      ],
+      "store_prices": [
+        {
+          "store": "T-Market",
+          "price": 6.55,
+          "price_eur": 3.35,
+          "old_price": null,
+          "old_price_eur": null,
+          "discount_pct": null,
+          "source_type": "assortment"
+        }
+      ],
+      "best_price_store": "T-Market",
+      "best_price": 6.55,
+      "comparison_count": 1,
+      "product_id": "tmarket-кашкавал-от-краве-мляко-мургаш-200г-200g",
+      "weight_grams": 200,
+      "weight_raw": "200г",
+      "name": "Кашкавал от краве мляко МУРГАШ 200г",
+      "image": "https://tmarketonline.bg/cdn/img/products/49144/kaskaval-ot-krave-mlako-murgas-200g-63317c8ac9f01.jpeg?width=600&height=600&v=1777589960",
+      "category": "dairy",
+      "emoji": "🥛",
+      "health_score": 5,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": true,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "macros": {
+        "kcal": 350,
+        "p": 25,
+        "f": 27,
+        "c": 1
+      },
+      "avg_price": 6.15,
+      "lowest_price": 5.57,
+      "lowest_price_date": "2026-12-08",
+      "price_history": [
+        [
+          "2026-04-20",
+          6.28,
+          null,
+          null
+        ],
+        [
+          "2026-10-22",
+          5.65,
+          6.28,
+          10
+        ],
+        [
+          "2026-11-09",
+          6.28,
+          null,
+          null
+        ],
+        [
+          "2026-11-17",
+          6.55,
+          null,
+          null
+        ],
+        [
+          "2026-12-08",
+          5.57,
+          6.55,
+          15
+        ],
+        [
+          "2026-12-15",
+          6.55,
+          null,
+          null
+        ]
+      ],
+      "price_seen_count": 6,
       "price_signal": "normal"
     },
     {
@@ -47119,6 +46818,294 @@ const OFFERS_DATA = {
       ],
       "price_seen_count": 4,
       "price_signal": "normal"
+    },
+    {
+      "store": "T-Market",
+      "address": null,
+      "new_price": 6.81,
+      "new_price_eur": 3.48,
+      "old_price": null,
+      "old_price_eur": null,
+      "discount_pct": null,
+      "valid_from": null,
+      "valid_until": null,
+      "price_per_kg": 34.05,
+      "price_per_kg_eur": 17.41,
+      "source_type": "assortment",
+      "available_stores": [
+        "T-Market"
+      ],
+      "store_prices": [
+        {
+          "store": "T-Market",
+          "price": 6.81,
+          "price_eur": 3.48,
+          "old_price": null,
+          "old_price_eur": null,
+          "discount_pct": null,
+          "source_type": "assortment"
+        }
+      ],
+      "best_price_store": "T-Market",
+      "best_price": 6.81,
+      "comparison_count": 1,
+      "product_id": "tmarket-кафе-nova-brasilia-класик-200гр-200g",
+      "weight_grams": 200,
+      "weight_raw": "200гр",
+      "name": "Кафе NOVA BRASILIA класик 200гр",
+      "image": "https://tmarketonline.bg/cdn/img/products/39502/kafe-nova-brasilia-klasik-100-gr-6479cfbbac215.png?width=1920&height=1920&v=1777589979",
+      "category": "drinks",
+      "emoji": "🍺",
+      "health_score": 5,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": true,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "avg_price": 6.11,
+      "lowest_price": 4.99,
+      "lowest_price_date": "2026-11-17",
+      "price_history": [
+        [
+          "2026-05-16",
+          6.81,
+          null,
+          null
+        ],
+        [
+          "2026-10-22",
+          5.26,
+          6.81,
+          23
+        ],
+        [
+          "2026-11-09",
+          6.81,
+          null,
+          null
+        ],
+        [
+          "2026-11-17",
+          4.99,
+          6.81,
+          27
+        ],
+        [
+          "2026-11-24",
+          6.81,
+          null,
+          null
+        ],
+        [
+          "2026-12-08",
+          5.26,
+          6.81,
+          23
+        ],
+        [
+          "2026-12-15",
+          6.81,
+          null,
+          null
+        ]
+      ],
+      "price_seen_count": 7,
+      "price_signal": "wait"
+    },
+    {
+      "store": "T-Market",
+      "address": null,
+      "new_price": 6.81,
+      "new_price_eur": 3.48,
+      "old_price": null,
+      "old_price_eur": null,
+      "discount_pct": null,
+      "valid_from": null,
+      "valid_until": null,
+      "price_per_kg": 34.05,
+      "price_per_kg_eur": 17.41,
+      "source_type": "assortment",
+      "available_stores": [
+        "T-Market"
+      ],
+      "store_prices": [
+        {
+          "store": "T-Market",
+          "price": 6.81,
+          "price_eur": 3.48,
+          "old_price": null,
+          "old_price_eur": null,
+          "discount_pct": null,
+          "source_type": "assortment"
+        }
+      ],
+      "best_price_store": "T-Market",
+      "best_price": 6.81,
+      "comparison_count": 1,
+      "product_id": "tmarket-кафе-nova-brasilia-джезве-200гр-200g",
+      "weight_grams": 200,
+      "weight_raw": "200гр",
+      "name": "Кафе NOVA BRASILIA джезве 200гр",
+      "image": "https://tmarketonline.bg/cdn/img/products/39506/kafe-nova-brasilia-dzezve-200-g-6479d041081c1.png?width=1920&height=1920&v=1777589976",
+      "category": "drinks",
+      "emoji": "🍺",
+      "health_score": 5,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": true,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "avg_price": 6.11,
+      "lowest_price": 4.99,
+      "lowest_price_date": "2026-11-17",
+      "price_history": [
+        [
+          "2026-05-16",
+          6.81,
+          null,
+          null
+        ],
+        [
+          "2026-10-22",
+          5.26,
+          6.81,
+          23
+        ],
+        [
+          "2026-11-09",
+          6.81,
+          null,
+          null
+        ],
+        [
+          "2026-11-17",
+          4.99,
+          6.81,
+          27
+        ],
+        [
+          "2026-11-24",
+          6.81,
+          null,
+          null
+        ],
+        [
+          "2026-12-08",
+          5.26,
+          6.81,
+          23
+        ],
+        [
+          "2026-12-15",
+          6.81,
+          null,
+          null
+        ]
+      ],
+      "price_seen_count": 7,
+      "price_signal": "wait"
+    },
+    {
+      "store": "T-Market",
+      "address": null,
+      "new_price": 6.81,
+      "new_price_eur": 3.48,
+      "old_price": null,
+      "old_price_eur": null,
+      "discount_pct": null,
+      "valid_from": null,
+      "valid_until": null,
+      "price_per_kg": 34.05,
+      "price_per_kg_eur": 17.41,
+      "source_type": "assortment",
+      "available_stores": [
+        "T-Market"
+      ],
+      "store_prices": [
+        {
+          "store": "T-Market",
+          "price": 6.81,
+          "price_eur": 3.48,
+          "old_price": null,
+          "old_price_eur": null,
+          "discount_pct": null,
+          "source_type": "assortment"
+        }
+      ],
+      "best_price_store": "T-Market",
+      "best_price": 6.81,
+      "comparison_count": 1,
+      "product_id": "tmarket-кафе-nova-brasilia-espresso-gold-200гр-200g",
+      "weight_grams": 200,
+      "weight_raw": "200гр",
+      "name": "Кафе NOVA BRASILIA Espresso Gold 200гр",
+      "category": "drinks",
+      "emoji": "🍺",
+      "health_score": 5,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": true,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "avg_price": 6.11,
+      "lowest_price": 4.99,
+      "lowest_price_date": "2026-11-17",
+      "price_history": [
+        [
+          "2026-05-16",
+          6.81,
+          null,
+          null
+        ],
+        [
+          "2026-10-22",
+          5.26,
+          6.81,
+          23
+        ],
+        [
+          "2026-11-09",
+          6.81,
+          null,
+          null
+        ],
+        [
+          "2026-11-17",
+          4.99,
+          6.81,
+          27
+        ],
+        [
+          "2026-11-24",
+          6.81,
+          null,
+          null
+        ],
+        [
+          "2026-12-08",
+          5.26,
+          6.81,
+          23
+        ],
+        [
+          "2026-12-15",
+          6.81,
+          null,
+          null
+        ]
+      ],
+      "price_seen_count": 7,
+      "price_signal": "wait",
+      "image": "https://tmarketonline.bg/cdn/img/products/41794/raztvorimo-kafe-nova-brasilia-krema-18-g-image_5f27c0bb56711.jpeg?width=600&height=600&v=1777589896"
     },
     {
       "store": "T-Market",
@@ -47672,102 +47659,6 @@ const OFFERS_DATA = {
     {
       "store": "T-Market",
       "address": null,
-      "new_price": 7.02,
-      "new_price_eur": 3.59,
-      "old_price": 12.6,
-      "old_price_eur": 6.44,
-      "discount_pct": 44,
-      "valid_from": "2026-12-08",
-      "valid_until": "2026-12-14",
-      "price_per_kg": 17.55,
-      "price_per_kg_eur": 8.97,
-      "source_type": "promo",
-      "available_stores": [
-        "T-Market"
-      ],
-      "store_prices": [
-        {
-          "store": "T-Market",
-          "price": 7.02,
-          "price_eur": 3.59,
-          "old_price": 12.6,
-          "old_price_eur": 6.44,
-          "discount_pct": 44,
-          "source_type": "promo"
-        }
-      ],
-      "best_price_store": "T-Market",
-      "best_price": 7.02,
-      "comparison_count": 1,
-      "product_id": "tmarket-кашкавал-от-кр-мляко-белииса-400г-400g",
-      "weight_grams": 400,
-      "weight_raw": "400г",
-      "name": "Кашкавал от кр. мляко БЕЛИИСА 400г",
-      "image": "https://kaufland.media.schwarz/is/image/schwarz/00032993_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
-      "category": "dairy",
-      "emoji": "🥛",
-      "health_score": 5,
-      "is_food": true,
-      "is_junk": false,
-      "is_healthy": true,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "macros": {
-        "kcal": 350,
-        "p": 25,
-        "f": 27,
-        "c": 1
-      },
-      "avg_price": 10.72,
-      "lowest_price": 7.02,
-      "lowest_price_date": "2026-12-08",
-      "price_history": [
-        [
-          "2026-05-16",
-          10.71,
-          12.6,
-          15
-        ],
-        [
-          "2026-10-22",
-          10.7,
-          12.6,
-          15
-        ],
-        [
-          "2026-11-09",
-          12.6,
-          null,
-          null
-        ],
-        [
-          "2026-11-10",
-          10.7,
-          12.6,
-          15
-        ],
-        [
-          "2026-11-17",
-          12.6,
-          null,
-          null
-        ],
-        [
-          "2026-12-08",
-          7.02,
-          12.6,
-          44
-        ]
-      ],
-      "price_seen_count": 6,
-      "price_signal": "buy"
-    },
-    {
-      "store": "T-Market",
-      "address": null,
       "new_price": 7.2,
       "new_price_eur": 3.68,
       "old_price": null,
@@ -47913,109 +47804,6 @@ const OFFERS_DATA = {
         ]
       ],
       "price_seen_count": 2,
-      "price_signal": "buy"
-    },
-    {
-      "store": "T-Market",
-      "address": null,
-      "new_price": 7.41,
-      "new_price_eur": 3.79,
-      "old_price": 11.13,
-      "old_price_eur": 5.69,
-      "discount_pct": 33,
-      "valid_from": "2026-12-08",
-      "valid_until": "2026-12-14",
-      "price_per_kg": 7.41,
-      "price_per_kg_eur": 3.79,
-      "source_type": "promo",
-      "available_stores": [
-        "T-Market"
-      ],
-      "store_prices": [
-        {
-          "store": "T-Market",
-          "price": 7.41,
-          "price_eur": 3.79,
-          "old_price": 11.13,
-          "old_price_eur": 5.69,
-          "discount_pct": 33,
-          "source_type": "promo"
-        }
-      ],
-      "best_price_store": "T-Market",
-      "best_price": 7.41,
-      "comparison_count": 1,
-      "product_id": "tmarket-маслини-черни-колосал-121-140-нас-кг",
-      "name": "Маслини черни Колосал 121-140 нас.кг",
-      "image": "https://kaufland.media.schwarz/is/image/schwarz/2840830000000_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
-      "category": "fat",
-      "emoji": "🫒",
-      "health_score": 5,
-      "is_food": true,
-      "is_junk": false,
-      "is_healthy": true,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": true,
-      "is_long_lasting": true,
-      "diet_tags": [
-        "budget"
-      ],
-      "macros": {
-        "kcal": 115,
-        "p": 0.8,
-        "f": 11,
-        "c": 6
-      },
-      "avg_price": 9.25,
-      "lowest_price": 7.41,
-      "lowest_price_date": "2026-12-08",
-      "price_history": [
-        [
-          "2026-05-16",
-          8.9,
-          11.13,
-          20
-        ],
-        [
-          "2026-10-22",
-          8.39,
-          11.13,
-          25
-        ],
-        [
-          "2026-11-09",
-          11.13,
-          null,
-          null
-        ],
-        [
-          "2026-11-10",
-          8.9,
-          11.13,
-          20
-        ],
-        [
-          "2026-11-17",
-          11.13,
-          null,
-          null
-        ],
-        [
-          "2026-12-07",
-          8.9,
-          11.13,
-          20
-        ],
-        [
-          "2026-12-08",
-          7.41,
-          11.13,
-          33
-        ]
-      ],
-      "price_seen_count": 7,
       "price_signal": "buy"
     },
     {
@@ -48326,6 +48114,115 @@ const OFFERS_DATA = {
       "price_signal": "buy"
     },
     {
+      "store": "T-Market",
+      "address": null,
+      "new_price": 7.8,
+      "new_price_eur": 3.99,
+      "old_price": 12.99,
+      "old_price_eur": 6.64,
+      "discount_pct": 40,
+      "valid_from": "2026-12-15",
+      "valid_until": "2026-12-21",
+      "price_per_kg": 7.8,
+      "price_per_kg_eur": 3.99,
+      "source_type": "promo",
+      "available_stores": [
+        "T-Market"
+      ],
+      "store_prices": [
+        {
+          "store": "T-Market",
+          "price": 7.8,
+          "price_eur": 3.99,
+          "old_price": 12.99,
+          "old_price_eur": 6.64,
+          "discount_pct": 40,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "T-Market",
+      "best_price": 7.8,
+      "comparison_count": 1,
+      "product_id": "tmarket-маслини-червени-услу-нас-кг",
+      "name": "Маслини червени Услу нас.кг",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/2840660000000_BG_P-1?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "fat",
+      "emoji": "🫒",
+      "health_score": 5,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": true,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": true,
+      "is_long_lasting": true,
+      "diet_tags": [
+        "budget"
+      ],
+      "macros": {
+        "kcal": 115,
+        "p": 0.8,
+        "f": 11,
+        "c": 6
+      },
+      "avg_price": 10.39,
+      "lowest_price": 7.8,
+      "lowest_price_date": "2026-10-22",
+      "price_history": [
+        [
+          "2026-10-22",
+          7.8,
+          12.99,
+          40
+        ],
+        [
+          "2026-11-09",
+          12.99,
+          null,
+          null
+        ],
+        [
+          "2026-11-10",
+          10.39,
+          12.99,
+          20
+        ],
+        [
+          "2026-11-17",
+          7.8,
+          12.99,
+          40
+        ],
+        [
+          "2026-11-24",
+          12.99,
+          null,
+          null
+        ],
+        [
+          "2026-12-07",
+          10.39,
+          12.99,
+          20
+        ],
+        [
+          "2026-12-08",
+          12.99,
+          null,
+          null
+        ],
+        [
+          "2026-12-15",
+          7.8,
+          12.99,
+          40
+        ]
+      ],
+      "price_seen_count": 9,
+      "price_signal": "buy"
+    },
+    {
       "store": "Kaufland",
       "address": null,
       "new_price": 7.99,
@@ -48479,38 +48376,38 @@ const OFFERS_DATA = {
     {
       "store": "T-Market",
       "address": null,
-      "new_price": 8.0,
-      "new_price_eur": 4.09,
-      "old_price": 9.8,
-      "old_price_eur": 5.01,
-      "discount_pct": 18,
-      "valid_from": "2026-12-08",
-      "valid_until": "2026-12-14",
-      "price_per_kg": 20.0,
-      "price_per_kg_eur": 10.23,
-      "source_type": "promo",
+      "new_price": 8.63,
+      "new_price_eur": 4.41,
+      "old_price": null,
+      "old_price_eur": null,
+      "discount_pct": null,
+      "valid_from": null,
+      "valid_until": null,
+      "price_per_kg": 43.15,
+      "price_per_kg_eur": 22.06,
+      "source_type": "assortment",
       "available_stores": [
         "T-Market"
       ],
       "store_prices": [
         {
           "store": "T-Market",
-          "price": 8.0,
-          "price_eur": 4.09,
-          "old_price": 9.8,
-          "old_price_eur": 5.01,
-          "discount_pct": 18,
-          "source_type": "promo"
+          "price": 8.63,
+          "price_eur": 4.41,
+          "old_price": null,
+          "old_price_eur": null,
+          "discount_pct": null,
+          "source_type": "assortment"
         }
       ],
       "best_price_store": "T-Market",
-      "best_price": 8.0,
+      "best_price": 8.63,
       "comparison_count": 1,
-      "product_id": "tmarket-кашкавал-от-краве-мляко-наборъ-400гр-400g",
-      "weight_grams": 400,
-      "weight_raw": "400гр",
-      "name": "Кашкавал от краве мляко НАБОРЪ, 400гр",
-      "image": "https://tmarketonline.bg/cdn/img/products/49143/kaskaval-ot-krave-mlako-nabora-200g-633165ad0bc36.jpeg?width=1920&height=1920&v=1777589960",
+      "product_id": "tmarket-краве-масло-president-82-200гр-200g",
+      "weight_grams": 200,
+      "weight_raw": "200гр",
+      "name": "Краве масло PRESIDENT 82% 200гр",
+      "image": "https://glovo.dhmedia.io/image/global-catalog-glovo/nv-global-catalog/xe/2058fdf8-806c-47c0-8752-d6485d055dad.png",
       "category": "dairy",
       "emoji": "🥛",
       "health_score": 5,
@@ -48519,46 +48416,64 @@ const OFFERS_DATA = {
       "is_healthy": true,
       "is_high_protein": false,
       "is_good_carb": false,
-      "is_good_fat": false,
+      "is_good_fat": true,
       "is_bulk_worthy": false,
       "is_long_lasting": false,
       "macros": {
-        "kcal": 350,
-        "p": 25,
-        "f": 27,
-        "c": 1
+        "kcal": 717,
+        "p": 0.9,
+        "f": 81,
+        "c": 0.1
       },
-      "avg_price": 8.9,
-      "lowest_price": 8.0,
-      "lowest_price_date": "2026-11-10",
+      "avg_price": 7.44,
+      "lowest_price": 5.85,
+      "lowest_price_date": "2026-10-22",
       "price_history": [
         [
           "2026-05-16",
-          9.8,
+          8.63,
+          null,
+          null
+        ],
+        [
+          "2026-10-22",
+          5.85,
+          8.63,
+          32
+        ],
+        [
+          "2026-11-09",
+          8.63,
           null,
           null
         ],
         [
           "2026-11-10",
-          8.0,
-          9.8,
-          18
+          5.85,
+          8.63,
+          32
         ],
         [
           "2026-11-17",
-          9.8,
+          8.63,
           null,
           null
         ],
         [
           "2026-12-08",
-          8.0,
-          9.8,
-          18
+          5.85,
+          8.63,
+          32
+        ],
+        [
+          "2026-12-15",
+          8.63,
+          null,
+          null
         ]
       ],
-      "price_seen_count": 4,
-      "price_signal": "buy"
+      "price_seen_count": 7,
+      "price_signal": "wait"
     },
     {
       "store": "T-Market",
@@ -48736,6 +48651,106 @@ const OFFERS_DATA = {
         ]
       ],
       "price_seen_count": 9,
+      "price_signal": "buy"
+    },
+    {
+      "store": "T-Market",
+      "address": null,
+      "new_price": 8.78,
+      "new_price_eur": 4.49,
+      "old_price": 15.04,
+      "old_price_eur": 7.69,
+      "discount_pct": 42,
+      "valid_from": "2026-12-15",
+      "valid_until": "2026-12-21",
+      "price_per_kg": 8.78,
+      "price_per_kg_eur": 4.49,
+      "source_type": "promo",
+      "available_stores": [
+        "T-Market"
+      ],
+      "store_prices": [
+        {
+          "store": "T-Market",
+          "price": 8.78,
+          "price_eur": 4.49,
+          "old_price": 15.04,
+          "old_price_eur": 7.69,
+          "discount_pct": 42,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "T-Market",
+      "best_price": 8.78,
+      "comparison_count": 1,
+      "product_id": "tmarket-маслини-черни-мамут-101-110-нас-кг",
+      "name": "Маслини черни Мамут 101-110 нас.кг",
+      "image": "https://tmarketonline.bg/cdn/img/products/50438/maslini-cerni-mamut-bez-kost--101-110-kg-641d9a6e3ecb3.jpeg?width=600&height=600&v=1777589968",
+      "category": "fat",
+      "emoji": "🫒",
+      "health_score": 5,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": true,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": true,
+      "is_long_lasting": true,
+      "macros": {
+        "kcal": 115,
+        "p": 0.8,
+        "f": 11,
+        "c": 6
+      },
+      "avg_price": 12.86,
+      "lowest_price": 8.78,
+      "lowest_price_date": "2026-12-15",
+      "price_history": [
+        [
+          "2026-05-16",
+          12.03,
+          15.04,
+          20
+        ],
+        [
+          "2026-10-22",
+          15.04,
+          null,
+          null
+        ],
+        [
+          "2026-11-10",
+          12.03,
+          15.04,
+          20
+        ],
+        [
+          "2026-11-17",
+          15.04,
+          null,
+          null
+        ],
+        [
+          "2026-12-07",
+          12.03,
+          15.04,
+          20
+        ],
+        [
+          "2026-12-08",
+          15.04,
+          null,
+          null
+        ],
+        [
+          "2026-12-15",
+          8.78,
+          15.04,
+          42
+        ]
+      ],
+      "price_seen_count": 7,
       "price_signal": "buy"
     },
     {
@@ -49269,6 +49284,202 @@ const OFFERS_DATA = {
       "price_signal": "buy"
     },
     {
+      "store": "T-Market",
+      "address": null,
+      "new_price": 9.76,
+      "new_price_eur": 4.99,
+      "old_price": 17.0,
+      "old_price_eur": 8.69,
+      "discount_pct": 43,
+      "valid_from": "2026-12-15",
+      "valid_until": "2026-12-21",
+      "price_per_kg": 9.76,
+      "price_per_kg_eur": 4.99,
+      "source_type": "promo",
+      "available_stores": [
+        "T-Market"
+      ],
+      "store_prices": [
+        {
+          "store": "T-Market",
+          "price": 9.76,
+          "price_eur": 4.99,
+          "old_price": 17.0,
+          "old_price_eur": 8.69,
+          "discount_pct": 43,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "T-Market",
+      "best_price": 9.76,
+      "comparison_count": 1,
+      "product_id": "tmarket-маслини-черни-без-кост-181-230-нас-кг",
+      "name": "Маслини черни без кост. 181-230 нас.кг",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/2840830000000_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "fat",
+      "emoji": "🫒",
+      "health_score": 5,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": true,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": true,
+      "is_long_lasting": true,
+      "macros": {
+        "kcal": 115,
+        "p": 0.8,
+        "f": 11,
+        "c": 6
+      },
+      "avg_price": 13.96,
+      "lowest_price": 9.76,
+      "lowest_price_date": "2026-12-15",
+      "price_history": [
+        [
+          "2026-05-16",
+          13.59,
+          17.0,
+          20
+        ],
+        [
+          "2026-10-22",
+          17.0,
+          null,
+          null
+        ],
+        [
+          "2026-11-09",
+          10.15,
+          17.0,
+          40
+        ],
+        [
+          "2026-11-10",
+          13.59,
+          17.0,
+          20
+        ],
+        [
+          "2026-11-17",
+          17.0,
+          null,
+          null
+        ],
+        [
+          "2026-12-07",
+          13.59,
+          17.0,
+          20
+        ],
+        [
+          "2026-12-08",
+          17.0,
+          null,
+          null
+        ],
+        [
+          "2026-12-15",
+          9.76,
+          17.0,
+          43
+        ]
+      ],
+      "price_seen_count": 8,
+      "price_signal": "buy"
+    },
+    {
+      "store": "T-Market",
+      "address": null,
+      "new_price": 9.8,
+      "new_price_eur": 5.01,
+      "old_price": null,
+      "old_price_eur": null,
+      "discount_pct": null,
+      "valid_from": null,
+      "valid_until": null,
+      "price_per_kg": 24.5,
+      "price_per_kg_eur": 12.53,
+      "source_type": "assortment",
+      "available_stores": [
+        "T-Market"
+      ],
+      "store_prices": [
+        {
+          "store": "T-Market",
+          "price": 9.8,
+          "price_eur": 5.01,
+          "old_price": null,
+          "old_price_eur": null,
+          "discount_pct": null,
+          "source_type": "assortment"
+        }
+      ],
+      "best_price_store": "T-Market",
+      "best_price": 9.8,
+      "comparison_count": 1,
+      "product_id": "tmarket-кашкавал-от-краве-мляко-наборъ-400гр-400g",
+      "weight_grams": 400,
+      "weight_raw": "400гр",
+      "name": "Кашкавал от краве мляко НАБОРЪ, 400гр",
+      "image": "https://tmarketonline.bg/cdn/img/products/49143/kaskaval-ot-krave-mlako-nabora-200g-633165ad0bc36.jpeg?width=1920&height=1920&v=1777589960",
+      "category": "dairy",
+      "emoji": "🥛",
+      "health_score": 5,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": true,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "macros": {
+        "kcal": 350,
+        "p": 25,
+        "f": 27,
+        "c": 1
+      },
+      "avg_price": 9.08,
+      "lowest_price": 8.0,
+      "lowest_price_date": "2026-11-10",
+      "price_history": [
+        [
+          "2026-05-16",
+          9.8,
+          null,
+          null
+        ],
+        [
+          "2026-11-10",
+          8.0,
+          9.8,
+          18
+        ],
+        [
+          "2026-11-17",
+          9.8,
+          null,
+          null
+        ],
+        [
+          "2026-12-08",
+          8.0,
+          9.8,
+          18
+        ],
+        [
+          "2026-12-15",
+          9.8,
+          null,
+          null
+        ]
+      ],
+      "price_seen_count": 5,
+      "price_signal": "normal"
+    },
+    {
       "store": "Kaufland",
       "address": null,
       "new_price": 9.99,
@@ -49327,6 +49538,108 @@ const OFFERS_DATA = {
       ],
       "price_seen_count": 1,
       "price_signal": "buy"
+    },
+    {
+      "store": "T-Market",
+      "address": null,
+      "new_price": 10.07,
+      "new_price_eur": 5.15,
+      "old_price": 11.85,
+      "old_price_eur": 6.06,
+      "discount_pct": 15,
+      "valid_from": "2026-12-15",
+      "valid_until": "2026-12-21",
+      "price_per_kg": 25.18,
+      "price_per_kg_eur": 12.87,
+      "source_type": "promo",
+      "available_stores": [
+        "T-Market"
+      ],
+      "store_prices": [
+        {
+          "store": "T-Market",
+          "price": 10.07,
+          "price_eur": 5.15,
+          "old_price": 11.85,
+          "old_price_eur": 6.06,
+          "discount_pct": 15,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "T-Market",
+      "best_price": 10.07,
+      "comparison_count": 1,
+      "product_id": "tmarket-кашкавал-от-краве-мляко-саяна-400гр-400g",
+      "weight_grams": 400,
+      "weight_raw": "400гр",
+      "name": "Кашкавал от краве мляко САЯНА 400гр",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/00032993_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "dairy",
+      "emoji": "🥛",
+      "health_score": 5,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": true,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "macros": {
+        "kcal": 350,
+        "p": 25,
+        "f": 27,
+        "c": 1
+      },
+      "avg_price": 10.55,
+      "lowest_price": 8.98,
+      "lowest_price_date": "2026-10-22",
+      "price_history": [
+        [
+          "2026-05-16",
+          11.25,
+          null,
+          null
+        ],
+        [
+          "2026-10-22",
+          8.98,
+          11.85,
+          24
+        ],
+        [
+          "2026-11-09",
+          10.07,
+          11.85,
+          15
+        ],
+        [
+          "2026-11-10",
+          11.85,
+          null,
+          null
+        ],
+        [
+          "2026-12-07",
+          9.76,
+          11.85,
+          18
+        ],
+        [
+          "2026-12-08",
+          11.85,
+          null,
+          null
+        ],
+        [
+          "2026-12-15",
+          10.07,
+          11.85,
+          15
+        ]
+      ],
+      "price_seen_count": 7,
+      "price_signal": "normal"
     },
     {
       "store": "T-Market",
@@ -49399,100 +49712,6 @@ const OFFERS_DATA = {
       ],
       "price_seen_count": 2,
       "price_signal": "normal"
-    },
-    {
-      "store": "T-Market",
-      "address": null,
-      "new_price": 10.74,
-      "new_price_eur": 5.49,
-      "old_price": 17.58,
-      "old_price_eur": 8.99,
-      "discount_pct": 39,
-      "valid_from": "2026-12-08",
-      "valid_until": "2026-12-14",
-      "price_per_kg": 10.74,
-      "price_per_kg_eur": 5.49,
-      "source_type": "promo",
-      "available_stores": [
-        "T-Market"
-      ],
-      "store_prices": [
-        {
-          "store": "T-Market",
-          "price": 10.74,
-          "price_eur": 5.49,
-          "old_price": 17.58,
-          "old_price_eur": 8.99,
-          "discount_pct": 39,
-          "source_type": "promo"
-        }
-      ],
-      "best_price_store": "T-Market",
-      "best_price": 10.74,
-      "comparison_count": 1,
-      "product_id": "tmarket-маслини-каламон-181-230-нас-кг",
-      "name": "Маслини Каламон 181-230 нас.кг",
-      "image": "https://tmarketonline.bg/cdn/img/products/50521/maslini-blond-razmer-180-230-kg-649aa3e3be088.jpeg?width=600&height=600&v=1777589982",
-      "category": "fat",
-      "emoji": "🫒",
-      "health_score": 5,
-      "is_food": true,
-      "is_junk": false,
-      "is_healthy": true,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": true,
-      "is_long_lasting": true,
-      "macros": {
-        "kcal": 115,
-        "p": 0.8,
-        "f": 11,
-        "c": 6
-      },
-      "avg_price": 14.68,
-      "lowest_price": 10.74,
-      "lowest_price_date": "2026-12-08",
-      "price_history": [
-        [
-          "2026-05-16",
-          14.06,
-          17.58,
-          20
-        ],
-        [
-          "2026-10-22",
-          17.58,
-          null,
-          null
-        ],
-        [
-          "2026-11-10",
-          14.06,
-          17.58,
-          20
-        ],
-        [
-          "2026-11-17",
-          17.58,
-          null,
-          null
-        ],
-        [
-          "2026-12-07",
-          14.06,
-          17.58,
-          20
-        ],
-        [
-          "2026-12-08",
-          10.74,
-          17.58,
-          39
-        ]
-      ],
-      "price_seen_count": 6,
-      "price_signal": "buy"
     },
     {
       "store": "Kaufland",
@@ -49927,15 +50146,15 @@ const OFFERS_DATA = {
     {
       "store": "T-Market",
       "address": null,
-      "new_price": 11.32,
-      "new_price_eur": 5.79,
-      "old_price": 17.99,
-      "old_price_eur": 9.2,
-      "discount_pct": 37,
-      "valid_from": "2026-12-08",
-      "valid_until": "2026-12-14",
-      "price_per_kg": 15.09,
-      "price_per_kg_eur": 7.72,
+      "new_price": 11.09,
+      "new_price_eur": 5.67,
+      "old_price": 13.05,
+      "old_price_eur": 6.67,
+      "discount_pct": 15,
+      "valid_from": "2026-12-15",
+      "valid_until": "2026-12-21",
+      "price_per_kg": 27.73,
+      "price_per_kg_eur": 14.18,
       "source_type": "promo",
       "available_stores": [
         "T-Market"
@@ -49943,22 +50162,22 @@ const OFFERS_DATA = {
       "store_prices": [
         {
           "store": "T-Market",
-          "price": 11.32,
-          "price_eur": 5.79,
-          "old_price": 17.99,
-          "old_price_eur": 9.2,
-          "discount_pct": 37,
+          "price": 11.09,
+          "price_eur": 5.67,
+          "old_price": 13.05,
+          "old_price_eur": 6.67,
+          "discount_pct": 15,
           "source_type": "promo"
         }
       ],
       "best_price_store": "T-Market",
-      "best_price": 11.32,
+      "best_price": 11.09,
       "comparison_count": 1,
-      "product_id": "tmarket-кашкавал-от-кр-мляко-полинна-750г-750g",
-      "weight_grams": 750,
-      "weight_raw": "750г",
-      "name": "Кашкавал от кр. мляко ПОЛИННА 750г",
-      "image": "https://kaufland.media.schwarz/is/image/schwarz/00032993_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "product_id": "tmarket-кашкавал-от-краве-мляко-саяна-бдс-400гр-400g",
+      "weight_grams": 400,
+      "weight_raw": "400гр",
+      "name": "Кашкавал от краве мляко САЯНА БДС 400гр",
+      "image": "https://tmarketonline.bg/cdn/img/products/48265/kaskaval-ot-krave-mlako-saana-bds-400-gr-653b9d4d5e074.jpeg?width=1920&height=1920&v=1777589989",
       "category": "dairy",
       "emoji": "🥛",
       "health_score": 5,
@@ -49976,25 +50195,161 @@ const OFFERS_DATA = {
         "f": 27,
         "c": 1
       },
-      "avg_price": 14.65,
-      "lowest_price": 11.32,
-      "lowest_price_date": "2026-12-08",
+      "avg_price": 11.71,
+      "lowest_price": 9.56,
+      "lowest_price_date": "2026-11-17",
       "price_history": [
         [
           "2026-05-16",
-          17.99,
+          11.52,
+          12.6,
+          9
+        ],
+        [
+          "2026-10-22",
+          12.6,
           null,
           null
         ],
         [
-          "2026-12-08",
-          11.32,
-          17.99,
-          37
+          "2026-11-09",
+          11.09,
+          13.05,
+          15
+        ],
+        [
+          "2026-11-10",
+          13.05,
+          null,
+          null
+        ],
+        [
+          "2026-11-17",
+          9.56,
+          13.05,
+          27
+        ],
+        [
+          "2026-11-24",
+          13.05,
+          null,
+          null
+        ],
+        [
+          "2026-12-15",
+          11.09,
+          13.05,
+          15
         ]
       ],
-      "price_seen_count": 2,
-      "price_signal": "buy"
+      "price_seen_count": 7,
+      "price_signal": "normal"
+    },
+    {
+      "store": "T-Market",
+      "address": null,
+      "new_price": 11.13,
+      "new_price_eur": 5.69,
+      "old_price": null,
+      "old_price_eur": null,
+      "discount_pct": null,
+      "valid_from": null,
+      "valid_until": null,
+      "price_per_kg": 11.13,
+      "price_per_kg_eur": 5.69,
+      "source_type": "assortment",
+      "available_stores": [
+        "T-Market"
+      ],
+      "store_prices": [
+        {
+          "store": "T-Market",
+          "price": 11.13,
+          "price_eur": 5.69,
+          "old_price": null,
+          "old_price_eur": null,
+          "discount_pct": null,
+          "source_type": "assortment"
+        }
+      ],
+      "best_price_store": "T-Market",
+      "best_price": 11.13,
+      "comparison_count": 1,
+      "product_id": "tmarket-маслини-черни-колосал-121-140-нас-кг",
+      "name": "Маслини черни Колосал 121-140 нас.кг",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/2840830000000_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "fat",
+      "emoji": "🫒",
+      "health_score": 5,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": true,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": true,
+      "is_long_lasting": true,
+      "macros": {
+        "kcal": 115,
+        "p": 0.8,
+        "f": 11,
+        "c": 6
+      },
+      "avg_price": 9.49,
+      "lowest_price": 7.41,
+      "lowest_price_date": "2026-12-08",
+      "price_history": [
+        [
+          "2026-05-16",
+          8.9,
+          11.13,
+          20
+        ],
+        [
+          "2026-10-22",
+          8.39,
+          11.13,
+          25
+        ],
+        [
+          "2026-11-09",
+          11.13,
+          null,
+          null
+        ],
+        [
+          "2026-11-10",
+          8.9,
+          11.13,
+          20
+        ],
+        [
+          "2026-11-17",
+          11.13,
+          null,
+          null
+        ],
+        [
+          "2026-12-07",
+          8.9,
+          11.13,
+          20
+        ],
+        [
+          "2026-12-08",
+          7.41,
+          11.13,
+          33
+        ],
+        [
+          "2026-12-15",
+          11.13,
+          null,
+          null
+        ]
+      ],
+      "price_seen_count": 8,
+      "price_signal": "wait"
     },
     {
       "store": "Kaufland",
@@ -50285,180 +50640,6 @@ const OFFERS_DATA = {
     {
       "store": "T-Market",
       "address": null,
-      "new_price": 11.72,
-      "new_price_eur": 5.99,
-      "old_price": 13.34,
-      "old_price_eur": 6.82,
-      "discount_pct": 12,
-      "valid_from": "2026-12-08",
-      "valid_until": "2026-12-14",
-      "price_per_kg": 46.88,
-      "price_per_kg_eur": 23.97,
-      "source_type": "promo",
-      "available_stores": [
-        "T-Market"
-      ],
-      "store_prices": [
-        {
-          "store": "T-Market",
-          "price": 11.72,
-          "price_eur": 5.99,
-          "old_price": 13.34,
-          "old_price_eur": 6.82,
-          "discount_pct": 12,
-          "source_type": "promo"
-        }
-      ],
-      "best_price_store": "T-Market",
-      "best_price": 11.72,
-      "comparison_count": 1,
-      "product_id": "tmarket-кафе-lavazza-qualita-rossa-250гр-250g",
-      "weight_grams": 250,
-      "weight_raw": "250гр",
-      "name": "Кафе LAVAZZA Qualita rossa 250гр",
-      "category": "drinks",
-      "emoji": "🍺",
-      "health_score": 5,
-      "is_food": true,
-      "is_junk": false,
-      "is_healthy": true,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "avg_price": 12.53,
-      "lowest_price": 11.72,
-      "lowest_price_date": "2026-10-22",
-      "price_history": [
-        [
-          "2026-05-16",
-          13.34,
-          null,
-          null
-        ],
-        [
-          "2026-10-22",
-          11.72,
-          13.34,
-          12
-        ],
-        [
-          "2026-11-10",
-          13.34,
-          null,
-          null
-        ],
-        [
-          "2026-12-08",
-          11.72,
-          13.34,
-          12
-        ]
-      ],
-      "price_seen_count": 4,
-      "price_signal": "buy",
-      "image": "https://kaufland.media.schwarz/is/image/schwarz/8000070048638_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA=="
-    },
-    {
-      "store": "T-Market",
-      "address": null,
-      "new_price": 11.85,
-      "new_price_eur": 6.06,
-      "old_price": null,
-      "old_price_eur": null,
-      "discount_pct": null,
-      "valid_from": null,
-      "valid_until": null,
-      "price_per_kg": 29.62,
-      "price_per_kg_eur": 15.14,
-      "source_type": "assortment",
-      "available_stores": [
-        "T-Market"
-      ],
-      "store_prices": [
-        {
-          "store": "T-Market",
-          "price": 11.85,
-          "price_eur": 6.06,
-          "old_price": null,
-          "old_price_eur": null,
-          "discount_pct": null,
-          "source_type": "assortment"
-        }
-      ],
-      "best_price_store": "T-Market",
-      "best_price": 11.85,
-      "comparison_count": 1,
-      "product_id": "tmarket-кашкавал-от-краве-мляко-саяна-400гр-400g",
-      "weight_grams": 400,
-      "weight_raw": "400гр",
-      "name": "Кашкавал от краве мляко САЯНА 400гр",
-      "image": "https://kaufland.media.schwarz/is/image/schwarz/00032993_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
-      "category": "dairy",
-      "emoji": "🥛",
-      "health_score": 5,
-      "is_food": true,
-      "is_junk": false,
-      "is_healthy": true,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "macros": {
-        "kcal": 350,
-        "p": 25,
-        "f": 27,
-        "c": 1
-      },
-      "avg_price": 10.63,
-      "lowest_price": 8.98,
-      "lowest_price_date": "2026-10-22",
-      "price_history": [
-        [
-          "2026-05-16",
-          11.25,
-          null,
-          null
-        ],
-        [
-          "2026-10-22",
-          8.98,
-          11.85,
-          24
-        ],
-        [
-          "2026-11-09",
-          10.07,
-          11.85,
-          15
-        ],
-        [
-          "2026-11-10",
-          11.85,
-          null,
-          null
-        ],
-        [
-          "2026-12-07",
-          9.76,
-          11.85,
-          18
-        ],
-        [
-          "2026-12-08",
-          11.85,
-          null,
-          null
-        ]
-      ],
-      "price_seen_count": 6,
-      "price_signal": "wait"
-    },
-    {
-      "store": "T-Market",
-      "address": null,
       "new_price": 11.97,
       "new_price_eur": 6.12,
       "old_price": null,
@@ -50575,64 +50756,6 @@ const OFFERS_DATA = {
       "price_seen_count": 1,
       "price_signal": "buy",
       "image": "https://tmarketonline.bg/cdn/img/products/41803/raztvorimo-kafe-jacobs-monarch-2-g-image_5f287977f2eef.png?width=600&height=600&v=1777589895"
-    },
-    {
-      "store": "T-Market",
-      "address": null,
-      "new_price": 11.99,
-      "new_price_eur": 6.13,
-      "old_price": null,
-      "old_price_eur": null,
-      "discount_pct": null,
-      "valid_from": null,
-      "valid_until": null,
-      "price_per_kg": null,
-      "price_per_kg_eur": null,
-      "source_type": "assortment",
-      "available_stores": [
-        "T-Market"
-      ],
-      "store_prices": [
-        {
-          "store": "T-Market",
-          "price": 11.99,
-          "price_eur": 6.13,
-          "old_price": null,
-          "old_price_eur": null,
-          "discount_pct": null,
-          "source_type": "assortment"
-        }
-      ],
-      "best_price_store": "T-Market",
-      "best_price": 11.99,
-      "comparison_count": 1,
-      "product_id": "tmarket-св-месо-за-готвене-нас-кг-пр-българия",
-      "name": "Св.месо за готвене нас.кг пр.България",
-      "image": "https://kaufland.media.schwarz/is/image/schwarz/185_2020806509_1_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
-      "category": "protein",
-      "emoji": "🍗",
-      "health_score": 5,
-      "is_food": true,
-      "is_junk": false,
-      "is_healthy": true,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "avg_price": 11.99,
-      "lowest_price": 11.99,
-      "lowest_price_date": "2026-05-16",
-      "price_history": [
-        [
-          "2026-05-16",
-          11.99,
-          null,
-          null
-        ]
-      ],
-      "price_seen_count": 1,
-      "price_signal": "buy"
     },
     {
       "store": "Kaufland",
@@ -51072,6 +51195,108 @@ const OFFERS_DATA = {
       "discount_pct": null,
       "valid_from": null,
       "valid_until": null,
+      "price_per_kg": 31.5,
+      "price_per_kg_eur": 16.11,
+      "source_type": "assortment",
+      "available_stores": [
+        "T-Market"
+      ],
+      "store_prices": [
+        {
+          "store": "T-Market",
+          "price": 12.6,
+          "price_eur": 6.44,
+          "old_price": null,
+          "old_price_eur": null,
+          "discount_pct": null,
+          "source_type": "assortment"
+        }
+      ],
+      "best_price_store": "T-Market",
+      "best_price": 12.6,
+      "comparison_count": 1,
+      "product_id": "tmarket-кашкавал-от-кр-мляко-белииса-400г-400g",
+      "weight_grams": 400,
+      "weight_raw": "400г",
+      "name": "Кашкавал от кр. мляко БЕЛИИСА 400г",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/00032993_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "dairy",
+      "emoji": "🥛",
+      "health_score": 5,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": true,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "macros": {
+        "kcal": 350,
+        "p": 25,
+        "f": 27,
+        "c": 1
+      },
+      "avg_price": 10.99,
+      "lowest_price": 7.02,
+      "lowest_price_date": "2026-12-08",
+      "price_history": [
+        [
+          "2026-05-16",
+          10.71,
+          12.6,
+          15
+        ],
+        [
+          "2026-10-22",
+          10.7,
+          12.6,
+          15
+        ],
+        [
+          "2026-11-09",
+          12.6,
+          null,
+          null
+        ],
+        [
+          "2026-11-10",
+          10.7,
+          12.6,
+          15
+        ],
+        [
+          "2026-11-17",
+          12.6,
+          null,
+          null
+        ],
+        [
+          "2026-12-08",
+          7.02,
+          12.6,
+          44
+        ],
+        [
+          "2026-12-15",
+          12.6,
+          null,
+          null
+        ]
+      ],
+      "price_seen_count": 7,
+      "price_signal": "wait"
+    },
+    {
+      "store": "T-Market",
+      "address": null,
+      "new_price": 12.6,
+      "new_price_eur": 6.44,
+      "old_price": null,
+      "old_price_eur": null,
+      "discount_pct": null,
+      "valid_from": null,
+      "valid_until": null,
       "price_per_kg": 12.6,
       "price_per_kg_eur": 6.44,
       "source_type": "assortment",
@@ -51231,15 +51456,15 @@ const OFFERS_DATA = {
     {
       "store": "T-Market",
       "address": null,
-      "new_price": 12.6,
-      "new_price_eur": 6.44,
+      "new_price": 13.34,
+      "new_price_eur": 6.82,
       "old_price": null,
       "old_price_eur": null,
       "discount_pct": null,
       "valid_from": null,
       "valid_until": null,
-      "price_per_kg": null,
-      "price_per_kg_eur": null,
+      "price_per_kg": 53.36,
+      "price_per_kg_eur": 27.28,
       "source_type": "assortment",
       "available_stores": [
         "T-Market"
@@ -51247,8 +51472,8 @@ const OFFERS_DATA = {
       "store_prices": [
         {
           "store": "T-Market",
-          "price": 12.6,
-          "price_eur": 6.44,
+          "price": 13.34,
+          "price_eur": 6.82,
           "old_price": null,
           "old_price_eur": null,
           "discount_pct": null,
@@ -51256,13 +51481,14 @@ const OFFERS_DATA = {
         }
       ],
       "best_price_store": "T-Market",
-      "best_price": 12.6,
+      "best_price": 13.34,
       "comparison_count": 1,
-      "product_id": "tmarket-св-бут-без-кост-нас-кг-пр-испания",
-      "name": "Св.бут без кост нас.кг пр. Испания",
-      "image": "https://kaufland.media.schwarz/is/image/schwarz/00100054_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
-      "category": "protein",
-      "emoji": "🍗",
+      "product_id": "tmarket-кафе-lavazza-qualita-rossa-250гр-250g",
+      "weight_grams": 250,
+      "weight_raw": "250гр",
+      "name": "Кафе LAVAZZA Qualita rossa 250гр",
+      "category": "drinks",
+      "emoji": "🍺",
       "health_score": 5,
       "is_food": true,
       "is_junk": false,
@@ -51272,257 +51498,44 @@ const OFFERS_DATA = {
       "is_good_fat": false,
       "is_bulk_worthy": false,
       "is_long_lasting": false,
-      "macros": {
-        "kcal": 160,
-        "p": 20,
-        "f": 9,
-        "c": 0
-      },
-      "avg_price": 9.73,
-      "lowest_price": 6.83,
-      "lowest_price_date": "2026-11-10",
-      "price_history": [
-        [
-          "2026-05-16",
-          6.94,
-          12.6,
-          45
-        ],
-        [
-          "2026-10-22",
-          12.6,
-          null,
-          null
-        ],
-        [
-          "2026-11-10",
-          6.83,
-          12.6,
-          46
-        ],
-        [
-          "2026-11-17",
-          12.6,
-          null,
-          null
-        ],
-        [
-          "2026-11-24",
-          6.83,
-          12.6,
-          46
-        ],
-        [
-          "2026-12-07",
-          12.6,
-          null,
-          null
-        ]
-      ],
-      "price_seen_count": 6,
-      "price_signal": "wait"
-    },
-    {
-      "store": "T-Market",
-      "address": null,
-      "new_price": 12.99,
-      "new_price_eur": 6.64,
-      "old_price": null,
-      "old_price_eur": null,
-      "discount_pct": null,
-      "valid_from": null,
-      "valid_until": null,
-      "price_per_kg": 12.99,
-      "price_per_kg_eur": 6.64,
-      "source_type": "assortment",
-      "available_stores": [
-        "T-Market"
-      ],
-      "store_prices": [
-        {
-          "store": "T-Market",
-          "price": 12.99,
-          "price_eur": 6.64,
-          "old_price": null,
-          "old_price_eur": null,
-          "discount_pct": null,
-          "source_type": "assortment"
-        }
-      ],
-      "best_price_store": "T-Market",
-      "best_price": 12.99,
-      "comparison_count": 1,
-      "product_id": "tmarket-маслини-червени-услу-нас-кг",
-      "name": "Маслини червени Услу нас.кг",
-      "image": "https://kaufland.media.schwarz/is/image/schwarz/2840660000000_BG_P-1?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
-      "category": "fat",
-      "emoji": "🫒",
-      "health_score": 5,
-      "is_food": true,
-      "is_junk": false,
-      "is_healthy": true,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": true,
-      "is_long_lasting": true,
-      "macros": {
-        "kcal": 115,
-        "p": 0.8,
-        "f": 11,
-        "c": 6
-      },
-      "avg_price": 10.72,
-      "lowest_price": 7.8,
+      "avg_price": 12.69,
+      "lowest_price": 11.72,
       "lowest_price_date": "2026-10-22",
       "price_history": [
         [
           "2026-05-16",
-          10.39,
-          12.99,
-          20
+          13.34,
+          null,
+          null
         ],
         [
           "2026-10-22",
-          7.8,
-          12.99,
-          40
-        ],
-        [
-          "2026-11-09",
-          12.99,
-          null,
-          null
+          11.72,
+          13.34,
+          12
         ],
         [
           "2026-11-10",
-          10.39,
-          12.99,
-          20
-        ],
-        [
-          "2026-11-17",
-          7.8,
-          12.99,
-          40
-        ],
-        [
-          "2026-11-24",
-          12.99,
+          13.34,
           null,
           null
-        ],
-        [
-          "2026-12-07",
-          10.39,
-          12.99,
-          20
         ],
         [
           "2026-12-08",
-          12.99,
+          11.72,
+          13.34,
+          12
+        ],
+        [
+          "2026-12-15",
+          13.34,
           null,
           null
         ]
       ],
-      "price_seen_count": 8,
-      "price_signal": "wait"
-    },
-    {
-      "store": "T-Market",
-      "address": null,
-      "new_price": 13.05,
-      "new_price_eur": 6.67,
-      "old_price": null,
-      "old_price_eur": null,
-      "discount_pct": null,
-      "valid_from": null,
-      "valid_until": null,
-      "price_per_kg": 32.62,
-      "price_per_kg_eur": 16.68,
-      "source_type": "assortment",
-      "available_stores": [
-        "T-Market"
-      ],
-      "store_prices": [
-        {
-          "store": "T-Market",
-          "price": 13.05,
-          "price_eur": 6.67,
-          "old_price": null,
-          "old_price_eur": null,
-          "discount_pct": null,
-          "source_type": "assortment"
-        }
-      ],
-      "best_price_store": "T-Market",
-      "best_price": 13.05,
-      "comparison_count": 1,
-      "product_id": "tmarket-кашкавал-от-краве-мляко-саяна-бдс-400гр-400g",
-      "weight_grams": 400,
-      "weight_raw": "400гр",
-      "name": "Кашкавал от краве мляко САЯНА БДС 400гр",
-      "image": "https://tmarketonline.bg/cdn/img/products/48265/kaskaval-ot-krave-mlako-saana-bds-400-gr-653b9d4d5e074.jpeg?width=1920&height=1920&v=1777589989",
-      "category": "dairy",
-      "emoji": "🥛",
-      "health_score": 5,
-      "is_food": true,
-      "is_junk": false,
-      "is_healthy": true,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "macros": {
-        "kcal": 350,
-        "p": 25,
-        "f": 27,
-        "c": 1
-      },
-      "avg_price": 11.81,
-      "lowest_price": 9.56,
-      "lowest_price_date": "2026-11-17",
-      "price_history": [
-        [
-          "2026-05-16",
-          11.52,
-          12.6,
-          9
-        ],
-        [
-          "2026-10-22",
-          12.6,
-          null,
-          null
-        ],
-        [
-          "2026-11-09",
-          11.09,
-          13.05,
-          15
-        ],
-        [
-          "2026-11-10",
-          13.05,
-          null,
-          null
-        ],
-        [
-          "2026-11-17",
-          9.56,
-          13.05,
-          27
-        ],
-        [
-          "2026-11-24",
-          13.05,
-          null,
-          null
-        ]
-      ],
-      "price_seen_count": 6,
-      "price_signal": "wait"
+      "price_seen_count": 5,
+      "price_signal": "normal",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/8000070048638_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA=="
     },
     {
       "store": "T-Market",
@@ -52719,14 +52732,14 @@ const OFFERS_DATA = {
       "address": null,
       "new_price": 15.04,
       "new_price_eur": 7.69,
-      "old_price": null,
-      "old_price_eur": null,
-      "discount_pct": null,
-      "valid_from": null,
-      "valid_until": null,
+      "old_price": 25.0,
+      "old_price_eur": 12.78,
+      "discount_pct": 40,
+      "valid_from": "2026-12-15",
+      "valid_until": "2026-12-21",
       "price_per_kg": 15.04,
       "price_per_kg_eur": 7.69,
-      "source_type": "assortment",
+      "source_type": "promo",
       "available_stores": [
         "T-Market"
       ],
@@ -52735,20 +52748,22 @@ const OFFERS_DATA = {
           "store": "T-Market",
           "price": 15.04,
           "price_eur": 7.69,
-          "old_price": null,
-          "old_price_eur": null,
-          "discount_pct": null,
-          "source_type": "assortment"
+          "old_price": 25.0,
+          "old_price_eur": 12.78,
+          "discount_pct": 40,
+          "source_type": "promo"
         }
       ],
       "best_price_store": "T-Market",
       "best_price": 15.04,
       "comparison_count": 1,
-      "product_id": "tmarket-маслини-черни-мамут-101-110-нас-кг",
-      "name": "Маслини черни Мамут 101-110 нас.кг",
-      "image": "https://tmarketonline.bg/cdn/img/products/50438/maslini-cerni-mamut-bez-kost--101-110-kg-641d9a6e3ecb3.jpeg?width=600&height=600&v=1777589968",
-      "category": "fat",
-      "emoji": "🫒",
+      "product_id": "tmarket-масл-масло-speroni-ev-1л-1000g",
+      "weight_grams": 1000,
+      "weight_raw": "1л",
+      "name": "Масл.масло SPERONI EV 1л",
+      "image": "https://imgproxy-retcat.assets.schwarz/aO3Et2MKzilq4CahbOzkRZ9t6b9pdOx1DQ2hnH9E5TI/sm:1/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvYmcvMS9FMjc0RkI1MjE4NTIyREYyRDgyMjlGNDZ/CNjY1RjI1QzFGMzgzNTg4Q0VBODg4RkM1NENGRDY5RTA2MTJBRTgwLnBuZw.png",
+      "category": "other",
+      "emoji": "🛒",
       "health_score": 5,
       "is_food": true,
       "is_junk": false,
@@ -52756,57 +52771,33 @@ const OFFERS_DATA = {
       "is_high_protein": false,
       "is_good_carb": false,
       "is_good_fat": false,
-      "is_bulk_worthy": true,
-      "is_long_lasting": true,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
       "macros": {
-        "kcal": 115,
-        "p": 0.8,
-        "f": 11,
-        "c": 6
+        "kcal": 717,
+        "p": 0.9,
+        "f": 81,
+        "c": 0.1
       },
-      "avg_price": 13.54,
-      "lowest_price": 12.03,
-      "lowest_price_date": "2026-05-16",
+      "avg_price": 20.02,
+      "lowest_price": 15.04,
+      "lowest_price_date": "2026-12-15",
       "price_history": [
         [
           "2026-05-16",
-          12.03,
-          15.04,
-          20
-        ],
-        [
-          "2026-10-22",
-          15.04,
+          25.0,
           null,
           null
         ],
         [
-          "2026-11-10",
-          12.03,
+          "2026-12-15",
           15.04,
-          20
-        ],
-        [
-          "2026-11-17",
-          15.04,
-          null,
-          null
-        ],
-        [
-          "2026-12-07",
-          12.03,
-          15.04,
-          20
-        ],
-        [
-          "2026-12-08",
-          15.04,
-          null,
-          null
+          25.0,
+          40
         ]
       ],
-      "price_seen_count": 6,
-      "price_signal": "wait"
+      "price_seen_count": 2,
+      "price_signal": "buy"
     },
     {
       "store": "T-Market",
@@ -52879,72 +52870,6 @@ const OFFERS_DATA = {
       ],
       "price_seen_count": 2,
       "price_signal": "wait"
-    },
-    {
-      "store": "T-Market",
-      "address": null,
-      "new_price": 16.57,
-      "new_price_eur": 8.47,
-      "old_price": null,
-      "old_price_eur": null,
-      "discount_pct": null,
-      "valid_from": null,
-      "valid_until": null,
-      "price_per_kg": 66.28,
-      "price_per_kg_eur": 33.89,
-      "source_type": "assortment",
-      "available_stores": [
-        "T-Market"
-      ],
-      "store_prices": [
-        {
-          "store": "T-Market",
-          "price": 16.57,
-          "price_eur": 8.47,
-          "old_price": null,
-          "old_price_eur": null,
-          "discount_pct": null,
-          "source_type": "assortment"
-        }
-      ],
-      "best_price_store": "T-Market",
-      "best_price": 16.57,
-      "comparison_count": 1,
-      "product_id": "tmarket-кафе-lavazza-qualita-oro-мляно-250гр-250g",
-      "weight_grams": 250,
-      "weight_raw": "250гр",
-      "name": "Кафе LAVAZZA Qualita Oro мляно 250гр",
-      "image": "https://kaufland.media.schwarz/is/image/schwarz/20937301_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
-      "category": "protein",
-      "emoji": "🍗",
-      "health_score": 5,
-      "is_food": true,
-      "is_junk": false,
-      "is_healthy": true,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "macros": {
-        "kcal": 250,
-        "p": 18,
-        "f": 20,
-        "c": 0
-      },
-      "avg_price": 16.57,
-      "lowest_price": 16.57,
-      "lowest_price_date": "2026-12-08",
-      "price_history": [
-        [
-          "2026-12-08",
-          16.57,
-          null,
-          null
-        ]
-      ],
-      "price_seen_count": 1,
-      "price_signal": "buy"
     },
     {
       "store": "T-Market",
@@ -53149,15 +53074,15 @@ const OFFERS_DATA = {
     {
       "store": "T-Market",
       "address": null,
-      "new_price": 17.0,
-      "new_price_eur": 8.69,
+      "new_price": 17.58,
+      "new_price_eur": 8.99,
       "old_price": null,
       "old_price_eur": null,
       "discount_pct": null,
       "valid_from": null,
       "valid_until": null,
-      "price_per_kg": 17.0,
-      "price_per_kg_eur": 8.69,
+      "price_per_kg": 17.58,
+      "price_per_kg_eur": 8.99,
       "source_type": "assortment",
       "available_stores": [
         "T-Market"
@@ -53165,8 +53090,8 @@ const OFFERS_DATA = {
       "store_prices": [
         {
           "store": "T-Market",
-          "price": 17.0,
-          "price_eur": 8.69,
+          "price": 17.58,
+          "price_eur": 8.99,
           "old_price": null,
           "old_price_eur": null,
           "discount_pct": null,
@@ -53174,11 +53099,11 @@ const OFFERS_DATA = {
         }
       ],
       "best_price_store": "T-Market",
-      "best_price": 17.0,
+      "best_price": 17.58,
       "comparison_count": 1,
-      "product_id": "tmarket-маслини-черни-без-кост-181-230-нас-кг",
-      "name": "Маслини черни без кост. 181-230 нас.кг",
-      "image": "https://kaufland.media.schwarz/is/image/schwarz/2840830000000_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "product_id": "tmarket-маслини-каламон-181-230-нас-кг",
+      "name": "Маслини Каламон 181-230 нас.кг",
+      "image": "https://tmarketonline.bg/cdn/img/products/50521/maslini-blond-razmer-180-230-kg-649aa3e3be088.jpeg?width=600&height=600&v=1777589982",
       "category": "fat",
       "emoji": "🫒",
       "health_score": 5,
@@ -53196,49 +53121,49 @@ const OFFERS_DATA = {
         "f": 11,
         "c": 6
       },
-      "avg_price": 14.56,
-      "lowest_price": 10.15,
-      "lowest_price_date": "2026-11-09",
+      "avg_price": 15.09,
+      "lowest_price": 10.74,
+      "lowest_price_date": "2026-12-08",
       "price_history": [
         [
           "2026-05-16",
-          13.59,
-          17.0,
+          14.06,
+          17.58,
           20
         ],
         [
           "2026-10-22",
-          17.0,
+          17.58,
           null,
           null
         ],
         [
-          "2026-11-09",
-          10.15,
-          17.0,
-          40
-        ],
-        [
           "2026-11-10",
-          13.59,
-          17.0,
+          14.06,
+          17.58,
           20
         ],
         [
           "2026-11-17",
-          17.0,
+          17.58,
           null,
           null
         ],
         [
           "2026-12-07",
-          13.59,
-          17.0,
+          14.06,
+          17.58,
           20
         ],
         [
           "2026-12-08",
-          17.0,
+          10.74,
+          17.58,
+          39
+        ],
+        [
+          "2026-12-15",
+          17.58,
           null,
           null
         ]
@@ -53316,6 +53241,84 @@ const OFFERS_DATA = {
         ],
         [
           "2026-11-24",
+          17.99,
+          null,
+          null
+        ]
+      ],
+      "price_seen_count": 3,
+      "price_signal": "wait"
+    },
+    {
+      "store": "T-Market",
+      "address": null,
+      "new_price": 17.99,
+      "new_price_eur": 9.2,
+      "old_price": null,
+      "old_price_eur": null,
+      "discount_pct": null,
+      "valid_from": null,
+      "valid_until": null,
+      "price_per_kg": 23.99,
+      "price_per_kg_eur": 12.27,
+      "source_type": "assortment",
+      "available_stores": [
+        "T-Market"
+      ],
+      "store_prices": [
+        {
+          "store": "T-Market",
+          "price": 17.99,
+          "price_eur": 9.2,
+          "old_price": null,
+          "old_price_eur": null,
+          "discount_pct": null,
+          "source_type": "assortment"
+        }
+      ],
+      "best_price_store": "T-Market",
+      "best_price": 17.99,
+      "comparison_count": 1,
+      "product_id": "tmarket-кашкавал-от-кр-мляко-полинна-750г-750g",
+      "weight_grams": 750,
+      "weight_raw": "750г",
+      "name": "Кашкавал от кр. мляко ПОЛИННА 750г",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/00032993_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "dairy",
+      "emoji": "🥛",
+      "health_score": 5,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": true,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "macros": {
+        "kcal": 350,
+        "p": 25,
+        "f": 27,
+        "c": 1
+      },
+      "avg_price": 15.77,
+      "lowest_price": 11.32,
+      "lowest_price_date": "2026-12-08",
+      "price_history": [
+        [
+          "2026-05-16",
+          17.99,
+          null,
+          null
+        ],
+        [
+          "2026-12-08",
+          11.32,
+          17.99,
+          37
+        ],
+        [
+          "2026-12-15",
           17.99,
           null,
           null
@@ -54075,96 +54078,6 @@ const OFFERS_DATA = {
     {
       "store": "T-Market",
       "address": null,
-      "new_price": 21.69,
-      "new_price_eur": 11.09,
-      "old_price": null,
-      "old_price_eur": null,
-      "discount_pct": null,
-      "valid_from": null,
-      "valid_until": null,
-      "price_per_kg": 21.69,
-      "price_per_kg_eur": 11.09,
-      "source_type": "assortment",
-      "available_stores": [
-        "T-Market"
-      ],
-      "store_prices": [
-        {
-          "store": "T-Market",
-          "price": 21.69,
-          "price_eur": 11.09,
-          "old_price": null,
-          "old_price_eur": null,
-          "discount_pct": null,
-          "source_type": "assortment"
-        }
-      ],
-      "best_price_store": "T-Market",
-      "best_price": 21.69,
-      "comparison_count": 1,
-      "product_id": "tmarket-масл-масло-speroni-pomace-1л-1000g",
-      "weight_grams": 1000,
-      "weight_raw": "1л",
-      "name": "Масл.масло SPERONI Pomace 1л",
-      "image": "https://imgproxy-retcat.assets.schwarz/aO3Et2MKzilq4CahbOzkRZ9t6b9pdOx1DQ2hnH9E5TI/sm:1/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvYmcvMS9FMjc0RkI1MjE4NTIyREYyRDgyMjlGNDZ/CNjY1RjI1QzFGMzgzNTg4Q0VBODg4RkM1NENGRDY5RTA2MTJBRTgwLnBuZw.png",
-      "category": "other",
-      "emoji": "🛒",
-      "health_score": 5,
-      "is_food": true,
-      "is_junk": false,
-      "is_healthy": true,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "macros": {
-        "kcal": 717,
-        "p": 0.9,
-        "f": 81,
-        "c": 0.1
-      },
-      "avg_price": 16.92,
-      "lowest_price": 9.76,
-      "lowest_price_date": "2026-11-10",
-      "price_history": [
-        [
-          "2026-05-16",
-          21.69,
-          null,
-          null
-        ],
-        [
-          "2026-11-10",
-          9.76,
-          21.69,
-          55
-        ],
-        [
-          "2026-11-17",
-          21.69,
-          null,
-          null
-        ],
-        [
-          "2026-12-07",
-          9.76,
-          21.69,
-          55
-        ],
-        [
-          "2026-12-08",
-          21.69,
-          null,
-          null
-        ]
-      ],
-      "price_seen_count": 5,
-      "price_signal": "wait"
-    },
-    {
-      "store": "T-Market",
-      "address": null,
       "new_price": 21.98,
       "new_price_eur": 11.24,
       "old_price": null,
@@ -54579,84 +54492,6 @@ const OFFERS_DATA = {
       "price_signal": "buy"
     },
     {
-      "store": "T-Market",
-      "address": null,
-      "new_price": 23.45,
-      "new_price_eur": 11.99,
-      "old_price": 33.99,
-      "old_price_eur": 17.38,
-      "discount_pct": 31,
-      "valid_from": "2026-12-08",
-      "valid_until": "2026-12-14",
-      "price_per_kg": 26.06,
-      "price_per_kg_eur": 13.32,
-      "source_type": "promo",
-      "available_stores": [
-        "T-Market"
-      ],
-      "store_prices": [
-        {
-          "store": "T-Market",
-          "price": 23.45,
-          "price_eur": 11.99,
-          "old_price": 33.99,
-          "old_price_eur": 17.38,
-          "discount_pct": 31,
-          "source_type": "promo"
-        }
-      ],
-      "best_price_store": "T-Market",
-      "best_price": 23.45,
-      "comparison_count": 1,
-      "product_id": "tmarket-кафе-nova-brasilia-зърна-900г-900g",
-      "weight_grams": 900,
-      "weight_raw": "900г",
-      "name": "Кафе NOVA BRASILIA Зърна 900г",
-      "image": "https://tmarketonline.bg/cdn/img/products/41793/kafe-na-zarna-nova-brasilia-klasik-1-kg-63d20460d79f8.jpeg?width=1920&height=1920&v=1777589966",
-      "category": "drinks",
-      "emoji": "🍺",
-      "health_score": 5,
-      "is_food": true,
-      "is_junk": false,
-      "is_healthy": true,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "avg_price": 28.72,
-      "lowest_price": 23.45,
-      "lowest_price_date": "2026-11-09",
-      "price_history": [
-        [
-          "2026-05-16",
-          33.99,
-          null,
-          null
-        ],
-        [
-          "2026-11-09",
-          23.45,
-          33.99,
-          31
-        ],
-        [
-          "2026-11-10",
-          33.99,
-          null,
-          null
-        ],
-        [
-          "2026-12-08",
-          23.45,
-          33.99,
-          31
-        ]
-      ],
-      "price_seen_count": 4,
-      "price_signal": "buy"
-    },
-    {
       "store": "Kaufland",
       "address": null,
       "new_price": 24.99,
@@ -54757,72 +54592,6 @@ const OFFERS_DATA = {
       ],
       "price_seen_count": 14,
       "price_signal": "good"
-    },
-    {
-      "store": "T-Market",
-      "address": null,
-      "new_price": 25.0,
-      "new_price_eur": 12.78,
-      "old_price": null,
-      "old_price_eur": null,
-      "discount_pct": null,
-      "valid_from": null,
-      "valid_until": null,
-      "price_per_kg": 25.0,
-      "price_per_kg_eur": 12.78,
-      "source_type": "assortment",
-      "available_stores": [
-        "T-Market"
-      ],
-      "store_prices": [
-        {
-          "store": "T-Market",
-          "price": 25.0,
-          "price_eur": 12.78,
-          "old_price": null,
-          "old_price_eur": null,
-          "discount_pct": null,
-          "source_type": "assortment"
-        }
-      ],
-      "best_price_store": "T-Market",
-      "best_price": 25.0,
-      "comparison_count": 1,
-      "product_id": "tmarket-масл-масло-speroni-ev-1л-1000g",
-      "weight_grams": 1000,
-      "weight_raw": "1л",
-      "name": "Масл.масло SPERONI EV 1л",
-      "image": "https://imgproxy-retcat.assets.schwarz/aO3Et2MKzilq4CahbOzkRZ9t6b9pdOx1DQ2hnH9E5TI/sm:1/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvYmcvMS9FMjc0RkI1MjE4NTIyREYyRDgyMjlGNDZ/CNjY1RjI1QzFGMzgzNTg4Q0VBODg4RkM1NENGRDY5RTA2MTJBRTgwLnBuZw.png",
-      "category": "other",
-      "emoji": "🛒",
-      "health_score": 5,
-      "is_food": true,
-      "is_junk": false,
-      "is_healthy": true,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "macros": {
-        "kcal": 717,
-        "p": 0.9,
-        "f": 81,
-        "c": 0.1
-      },
-      "avg_price": 25.0,
-      "lowest_price": 25.0,
-      "lowest_price_date": "2026-05-16",
-      "price_history": [
-        [
-          "2026-05-16",
-          25.0,
-          null,
-          null
-        ]
-      ],
-      "price_seen_count": 1,
-      "price_signal": "buy"
     },
     {
       "store": "Kaufland",
@@ -55320,6 +55089,90 @@ const OFFERS_DATA = {
       "discount_pct": null,
       "valid_from": null,
       "valid_until": null,
+      "price_per_kg": 37.77,
+      "price_per_kg_eur": 19.31,
+      "source_type": "assortment",
+      "available_stores": [
+        "T-Market"
+      ],
+      "store_prices": [
+        {
+          "store": "T-Market",
+          "price": 33.99,
+          "price_eur": 17.38,
+          "old_price": null,
+          "old_price_eur": null,
+          "discount_pct": null,
+          "source_type": "assortment"
+        }
+      ],
+      "best_price_store": "T-Market",
+      "best_price": 33.99,
+      "comparison_count": 1,
+      "product_id": "tmarket-кафе-nova-brasilia-зърна-900г-900g",
+      "weight_grams": 900,
+      "weight_raw": "900г",
+      "name": "Кафе NOVA BRASILIA Зърна 900г",
+      "image": "https://tmarketonline.bg/cdn/img/products/41793/kafe-na-zarna-nova-brasilia-klasik-1-kg-63d20460d79f8.jpeg?width=1920&height=1920&v=1777589966",
+      "category": "drinks",
+      "emoji": "🍺",
+      "health_score": 5,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": true,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "avg_price": 29.77,
+      "lowest_price": 23.45,
+      "lowest_price_date": "2026-11-09",
+      "price_history": [
+        [
+          "2026-05-16",
+          33.99,
+          null,
+          null
+        ],
+        [
+          "2026-11-09",
+          23.45,
+          33.99,
+          31
+        ],
+        [
+          "2026-11-10",
+          33.99,
+          null,
+          null
+        ],
+        [
+          "2026-12-08",
+          23.45,
+          33.99,
+          31
+        ],
+        [
+          "2026-12-15",
+          33.99,
+          null,
+          null
+        ]
+      ],
+      "price_seen_count": 5,
+      "price_signal": "wait"
+    },
+    {
+      "store": "T-Market",
+      "address": null,
+      "new_price": 33.99,
+      "new_price_eur": 17.38,
+      "old_price": null,
+      "old_price_eur": null,
+      "discount_pct": null,
+      "valid_from": null,
+      "valid_until": null,
       "price_per_kg": 33.99,
       "price_per_kg_eur": 17.38,
       "source_type": "assortment",
@@ -55380,6 +55233,84 @@ const OFFERS_DATA = {
         ]
       ],
       "price_seen_count": 2,
+      "price_signal": "normal"
+    },
+    {
+      "store": "T-Market",
+      "address": null,
+      "new_price": 34.99,
+      "new_price_eur": 17.89,
+      "old_price": 44.71,
+      "old_price_eur": 22.86,
+      "discount_pct": 22,
+      "valid_from": "2026-12-15",
+      "valid_until": "2026-12-21",
+      "price_per_kg": 34.99,
+      "price_per_kg_eur": 17.89,
+      "source_type": "promo",
+      "available_stores": [
+        "T-Market"
+      ],
+      "store_prices": [
+        {
+          "store": "T-Market",
+          "price": 34.99,
+          "price_eur": 17.89,
+          "old_price": 44.71,
+          "old_price_eur": 22.86,
+          "discount_pct": 22,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "T-Market",
+      "best_price": 34.99,
+      "comparison_count": 1,
+      "product_id": "tmarket-кафе-на-зърна-jacobs-monarch-1-кг-1000g",
+      "weight_grams": 1000,
+      "weight_raw": "1 кг",
+      "name": "Кафе на зърна JACOBS Monarch 1 кг",
+      "image": "https://tmarketonline.bg/cdn/img/products/41812/kafe-na-zarna-jacobs-monarch-1-kg-image_5f27c0dd0323c.png?width=600&height=600&v=1777589893",
+      "category": "drinks",
+      "emoji": "🍺",
+      "health_score": 5,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": true,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "avg_price": 36.69,
+      "lowest_price": 22.36,
+      "lowest_price_date": "2026-11-24",
+      "price_history": [
+        [
+          "2026-04-20",
+          44.71,
+          null,
+          null
+        ],
+        [
+          "2026-11-24",
+          22.36,
+          44.71,
+          50
+        ],
+        [
+          "2026-12-07",
+          44.71,
+          null,
+          null
+        ],
+        [
+          "2026-12-15",
+          34.99,
+          44.71,
+          22
+        ]
+      ],
+      "price_seen_count": 4,
       "price_signal": "normal"
     },
     {
@@ -55824,78 +55755,6 @@ const OFFERS_DATA = {
       "price_signal": "buy"
     },
     {
-      "store": "T-Market",
-      "address": null,
-      "new_price": 44.71,
-      "new_price_eur": 22.86,
-      "old_price": null,
-      "old_price_eur": null,
-      "discount_pct": null,
-      "valid_from": null,
-      "valid_until": null,
-      "price_per_kg": 44.71,
-      "price_per_kg_eur": 22.86,
-      "source_type": "assortment",
-      "available_stores": [
-        "T-Market"
-      ],
-      "store_prices": [
-        {
-          "store": "T-Market",
-          "price": 44.71,
-          "price_eur": 22.86,
-          "old_price": null,
-          "old_price_eur": null,
-          "discount_pct": null,
-          "source_type": "assortment"
-        }
-      ],
-      "best_price_store": "T-Market",
-      "best_price": 44.71,
-      "comparison_count": 1,
-      "product_id": "tmarket-кафе-на-зърна-jacobs-monarch-1-кг-1000g",
-      "weight_grams": 1000,
-      "weight_raw": "1 кг",
-      "name": "Кафе на зърна JACOBS Monarch 1 кг",
-      "image": "https://tmarketonline.bg/cdn/img/products/41812/kafe-na-zarna-jacobs-monarch-1-kg-image_5f27c0dd0323c.png?width=600&height=600&v=1777589893",
-      "category": "drinks",
-      "emoji": "🍺",
-      "health_score": 5,
-      "is_food": true,
-      "is_junk": false,
-      "is_healthy": true,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "avg_price": 37.26,
-      "lowest_price": 22.36,
-      "lowest_price_date": "2026-11-24",
-      "price_history": [
-        [
-          "2026-04-20",
-          44.71,
-          null,
-          null
-        ],
-        [
-          "2026-11-24",
-          22.36,
-          44.71,
-          50
-        ],
-        [
-          "2026-12-07",
-          44.71,
-          null,
-          null
-        ]
-      ],
-      "price_seen_count": 3,
-      "price_signal": "wait"
-    },
-    {
       "store": "Kaufland",
       "address": null,
       "new_price": 44.99,
@@ -56297,90 +56156,6 @@ const OFFERS_DATA = {
         ]
       ],
       "price_seen_count": 3,
-      "price_signal": "wait"
-    },
-    {
-      "store": "T-Market",
-      "address": null,
-      "new_price": 56.09,
-      "new_price_eur": 28.68,
-      "old_price": null,
-      "old_price_eur": null,
-      "discount_pct": null,
-      "valid_from": null,
-      "valid_until": null,
-      "price_per_kg": 56.09,
-      "price_per_kg_eur": 28.68,
-      "source_type": "assortment",
-      "available_stores": [
-        "T-Market"
-      ],
-      "store_prices": [
-        {
-          "store": "T-Market",
-          "price": 56.09,
-          "price_eur": 28.68,
-          "old_price": null,
-          "old_price_eur": null,
-          "discount_pct": null,
-          "source_type": "assortment"
-        }
-      ],
-      "best_price_store": "T-Market",
-      "best_price": 56.09,
-      "comparison_count": 1,
-      "product_id": "tmarket-кафе-на-зърна-lavazza-rossa-1-кг-1000g",
-      "weight_grams": 1000,
-      "weight_raw": "1 кг",
-      "name": "Кафе на зърна LAVAZZA ROSSA 1 кг",
-      "image": "https://tmarketonline.bg/cdn/img/products/44627/kafe-na-zarna-lavazza-rossa-1-kg-image_5f4cbd43dea72.jpeg?width=600&height=600&v=1777589913",
-      "category": "drinks",
-      "emoji": "🍺",
-      "health_score": 5,
-      "is_food": true,
-      "is_junk": false,
-      "is_healthy": true,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "avg_price": 51.52,
-      "lowest_price": 46.92,
-      "lowest_price_date": "2026-11-09",
-      "price_history": [
-        [
-          "2026-04-20",
-          47.68,
-          56.09,
-          15
-        ],
-        [
-          "2026-05-07",
-          56.09,
-          null,
-          null
-        ],
-        [
-          "2026-05-16",
-          50.83,
-          56.09,
-          9
-        ],
-        [
-          "2026-11-09",
-          46.92,
-          56.09,
-          16
-        ],
-        [
-          "2026-11-10",
-          56.09,
-          null,
-          null
-        ]
-      ],
-      "price_seen_count": 5,
       "price_signal": "wait"
     },
     {
@@ -57508,6 +57283,84 @@ const OFFERS_DATA = {
       "price_signal": "buy"
     },
     {
+      "store": "T-Market",
+      "address": null,
+      "new_price": 3.89,
+      "new_price_eur": 1.99,
+      "old_price": 5.69,
+      "old_price_eur": 2.91,
+      "discount_pct": 32,
+      "valid_from": "2026-12-15",
+      "valid_until": "2026-12-21",
+      "price_per_kg": 12.97,
+      "price_per_kg_eur": 6.63,
+      "source_type": "promo",
+      "available_stores": [
+        "T-Market"
+      ],
+      "store_prices": [
+        {
+          "store": "T-Market",
+          "price": 3.89,
+          "price_eur": 1.99,
+          "old_price": 5.69,
+          "old_price_eur": 2.91,
+          "discount_pct": 32,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "T-Market",
+      "best_price": 3.89,
+      "comparison_count": 1,
+      "product_id": "tmarket-салам-чорбадж-мезе-сух-шпек-300гр-300g",
+      "weight_grams": 300,
+      "weight_raw": "300гр",
+      "name": "Салам ЧОРБАДЖ.МЕЗЕ сух шпек 300гр",
+      "image": "https://tmarketonline.bg/cdn/img/products/43456/salam-corbadzijsko-meze-suh-spek-300gr-62f0f027c6aaa.png?width=600&height=600&v=1777589959",
+      "category": "protein",
+      "emoji": "🍗",
+      "health_score": 3,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "avg_price": 4.79,
+      "lowest_price": 3.89,
+      "lowest_price_date": "2026-11-24",
+      "price_history": [
+        [
+          "2026-05-16",
+          5.69,
+          null,
+          null
+        ],
+        [
+          "2026-11-24",
+          3.89,
+          5.69,
+          32
+        ],
+        [
+          "2026-12-07",
+          5.69,
+          null,
+          null
+        ],
+        [
+          "2026-12-15",
+          3.89,
+          5.69,
+          32
+        ]
+      ],
+      "price_seen_count": 4,
+      "price_signal": "buy"
+    },
+    {
       "store": "Kaufland",
       "address": null,
       "new_price": 3.99,
@@ -57584,6 +57437,96 @@ const OFFERS_DATA = {
       "price_signal": "buy"
     },
     {
+      "store": "T-Market",
+      "address": null,
+      "new_price": 4.5,
+      "new_price_eur": 2.3,
+      "old_price": 9.0,
+      "old_price_eur": 4.6,
+      "discount_pct": 50,
+      "valid_from": "2026-12-15",
+      "valid_until": "2026-12-21",
+      "price_per_kg": 15.0,
+      "price_per_kg_eur": 7.67,
+      "source_type": "promo",
+      "available_stores": [
+        "T-Market"
+      ],
+      "store_prices": [
+        {
+          "store": "T-Market",
+          "price": 4.5,
+          "price_eur": 2.3,
+          "old_price": 9.0,
+          "old_price_eur": 4.6,
+          "discount_pct": 50,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "T-Market",
+      "best_price": 4.5,
+      "comparison_count": 1,
+      "product_id": "tmarket-шунка-тандем-300гр-300g",
+      "weight_grams": 300,
+      "weight_raw": "300гр",
+      "name": "Шунка ТАНДЕМ 300гр",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/3800837412512_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "protein",
+      "emoji": "🍗",
+      "health_score": 3,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "avg_price": 7.12,
+      "lowest_price": 4.5,
+      "lowest_price_date": "2026-12-15",
+      "price_history": [
+        [
+          "2026-05-16",
+          6.75,
+          9.0,
+          25
+        ],
+        [
+          "2026-10-22",
+          9.0,
+          null,
+          null
+        ],
+        [
+          "2026-11-30",
+          6.75,
+          9.0,
+          25
+        ],
+        [
+          "2026-12-01",
+          9.0,
+          null,
+          null
+        ],
+        [
+          "2026-12-08",
+          6.75,
+          9.0,
+          25
+        ],
+        [
+          "2026-12-15",
+          4.5,
+          9.0,
+          50
+        ]
+      ],
+      "price_seen_count": 6,
+      "price_signal": "buy"
+    },
+    {
       "store": "Kaufland",
       "address": null,
       "new_price": 4.79,
@@ -57653,96 +57596,6 @@ const OFFERS_DATA = {
         ]
       ],
       "price_seen_count": 3,
-      "price_signal": "good"
-    },
-    {
-      "store": "T-Market",
-      "address": null,
-      "new_price": 4.87,
-      "new_price_eur": 2.49,
-      "old_price": 5.98,
-      "old_price_eur": 3.06,
-      "discount_pct": 19,
-      "valid_from": "2026-12-08",
-      "valid_until": "2026-12-14",
-      "price_per_kg": 15.22,
-      "price_per_kg_eur": 7.78,
-      "source_type": "promo",
-      "available_stores": [
-        "T-Market"
-      ],
-      "store_prices": [
-        {
-          "store": "T-Market",
-          "price": 4.87,
-          "price_eur": 2.49,
-          "old_price": 5.98,
-          "old_price_eur": 3.06,
-          "discount_pct": 19,
-          "source_type": "promo"
-        }
-      ],
-      "best_price_store": "T-Market",
-      "best_price": 4.87,
-      "comparison_count": 1,
-      "product_id": "tmarket-кренвирш-ken-320гр-320g",
-      "weight_grams": 320,
-      "weight_raw": "320гр",
-      "name": "Кренвирш KEN 320гр",
-      "image": "https://kaufland.media.schwarz/is/image/schwarz/9427_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
-      "category": "protein",
-      "emoji": "🍗",
-      "health_score": 3,
-      "is_food": true,
-      "is_junk": false,
-      "is_healthy": false,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "avg_price": 5.35,
-      "lowest_price": 4.5,
-      "lowest_price_date": "2026-11-30",
-      "price_history": [
-        [
-          "2026-05-16",
-          5.98,
-          null,
-          null
-        ],
-        [
-          "2026-11-09",
-          4.79,
-          5.98,
-          20
-        ],
-        [
-          "2026-11-10",
-          5.98,
-          null,
-          null
-        ],
-        [
-          "2026-11-30",
-          4.5,
-          5.98,
-          25
-        ],
-        [
-          "2026-12-01",
-          5.98,
-          null,
-          null
-        ],
-        [
-          "2026-12-08",
-          4.87,
-          5.98,
-          19
-        ]
-      ],
-      "price_seen_count": 6,
       "price_signal": "good"
     },
     {
@@ -58114,78 +57967,6 @@ const OFFERS_DATA = {
     {
       "store": "T-Market",
       "address": null,
-      "new_price": 5.69,
-      "new_price_eur": 2.91,
-      "old_price": null,
-      "old_price_eur": null,
-      "discount_pct": null,
-      "valid_from": null,
-      "valid_until": null,
-      "price_per_kg": 18.97,
-      "price_per_kg_eur": 9.7,
-      "source_type": "assortment",
-      "available_stores": [
-        "T-Market"
-      ],
-      "store_prices": [
-        {
-          "store": "T-Market",
-          "price": 5.69,
-          "price_eur": 2.91,
-          "old_price": null,
-          "old_price_eur": null,
-          "discount_pct": null,
-          "source_type": "assortment"
-        }
-      ],
-      "best_price_store": "T-Market",
-      "best_price": 5.69,
-      "comparison_count": 1,
-      "product_id": "tmarket-салам-чорбадж-мезе-сух-шпек-300гр-300g",
-      "weight_grams": 300,
-      "weight_raw": "300гр",
-      "name": "Салам ЧОРБАДЖ.МЕЗЕ сух шпек 300гр",
-      "image": "https://tmarketonline.bg/cdn/img/products/43456/salam-corbadzijsko-meze-suh-spek-300gr-62f0f027c6aaa.png?width=600&height=600&v=1777589959",
-      "category": "protein",
-      "emoji": "🍗",
-      "health_score": 3,
-      "is_food": true,
-      "is_junk": false,
-      "is_healthy": false,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "avg_price": 5.09,
-      "lowest_price": 3.89,
-      "lowest_price_date": "2026-11-24",
-      "price_history": [
-        [
-          "2026-05-16",
-          5.69,
-          null,
-          null
-        ],
-        [
-          "2026-11-24",
-          3.89,
-          5.69,
-          32
-        ],
-        [
-          "2026-12-07",
-          5.69,
-          null,
-          null
-        ]
-      ],
-      "price_seen_count": 3,
-      "price_signal": "wait"
-    },
-    {
-      "store": "T-Market",
-      "address": null,
       "new_price": 5.71,
       "new_price_eur": 2.92,
       "old_price": null,
@@ -58494,13 +58275,13 @@ const OFFERS_DATA = {
       "address": null,
       "new_price": 5.85,
       "new_price_eur": 2.99,
-      "old_price": 8.31,
-      "old_price_eur": 4.25,
-      "discount_pct": 30,
-      "valid_from": "2026-12-08",
-      "valid_until": "2026-12-14",
-      "price_per_kg": 5.85,
-      "price_per_kg_eur": 2.99,
+      "old_price": 7.9,
+      "old_price_eur": 4.04,
+      "discount_pct": 26,
+      "valid_from": "2026-12-15",
+      "valid_until": "2026-12-21",
+      "price_per_kg": 14.62,
+      "price_per_kg_eur": 7.48,
       "source_type": "promo",
       "available_stores": [
         "T-Market"
@@ -58510,18 +58291,20 @@ const OFFERS_DATA = {
           "store": "T-Market",
           "price": 5.85,
           "price_eur": 2.99,
-          "old_price": 8.31,
-          "old_price_eur": 4.25,
-          "discount_pct": 30,
+          "old_price": 7.9,
+          "old_price_eur": 4.04,
+          "discount_pct": 26,
           "source_type": "promo"
         }
       ],
       "best_price_store": "T-Market",
       "best_price": 5.85,
       "comparison_count": 1,
-      "product_id": "tmarket-наденица-елит-мес-чубрикова-вак-кг-2",
-      "name": "*Наденица ЕЛИТ МЕС Чубрикова вак., кг",
-      "image": "https://tmarketonline.bg/cdn/img/products/48529/nadenica-elit-mes-cubrikova-vak--kg-6288b92eae816.jpeg?width=600&height=600&v=1777589953",
+      "product_id": "tmarket-наденица-леки-лионска-вак-400гр-400g",
+      "weight_grams": 400,
+      "weight_raw": "400гр",
+      "name": "Наденица ЛЕКИ лионска вак. 400гр",
+      "image": "https://tmarketonline.bg/cdn/img/products/39511/nadenica-leki-lionska-400gr-image_5ea2cdc4e9dce.png?width=600&height=600&v=1777589876",
       "category": "protein",
       "emoji": "🍗",
       "health_score": 3,
@@ -58533,43 +58316,157 @@ const OFFERS_DATA = {
       "is_good_fat": false,
       "is_bulk_worthy": false,
       "is_long_lasting": false,
-      "avg_price": 6.97,
+      "avg_price": 6.82,
       "lowest_price": 5.85,
-      "lowest_price_date": "2026-11-10",
+      "lowest_price_date": "2026-11-17",
       "price_history": [
         [
-          "2026-05-16",
-          6.55,
-          8.0,
-          18
+          "2026-10-22",
+          6.24,
+          7.9,
+          21
         ],
         [
-          "2026-10-22",
-          8.31,
+          "2026-11-09",
+          7.9,
           null,
           null
         ],
         [
           "2026-11-10",
-          5.85,
-          8.31,
-          30
+          6.32,
+          7.9,
+          20
         ],
         [
-          "2026-12-07",
-          8.31,
+          "2026-11-17",
+          5.85,
+          7.9,
+          26
+        ],
+        [
+          "2026-11-24",
+          7.9,
+          null,
+          null
+        ],
+        [
+          "2026-11-30",
+          5.93,
+          7.9,
+          25
+        ],
+        [
+          "2026-12-01",
+          7.9,
+          null,
+          null
+        ],
+        [
+          "2026-12-15",
+          5.85,
+          7.9,
+          26
+        ]
+      ],
+      "price_seen_count": 9,
+      "price_signal": "buy"
+    },
+    {
+      "store": "T-Market",
+      "address": null,
+      "new_price": 5.98,
+      "new_price_eur": 3.06,
+      "old_price": null,
+      "old_price_eur": null,
+      "discount_pct": null,
+      "valid_from": null,
+      "valid_until": null,
+      "price_per_kg": 18.69,
+      "price_per_kg_eur": 9.56,
+      "source_type": "assortment",
+      "available_stores": [
+        "T-Market"
+      ],
+      "store_prices": [
+        {
+          "store": "T-Market",
+          "price": 5.98,
+          "price_eur": 3.06,
+          "old_price": null,
+          "old_price_eur": null,
+          "discount_pct": null,
+          "source_type": "assortment"
+        }
+      ],
+      "best_price_store": "T-Market",
+      "best_price": 5.98,
+      "comparison_count": 1,
+      "product_id": "tmarket-кренвирш-ken-320гр-320g",
+      "weight_grams": 320,
+      "weight_raw": "320гр",
+      "name": "Кренвирш KEN 320гр",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/9427_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "protein",
+      "emoji": "🍗",
+      "health_score": 3,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "avg_price": 5.44,
+      "lowest_price": 4.5,
+      "lowest_price_date": "2026-11-30",
+      "price_history": [
+        [
+          "2026-05-16",
+          5.98,
+          null,
+          null
+        ],
+        [
+          "2026-11-09",
+          4.79,
+          5.98,
+          20
+        ],
+        [
+          "2026-11-10",
+          5.98,
+          null,
+          null
+        ],
+        [
+          "2026-11-30",
+          4.5,
+          5.98,
+          25
+        ],
+        [
+          "2026-12-01",
+          5.98,
           null,
           null
         ],
         [
           "2026-12-08",
-          5.85,
-          8.31,
-          30
+          4.87,
+          5.98,
+          19
+        ],
+        [
+          "2026-12-15",
+          5.98,
+          null,
+          null
         ]
       ],
-      "price_seen_count": 5,
-      "price_signal": "buy"
+      "price_seen_count": 7,
+      "price_signal": "wait"
     },
     {
       "store": "Kaufland",
@@ -58790,174 +58687,6 @@ const OFFERS_DATA = {
       ],
       "price_seen_count": 1,
       "price_signal": "buy"
-    },
-    {
-      "store": "T-Market",
-      "address": null,
-      "new_price": 6.75,
-      "new_price_eur": 3.45,
-      "old_price": 9.0,
-      "old_price_eur": 4.6,
-      "discount_pct": 25,
-      "valid_from": "2026-12-08",
-      "valid_until": "2026-12-14",
-      "price_per_kg": 22.5,
-      "price_per_kg_eur": 11.5,
-      "source_type": "promo",
-      "available_stores": [
-        "T-Market"
-      ],
-      "store_prices": [
-        {
-          "store": "T-Market",
-          "price": 6.75,
-          "price_eur": 3.45,
-          "old_price": 9.0,
-          "old_price_eur": 4.6,
-          "discount_pct": 25,
-          "source_type": "promo"
-        }
-      ],
-      "best_price_store": "T-Market",
-      "best_price": 6.75,
-      "comparison_count": 1,
-      "product_id": "tmarket-шунка-тандем-300гр-300g",
-      "weight_grams": 300,
-      "weight_raw": "300гр",
-      "name": "Шунка ТАНДЕМ 300гр",
-      "image": "https://kaufland.media.schwarz/is/image/schwarz/3800837412512_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
-      "category": "protein",
-      "emoji": "🍗",
-      "health_score": 3,
-      "is_food": true,
-      "is_junk": false,
-      "is_healthy": false,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "avg_price": 7.65,
-      "lowest_price": 6.75,
-      "lowest_price_date": "2026-05-16",
-      "price_history": [
-        [
-          "2026-05-16",
-          6.75,
-          9.0,
-          25
-        ],
-        [
-          "2026-10-22",
-          9.0,
-          null,
-          null
-        ],
-        [
-          "2026-11-30",
-          6.75,
-          9.0,
-          25
-        ],
-        [
-          "2026-12-01",
-          9.0,
-          null,
-          null
-        ],
-        [
-          "2026-12-08",
-          6.75,
-          9.0,
-          25
-        ]
-      ],
-      "price_seen_count": 5,
-      "price_signal": "buy"
-    },
-    {
-      "store": "T-Market",
-      "address": null,
-      "new_price": 6.75,
-      "new_price_eur": 3.45,
-      "old_price": 9.0,
-      "old_price_eur": 4.6,
-      "discount_pct": 25,
-      "valid_from": "2026-12-08",
-      "valid_until": "2026-12-14",
-      "price_per_kg": 21.09,
-      "price_per_kg_eur": 10.78,
-      "source_type": "promo",
-      "available_stores": [
-        "T-Market"
-      ],
-      "store_prices": [
-        {
-          "store": "T-Market",
-          "price": 6.75,
-          "price_eur": 3.45,
-          "old_price": 9.0,
-          "old_price_eur": 4.6,
-          "discount_pct": 25,
-          "source_type": "promo"
-        }
-      ],
-      "best_price_store": "T-Market",
-      "best_price": 6.75,
-      "comparison_count": 1,
-      "product_id": "tmarket-кренвирши-тандем-стара-планина-320г-320g",
-      "weight_grams": 320,
-      "weight_raw": "320г",
-      "name": "Кренвирши ТАНДЕМ Стара планина, 320г",
-      "image": "https://tmarketonline.bg/cdn/img/products/39694/krenvirsi-tandem-stara-planina-320-g-69c0f267e9ec5.jpeg?width=1920&height=1920&v=1777590033",
-      "category": "protein",
-      "emoji": "🍗",
-      "health_score": 3,
-      "is_food": true,
-      "is_junk": false,
-      "is_healthy": false,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "avg_price": 7.47,
-      "lowest_price": 5.85,
-      "lowest_price_date": "2026-11-10",
-      "price_history": [
-        [
-          "2026-05-16",
-          6.75,
-          9.0,
-          25
-        ],
-        [
-          "2026-10-22",
-          9.0,
-          null,
-          null
-        ],
-        [
-          "2026-11-10",
-          5.85,
-          9.0,
-          35
-        ],
-        [
-          "2026-12-07",
-          9.0,
-          null,
-          null
-        ],
-        [
-          "2026-12-08",
-          6.75,
-          9.0,
-          25
-        ]
-      ],
-      "price_seen_count": 5,
-      "price_signal": "good"
     },
     {
       "store": "T-Market",
@@ -59336,6 +59065,102 @@ const OFFERS_DATA = {
       "price_signal": "buy"
     },
     {
+      "store": "T-Market",
+      "address": null,
+      "new_price": 7.02,
+      "new_price_eur": 3.59,
+      "old_price": 9.99,
+      "old_price_eur": 5.11,
+      "discount_pct": 30,
+      "valid_from": "2026-12-15",
+      "valid_until": "2026-12-21",
+      "price_per_kg": 10.32,
+      "price_per_kg_eur": 5.28,
+      "source_type": "promo",
+      "available_stores": [
+        "T-Market"
+      ],
+      "store_prices": [
+        {
+          "store": "T-Market",
+          "price": 7.02,
+          "price_eur": 3.59,
+          "old_price": 9.99,
+          "old_price_eur": 5.11,
+          "discount_pct": 30,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "T-Market",
+      "best_price": 7.02,
+      "comparison_count": 1,
+      "product_id": "tmarket-кренвирш-ken-680гр-680g",
+      "weight_grams": 680,
+      "weight_raw": "680гр",
+      "name": "Кренвирш KEN 680гр",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/9427_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "protein",
+      "emoji": "🍗",
+      "health_score": 3,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "avg_price": 8.5,
+      "lowest_price": 7.02,
+      "lowest_price_date": "2026-05-16",
+      "price_history": [
+        [
+          "2026-05-16",
+          7.02,
+          9.99,
+          30
+        ],
+        [
+          "2026-10-22",
+          9.99,
+          null,
+          null
+        ],
+        [
+          "2026-11-09",
+          8.0,
+          9.99,
+          20
+        ],
+        [
+          "2026-11-10",
+          9.99,
+          null,
+          null
+        ],
+        [
+          "2026-11-30",
+          7.49,
+          9.99,
+          25
+        ],
+        [
+          "2026-12-01",
+          9.99,
+          null,
+          null
+        ],
+        [
+          "2026-12-15",
+          7.02,
+          9.99,
+          30
+        ]
+      ],
+      "price_seen_count": 7,
+      "price_signal": "buy"
+    },
+    {
       "store": "Kaufland",
       "address": null,
       "new_price": 7.45,
@@ -59596,117 +59421,15 @@ const OFFERS_DATA = {
     {
       "store": "T-Market",
       "address": null,
-      "new_price": 7.8,
-      "new_price_eur": 3.99,
-      "old_price": 9.76,
-      "old_price_eur": 4.99,
-      "discount_pct": 20,
-      "valid_from": "2026-12-08",
-      "valid_until": "2026-12-14",
-      "price_per_kg": 30.0,
-      "price_per_kg_eur": 15.34,
-      "source_type": "promo",
-      "available_stores": [
-        "T-Market"
-      ],
-      "store_prices": [
-        {
-          "store": "T-Market",
-          "price": 7.8,
-          "price_eur": 3.99,
-          "old_price": 9.76,
-          "old_price_eur": 4.99,
-          "discount_pct": 20,
-          "source_type": "promo"
-        }
-      ],
-      "best_price_store": "T-Market",
-      "best_price": 7.8,
-      "comparison_count": 1,
-      "product_id": "tmarket-салам-маджаров-бургас-260гр-260g",
-      "weight_grams": 260,
-      "weight_raw": "260гр",
-      "name": "Салам МАДЖАРОВ Бургас, 260гр",
-      "image": "https://kaufland.media.schwarz/is/image/schwarz/236_3800203651187_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
-      "category": "protein",
-      "emoji": "🍗",
-      "health_score": 3,
-      "is_food": true,
-      "is_junk": false,
-      "is_healthy": false,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "avg_price": 8.78,
-      "lowest_price": 7.31,
-      "lowest_price_date": "2026-11-30",
-      "price_history": [
-        [
-          "2026-05-16",
-          9.76,
-          null,
-          null
-        ],
-        [
-          "2026-11-09",
-          7.8,
-          9.76,
-          20
-        ],
-        [
-          "2026-11-10",
-          9.76,
-          null,
-          null
-        ],
-        [
-          "2026-11-17",
-          8.29,
-          9.76,
-          15
-        ],
-        [
-          "2026-11-24",
-          9.76,
-          null,
-          null
-        ],
-        [
-          "2026-11-30",
-          7.31,
-          9.76,
-          25
-        ],
-        [
-          "2026-12-01",
-          9.76,
-          null,
-          null
-        ],
-        [
-          "2026-12-08",
-          7.8,
-          9.76,
-          20
-        ]
-      ],
-      "price_seen_count": 8,
-      "price_signal": "good"
-    },
-    {
-      "store": "T-Market",
-      "address": null,
-      "new_price": 7.9,
-      "new_price_eur": 4.04,
+      "new_price": 8.31,
+      "new_price_eur": 4.25,
       "old_price": null,
       "old_price_eur": null,
       "discount_pct": null,
       "valid_from": null,
       "valid_until": null,
-      "price_per_kg": 19.75,
-      "price_per_kg_eur": 10.1,
+      "price_per_kg": 8.31,
+      "price_per_kg_eur": 4.25,
       "source_type": "assortment",
       "available_stores": [
         "T-Market"
@@ -59714,8 +59437,8 @@ const OFFERS_DATA = {
       "store_prices": [
         {
           "store": "T-Market",
-          "price": 7.9,
-          "price_eur": 4.04,
+          "price": 8.31,
+          "price_eur": 4.25,
           "old_price": null,
           "old_price_eur": null,
           "discount_pct": null,
@@ -59723,13 +59446,11 @@ const OFFERS_DATA = {
         }
       ],
       "best_price_store": "T-Market",
-      "best_price": 7.9,
+      "best_price": 8.31,
       "comparison_count": 1,
-      "product_id": "tmarket-наденица-леки-лионска-вак-400гр-400g",
-      "weight_grams": 400,
-      "weight_raw": "400гр",
-      "name": "Наденица ЛЕКИ лионска вак. 400гр",
-      "image": "https://tmarketonline.bg/cdn/img/products/39511/nadenica-leki-lionska-400gr-image_5ea2cdc4e9dce.png?width=600&height=600&v=1777589876",
+      "product_id": "tmarket-наденица-елит-мес-чубрикова-вак-кг-2",
+      "name": "*Наденица ЕЛИТ МЕС Чубрикова вак., кг",
+      "image": "https://tmarketonline.bg/cdn/img/products/48529/nadenica-elit-mes-cubrikova-vak--kg-6288b92eae816.jpeg?width=600&height=600&v=1777589953",
       "category": "protein",
       "emoji": "🍗",
       "health_score": 3,
@@ -59741,60 +59462,48 @@ const OFFERS_DATA = {
       "is_good_fat": false,
       "is_bulk_worthy": false,
       "is_long_lasting": false,
-      "avg_price": 6.94,
+      "avg_price": 7.2,
       "lowest_price": 5.85,
-      "lowest_price_date": "2026-11-17",
+      "lowest_price_date": "2026-11-10",
       "price_history": [
         [
           "2026-05-16",
-          7.49,
-          null,
-          null
+          6.55,
+          8.0,
+          18
         ],
         [
           "2026-10-22",
-          6.24,
-          7.9,
-          21
-        ],
-        [
-          "2026-11-09",
-          7.9,
+          8.31,
           null,
           null
         ],
         [
           "2026-11-10",
-          6.32,
-          7.9,
-          20
-        ],
-        [
-          "2026-11-17",
           5.85,
-          7.9,
-          26
+          8.31,
+          30
         ],
         [
-          "2026-11-24",
-          7.9,
+          "2026-12-07",
+          8.31,
           null,
           null
         ],
         [
-          "2026-11-30",
-          5.93,
-          7.9,
-          25
+          "2026-12-08",
+          5.85,
+          8.31,
+          30
         ],
         [
-          "2026-12-01",
-          7.9,
+          "2026-12-15",
+          8.31,
           null,
           null
         ]
       ],
-      "price_seen_count": 8,
+      "price_seen_count": 6,
       "price_signal": "wait"
     },
     {
@@ -60294,6 +60003,96 @@ const OFFERS_DATA = {
       "price_signal": "wait"
     },
     {
+      "store": "T-Market",
+      "address": null,
+      "new_price": 9.0,
+      "new_price_eur": 4.6,
+      "old_price": null,
+      "old_price_eur": null,
+      "discount_pct": null,
+      "valid_from": null,
+      "valid_until": null,
+      "price_per_kg": 28.12,
+      "price_per_kg_eur": 14.38,
+      "source_type": "assortment",
+      "available_stores": [
+        "T-Market"
+      ],
+      "store_prices": [
+        {
+          "store": "T-Market",
+          "price": 9.0,
+          "price_eur": 4.6,
+          "old_price": null,
+          "old_price_eur": null,
+          "discount_pct": null,
+          "source_type": "assortment"
+        }
+      ],
+      "best_price_store": "T-Market",
+      "best_price": 9.0,
+      "comparison_count": 1,
+      "product_id": "tmarket-кренвирши-тандем-стара-планина-320г-320g",
+      "weight_grams": 320,
+      "weight_raw": "320г",
+      "name": "Кренвирши ТАНДЕМ Стара планина, 320г",
+      "image": "https://tmarketonline.bg/cdn/img/products/39694/krenvirsi-tandem-stara-planina-320-g-69c0f267e9ec5.jpeg?width=1920&height=1920&v=1777590033",
+      "category": "protein",
+      "emoji": "🍗",
+      "health_score": 3,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "avg_price": 7.73,
+      "lowest_price": 5.85,
+      "lowest_price_date": "2026-11-10",
+      "price_history": [
+        [
+          "2026-05-16",
+          6.75,
+          9.0,
+          25
+        ],
+        [
+          "2026-10-22",
+          9.0,
+          null,
+          null
+        ],
+        [
+          "2026-11-10",
+          5.85,
+          9.0,
+          35
+        ],
+        [
+          "2026-12-07",
+          9.0,
+          null,
+          null
+        ],
+        [
+          "2026-12-08",
+          6.75,
+          9.0,
+          25
+        ],
+        [
+          "2026-12-15",
+          9.0,
+          null,
+          null
+        ]
+      ],
+      "price_seen_count": 6,
+      "price_signal": "wait"
+    },
+    {
       "store": "Kaufland",
       "address": null,
       "new_price": 9.19,
@@ -60532,15 +60331,15 @@ const OFFERS_DATA = {
     {
       "store": "T-Market",
       "address": null,
-      "new_price": 9.99,
-      "new_price_eur": 5.11,
+      "new_price": 9.76,
+      "new_price_eur": 4.99,
       "old_price": null,
       "old_price_eur": null,
       "discount_pct": null,
       "valid_from": null,
       "valid_until": null,
-      "price_per_kg": 14.69,
-      "price_per_kg_eur": 7.51,
+      "price_per_kg": 37.54,
+      "price_per_kg_eur": 19.19,
       "source_type": "assortment",
       "available_stores": [
         "T-Market"
@@ -60548,8 +60347,8 @@ const OFFERS_DATA = {
       "store_prices": [
         {
           "store": "T-Market",
-          "price": 9.99,
-          "price_eur": 5.11,
+          "price": 9.76,
+          "price_eur": 4.99,
           "old_price": null,
           "old_price_eur": null,
           "discount_pct": null,
@@ -60557,13 +60356,13 @@ const OFFERS_DATA = {
         }
       ],
       "best_price_store": "T-Market",
-      "best_price": 9.99,
+      "best_price": 9.76,
       "comparison_count": 1,
-      "product_id": "tmarket-кренвирш-ken-680гр-680g",
-      "weight_grams": 680,
-      "weight_raw": "680гр",
-      "name": "Кренвирш KEN 680гр",
-      "image": "https://kaufland.media.schwarz/is/image/schwarz/9427_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "product_id": "tmarket-салам-маджаров-бургас-260гр-260g",
+      "weight_grams": 260,
+      "weight_raw": "260гр",
+      "name": "Салам МАДЖАРОВ Бургас, 260гр",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/236_3800203651187_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "category": "protein",
       "emoji": "🍗",
       "health_score": 3,
@@ -60575,49 +60374,155 @@ const OFFERS_DATA = {
       "is_good_fat": false,
       "is_bulk_worthy": false,
       "is_long_lasting": false,
-      "avg_price": 8.75,
-      "lowest_price": 7.02,
-      "lowest_price_date": "2026-05-16",
+      "avg_price": 8.89,
+      "lowest_price": 7.31,
+      "lowest_price_date": "2026-11-30",
       "price_history": [
         [
-          "2026-05-16",
-          7.02,
-          9.99,
-          30
-        ],
-        [
-          "2026-10-22",
-          9.99,
-          null,
-          null
-        ],
-        [
           "2026-11-09",
-          8.0,
-          9.99,
+          7.8,
+          9.76,
           20
         ],
         [
           "2026-11-10",
-          9.99,
+          9.76,
+          null,
+          null
+        ],
+        [
+          "2026-11-17",
+          8.29,
+          9.76,
+          15
+        ],
+        [
+          "2026-11-24",
+          9.76,
           null,
           null
         ],
         [
           "2026-11-30",
-          7.49,
-          9.99,
+          7.31,
+          9.76,
           25
         ],
         [
           "2026-12-01",
-          9.99,
+          9.76,
+          null,
+          null
+        ],
+        [
+          "2026-12-08",
+          7.8,
+          9.76,
+          20
+        ],
+        [
+          "2026-12-15",
+          9.76,
           null,
           null
         ]
       ],
-      "price_seen_count": 6,
+      "price_seen_count": 9,
       "price_signal": "wait"
+    },
+    {
+      "store": "T-Market",
+      "address": null,
+      "new_price": 10.15,
+      "new_price_eur": 5.19,
+      "old_price": 14.39,
+      "old_price_eur": 7.36,
+      "discount_pct": 29,
+      "valid_from": "2026-12-15",
+      "valid_until": "2026-12-21",
+      "price_per_kg": 10.15,
+      "price_per_kg_eur": 5.19,
+      "source_type": "promo",
+      "available_stores": [
+        "T-Market"
+      ],
+      "store_prices": [
+        {
+          "store": "T-Market",
+          "price": 10.15,
+          "price_eur": 5.19,
+          "old_price": 14.39,
+          "old_price_eur": 7.36,
+          "discount_pct": 29,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "T-Market",
+      "best_price": 10.15,
+      "comparison_count": 1,
+      "product_id": "tmarket-кренвирши-ken-нас-кг",
+      "name": "Кренвирши KEN нас.кг",
+      "image": "https://tmarketonline.bg/cdn/img/products/46648/krenvirsi-ken-641ad40e15b50.jpeg?width=600&height=600&v=1777589972",
+      "category": "protein",
+      "emoji": "🍗",
+      "health_score": 3,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "avg_price": 12.25,
+      "lowest_price": 10.15,
+      "lowest_price_date": "2026-05-16",
+      "price_history": [
+        [
+          "2026-05-16",
+          10.15,
+          14.39,
+          29
+        ],
+        [
+          "2026-10-22",
+          14.39,
+          null,
+          null
+        ],
+        [
+          "2026-11-09",
+          11.5,
+          14.39,
+          20
+        ],
+        [
+          "2026-11-10",
+          14.39,
+          null,
+          null
+        ],
+        [
+          "2026-11-30",
+          10.8,
+          14.39,
+          25
+        ],
+        [
+          "2026-12-01",
+          14.39,
+          null,
+          null
+        ],
+        [
+          "2026-12-15",
+          10.15,
+          14.39,
+          29
+        ]
+      ],
+      "price_seen_count": 7,
+      "price_signal": "buy"
     },
     {
       "store": "T-Market",
@@ -60856,100 +60761,6 @@ const OFFERS_DATA = {
     {
       "store": "T-Market",
       "address": null,
-      "new_price": 11.52,
-      "new_price_eur": 5.89,
-      "old_price": 17.0,
-      "old_price_eur": 8.69,
-      "discount_pct": 32,
-      "valid_from": "2026-12-08",
-      "valid_until": "2026-12-14",
-      "price_per_kg": 11.52,
-      "price_per_kg_eur": 5.89,
-      "source_type": "promo",
-      "available_stores": [
-        "T-Market"
-      ],
-      "store_prices": [
-        {
-          "store": "T-Market",
-          "price": 11.52,
-          "price_eur": 5.89,
-          "old_price": 17.0,
-          "old_price_eur": 8.69,
-          "discount_pct": 32,
-          "source_type": "promo"
-        }
-      ],
-      "best_price_store": "T-Market",
-      "best_price": 11.52,
-      "comparison_count": 1,
-      "product_id": "tmarket-кренвирши-деликатес-житница-нас-вак-кг",
-      "name": "Кренвирши ДЕЛИКАТЕС ЖИТНИЦА нас.вак.кг",
-      "image": "https://tmarketonline.bg/cdn/img/products/48620/krenvirsi-delikates-zitnica-nas-kg-62ac47a012c4e.png?width=1920&height=1920&v=1777589954",
-      "category": "protein",
-      "emoji": "🍗",
-      "health_score": 3,
-      "is_food": true,
-      "is_junk": false,
-      "is_healthy": false,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "avg_price": 14.25,
-      "lowest_price": 11.52,
-      "lowest_price_date": "2026-12-08",
-      "price_history": [
-        [
-          "2026-05-16",
-          17.0,
-          null,
-          null
-        ],
-        [
-          "2026-11-17",
-          11.72,
-          17.0,
-          31
-        ],
-        [
-          "2026-11-24",
-          17.0,
-          null,
-          null
-        ],
-        [
-          "2026-11-30",
-          12.75,
-          17.0,
-          25
-        ],
-        [
-          "2026-12-01",
-          17.0,
-          null,
-          null
-        ],
-        [
-          "2026-12-07",
-          12.73,
-          17.0,
-          25
-        ],
-        [
-          "2026-12-08",
-          11.52,
-          17.0,
-          32
-        ]
-      ],
-      "price_seen_count": 7,
-      "price_signal": "buy"
-    },
-    {
-      "store": "T-Market",
-      "address": null,
       "new_price": 11.56,
       "new_price_eur": 5.91,
       "old_price": null,
@@ -61040,113 +60851,11 @@ const OFFERS_DATA = {
       "address": null,
       "new_price": 11.72,
       "new_price_eur": 5.99,
-      "old_price": 16.0,
-      "old_price_eur": 8.18,
-      "discount_pct": 27,
-      "valid_from": "2026-12-08",
-      "valid_until": "2026-12-14",
-      "price_per_kg": 16.74,
-      "price_per_kg_eur": 8.56,
-      "source_type": "promo",
-      "available_stores": [
-        "T-Market"
-      ],
-      "store_prices": [
-        {
-          "store": "T-Market",
-          "price": 11.72,
-          "price_eur": 5.99,
-          "old_price": 16.0,
-          "old_price_eur": 8.18,
-          "discount_pct": 27,
-          "source_type": "promo"
-        }
-      ],
-      "best_price_store": "T-Market",
-      "best_price": 11.72,
-      "comparison_count": 1,
-      "product_id": "tmarket-салам-kostelec-highland-700гр-700g",
-      "weight_grams": 700,
-      "weight_raw": "700гр",
-      "name": "Салам KOSTELEC Highland 700гр",
-      "image": "https://tmarketonline.bg/cdn/img/products/47743/salam-kostelec-highland-700gr-image_6166844b0a377.jpeg?width=600&height=600&v=1777589947",
-      "category": "protein",
-      "emoji": "🍗",
-      "health_score": 3,
-      "is_food": true,
-      "is_junk": false,
-      "is_healthy": false,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "avg_price": 14.01,
-      "lowest_price": 11.72,
-      "lowest_price_date": "2026-12-08",
-      "price_history": [
-        [
-          "2026-04-20",
-          16.0,
-          null,
-          null
-        ],
-        [
-          "2026-05-16",
-          12.03,
-          16.0,
-          25
-        ],
-        [
-          "2026-10-22",
-          16.0,
-          null,
-          null
-        ],
-        [
-          "2026-11-09",
-          12.3,
-          16.0,
-          23
-        ],
-        [
-          "2026-11-10",
-          16.0,
-          null,
-          null
-        ],
-        [
-          "2026-11-30",
-          12.01,
-          16.0,
-          25
-        ],
-        [
-          "2026-12-01",
-          16.0,
-          null,
-          null
-        ],
-        [
-          "2026-12-08",
-          11.72,
-          16.0,
-          27
-        ]
-      ],
-      "price_seen_count": 8,
-      "price_signal": "buy"
-    },
-    {
-      "store": "T-Market",
-      "address": null,
-      "new_price": 11.72,
-      "new_price_eur": 5.99,
-      "old_price": 17.43,
-      "old_price_eur": 8.91,
-      "discount_pct": 33,
-      "valid_from": "2026-12-08",
-      "valid_until": "2026-12-14",
+      "old_price": 17.99,
+      "old_price_eur": 9.2,
+      "discount_pct": 35,
+      "valid_from": "2026-12-15",
+      "valid_until": "2026-12-21",
       "price_per_kg": 11.72,
       "price_per_kg_eur": 5.99,
       "source_type": "promo",
@@ -61158,18 +60867,18 @@ const OFFERS_DATA = {
           "store": "T-Market",
           "price": 11.72,
           "price_eur": 5.99,
-          "old_price": 17.43,
-          "old_price_eur": 8.91,
-          "discount_pct": 33,
+          "old_price": 17.99,
+          "old_price_eur": 9.2,
+          "discount_pct": 35,
           "source_type": "promo"
         }
       ],
       "best_price_store": "T-Market",
       "best_price": 11.72,
       "comparison_count": 1,
-      "product_id": "tmarket-наденица-леки-македонска-нас-кг",
-      "name": "Наденица ЛЕКИ македонска нас.кг",
-      "image": "https://tmarketonline.bg/cdn/img/products/46647/makedonska-nadenica-leki-68815aad961ff.png?width=600&height=600&v=1777590025",
+      "product_id": "tmarket-наденица-делик-житница-макед-нас-вак-кг",
+      "name": "Наденица ДЕЛИК. ЖИТНИЦА Макед.нас.вак.кг",
+      "image": "https://tmarketonline.bg/cdn/img/products/48620/krenvirsi-delikates-zitnica-nas-kg-62ac47a012c4e.png?width=1920&height=1920&v=1777589954",
       "category": "protein",
       "emoji": "🍗",
       "health_score": 3,
@@ -61181,118 +60890,60 @@ const OFFERS_DATA = {
       "is_good_fat": false,
       "is_bulk_worthy": false,
       "is_long_lasting": false,
-      "avg_price": 14.91,
+      "avg_price": 15.11,
       "lowest_price": 11.72,
-      "lowest_price_date": "2026-11-09",
+      "lowest_price_date": "2026-12-15",
       "price_history": [
         [
-          "2026-05-16",
-          16.59,
-          null,
-          null
-        ],
-        [
           "2026-10-22",
-          17.43,
+          17.99,
           null,
           null
-        ],
-        [
-          "2026-11-09",
-          11.72,
-          17.43,
-          33
         ],
         [
           "2026-11-10",
-          13.93,
-          17.43,
-          20
+          12.3,
+          17.99,
+          32
         ],
         [
           "2026-11-17",
-          17.43,
+          17.99,
           null,
           null
         ],
         [
           "2026-11-30",
-          13.06,
-          17.43,
+          13.5,
+          17.99,
           25
         ],
         [
           "2026-12-01",
-          17.43,
+          17.99,
           null,
           null
         ],
         [
-          "2026-12-08",
-          11.72,
-          17.43,
-          33
-        ]
-      ],
-      "price_seen_count": 8,
-      "price_signal": "buy"
-    },
-    {
-      "store": "T-Market",
-      "address": null,
-      "new_price": 11.72,
-      "new_price_eur": 5.99,
-      "old_price": 17.43,
-      "old_price_eur": 8.91,
-      "discount_pct": 33,
-      "valid_from": "2026-12-08",
-      "valid_until": "2026-12-14",
-      "price_per_kg": 11.72,
-      "price_per_kg_eur": 5.99,
-      "source_type": "promo",
-      "available_stores": [
-        "T-Market"
-      ],
-      "store_prices": [
-        {
-          "store": "T-Market",
-          "price": 11.72,
-          "price_eur": 5.99,
-          "old_price": 17.43,
-          "old_price_eur": 8.91,
-          "discount_pct": 33,
-          "source_type": "promo"
-        }
-      ],
-      "best_price_store": "T-Market",
-      "best_price": 11.72,
-      "comparison_count": 1,
-      "product_id": "tmarket-наденица-леки-пак-кг-2",
-      "name": "Наденица ЛЕКИ пак.кг",
-      "image": "https://kaufland.media.schwarz/is/image/schwarz/2800810000000_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
-      "category": "protein",
-      "emoji": "🍗",
-      "health_score": 3,
-      "is_food": true,
-      "is_junk": false,
-      "is_healthy": false,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "avg_price": 11.72,
-      "lowest_price": 11.72,
-      "lowest_price_date": "2026-12-08",
-      "price_history": [
+          "2026-12-07",
+          13.5,
+          17.99,
+          25
+        ],
         [
           "2026-12-08",
+          17.99,
+          null,
+          null
+        ],
+        [
+          "2026-12-15",
           11.72,
-          17.43,
-          33
+          17.99,
+          35
         ]
       ],
-      "price_seen_count": 1,
+      "price_seen_count": 9,
       "price_signal": "buy"
     },
     {
@@ -61702,36 +61353,36 @@ const OFFERS_DATA = {
     {
       "store": "T-Market",
       "address": null,
-      "new_price": 14.39,
-      "new_price_eur": 7.36,
-      "old_price": null,
-      "old_price_eur": null,
-      "discount_pct": null,
-      "valid_from": null,
-      "valid_until": null,
-      "price_per_kg": 14.39,
-      "price_per_kg_eur": 7.36,
-      "source_type": "assortment",
+      "new_price": 14.45,
+      "new_price_eur": 7.39,
+      "old_price": 17.0,
+      "old_price_eur": 8.69,
+      "discount_pct": 15,
+      "valid_from": "2026-12-15",
+      "valid_until": "2026-12-21",
+      "price_per_kg": 14.45,
+      "price_per_kg_eur": 7.39,
+      "source_type": "promo",
       "available_stores": [
         "T-Market"
       ],
       "store_prices": [
         {
           "store": "T-Market",
-          "price": 14.39,
-          "price_eur": 7.36,
-          "old_price": null,
-          "old_price_eur": null,
-          "discount_pct": null,
-          "source_type": "assortment"
+          "price": 14.45,
+          "price_eur": 7.39,
+          "old_price": 17.0,
+          "old_price_eur": 8.69,
+          "discount_pct": 15,
+          "source_type": "promo"
         }
       ],
       "best_price_store": "T-Market",
-      "best_price": 14.39,
+      "best_price": 14.45,
       "comparison_count": 1,
-      "product_id": "tmarket-кренвирши-ken-нас-кг",
-      "name": "Кренвирши KEN нас.кг",
-      "image": "https://tmarketonline.bg/cdn/img/products/46648/krenvirsi-ken-641ad40e15b50.jpeg?width=600&height=600&v=1777589972",
+      "product_id": "tmarket-бяло-саламурено-сирене-саяна-кг",
+      "name": "Бяло саламурено сирене САЯНА, кг",
+      "image": "https://tmarketonline.bg/cdn/img/products/55453/balo-salamureno-sirene-medkovec-kg-67c62bf469ee7.jpeg?width=600&height=600&v=1777590025",
       "category": "protein",
       "emoji": "🍗",
       "health_score": 3,
@@ -61743,131 +61394,61 @@ const OFFERS_DATA = {
       "is_good_fat": false,
       "is_bulk_worthy": false,
       "is_long_lasting": false,
-      "avg_price": 12.6,
-      "lowest_price": 10.15,
-      "lowest_price_date": "2026-05-16",
+      "avg_price": 15.1,
+      "lowest_price": 12.5,
+      "lowest_price_date": "2026-11-17",
       "price_history": [
         [
           "2026-05-16",
-          10.15,
-          14.39,
-          29
-        ],
-        [
-          "2026-10-22",
-          14.39,
+          15.82,
           null,
           null
         ],
         [
           "2026-11-09",
-          11.5,
-          14.39,
-          20
-        ],
-        [
-          "2026-11-10",
-          14.39,
-          null,
-          null
-        ],
-        [
-          "2026-11-30",
-          10.8,
-          14.39,
-          25
-        ],
-        [
-          "2026-12-01",
-          14.39,
-          null,
-          null
-        ]
-      ],
-      "price_seen_count": 6,
-      "price_signal": "wait"
-    },
-    {
-      "store": "T-Market",
-      "address": null,
-      "new_price": 15.29,
-      "new_price_eur": 7.82,
-      "old_price": null,
-      "old_price_eur": null,
-      "discount_pct": null,
-      "valid_from": null,
-      "valid_until": null,
-      "price_per_kg": 15.29,
-      "price_per_kg_eur": 7.82,
-      "source_type": "assortment",
-      "available_stores": [
-        "T-Market"
-      ],
-      "store_prices": [
-        {
-          "store": "T-Market",
-          "price": 15.29,
-          "price_eur": 7.82,
-          "old_price": null,
-          "old_price_eur": null,
-          "discount_pct": null,
-          "source_type": "assortment"
-        }
-      ],
-      "best_price_store": "T-Market",
-      "best_price": 15.29,
-      "comparison_count": 1,
-      "product_id": "tmarket-бяло-саламурено-сирене-дон-чепеларе-кг",
-      "name": "Бяло саламурено сирене ДОН ЧЕПЕЛАРЕ, кг",
-      "image": "https://pazarko.bg/api/brochure-images/TMarketBrochure_бяло_саламурено_сирене_дон_чепеларе_кг.jpg",
-      "category": "protein",
-      "emoji": "🍗",
-      "health_score": 3,
-      "is_food": true,
-      "is_junk": false,
-      "is_healthy": false,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "avg_price": 14.02,
-      "lowest_price": 12.11,
-      "lowest_price_date": "2026-11-10",
-      "price_history": [
-        [
-          "2026-05-16",
-          15.29,
-          null,
-          null
-        ],
-        [
-          "2026-11-10",
-          12.11,
-          15.29,
+          13.46,
+          17.0,
           21
         ],
         [
+          "2026-11-10",
+          17.0,
+          null,
+          null
+        ],
+        [
           "2026-11-17",
-          15.29,
+          12.5,
+          17.0,
+          26
+        ],
+        [
+          "2026-11-24",
+          17.0,
           null,
           null
         ],
         [
           "2026-12-07",
-          12.11,
-          15.29,
-          21
+          13.59,
+          17.0,
+          20
         ],
         [
           "2026-12-08",
-          15.29,
+          17.0,
           null,
           null
+        ],
+        [
+          "2026-12-15",
+          14.45,
+          17.0,
+          15
         ]
       ],
-      "price_seen_count": 5,
-      "price_signal": "wait"
+      "price_seen_count": 8,
+      "price_signal": "normal"
     },
     {
       "store": "T-Market",
@@ -61938,6 +61519,108 @@ const OFFERS_DATA = {
       ],
       "price_seen_count": 3,
       "price_signal": "normal"
+    },
+    {
+      "store": "T-Market",
+      "address": null,
+      "new_price": 16.0,
+      "new_price_eur": 8.18,
+      "old_price": null,
+      "old_price_eur": null,
+      "discount_pct": null,
+      "valid_from": null,
+      "valid_until": null,
+      "price_per_kg": 22.86,
+      "price_per_kg_eur": 11.69,
+      "source_type": "assortment",
+      "available_stores": [
+        "T-Market"
+      ],
+      "store_prices": [
+        {
+          "store": "T-Market",
+          "price": 16.0,
+          "price_eur": 8.18,
+          "old_price": null,
+          "old_price_eur": null,
+          "discount_pct": null,
+          "source_type": "assortment"
+        }
+      ],
+      "best_price_store": "T-Market",
+      "best_price": 16.0,
+      "comparison_count": 1,
+      "product_id": "tmarket-салам-kostelec-highland-700гр-700g",
+      "weight_grams": 700,
+      "weight_raw": "700гр",
+      "name": "Салам KOSTELEC Highland 700гр",
+      "image": "https://tmarketonline.bg/cdn/img/products/47743/salam-kostelec-highland-700gr-image_6166844b0a377.jpeg?width=600&height=600&v=1777589947",
+      "category": "protein",
+      "emoji": "🍗",
+      "health_score": 3,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "avg_price": 14.23,
+      "lowest_price": 11.72,
+      "lowest_price_date": "2026-12-08",
+      "price_history": [
+        [
+          "2026-05-16",
+          12.03,
+          16.0,
+          25
+        ],
+        [
+          "2026-10-22",
+          16.0,
+          null,
+          null
+        ],
+        [
+          "2026-11-09",
+          12.3,
+          16.0,
+          23
+        ],
+        [
+          "2026-11-10",
+          16.0,
+          null,
+          null
+        ],
+        [
+          "2026-11-30",
+          12.01,
+          16.0,
+          25
+        ],
+        [
+          "2026-12-01",
+          16.0,
+          null,
+          null
+        ],
+        [
+          "2026-12-08",
+          11.72,
+          16.0,
+          27
+        ],
+        [
+          "2026-12-15",
+          16.0,
+          null,
+          null
+        ]
+      ],
+      "price_seen_count": 9,
+      "price_signal": "wait"
     },
     {
       "store": "T-Market",
@@ -62306,15 +61989,15 @@ const OFFERS_DATA = {
     {
       "store": "T-Market",
       "address": null,
-      "new_price": 16.19,
-      "new_price_eur": 8.28,
+      "new_price": 16.39,
+      "new_price_eur": 8.38,
       "old_price": null,
       "old_price_eur": null,
       "discount_pct": null,
       "valid_from": null,
       "valid_until": null,
-      "price_per_kg": 16.19,
-      "price_per_kg_eur": 8.28,
+      "price_per_kg": 16.39,
+      "price_per_kg_eur": 8.38,
       "source_type": "assortment",
       "available_stores": [
         "T-Market"
@@ -62322,8 +62005,8 @@ const OFFERS_DATA = {
       "store_prices": [
         {
           "store": "T-Market",
-          "price": 16.19,
-          "price_eur": 8.28,
+          "price": 16.39,
+          "price_eur": 8.38,
           "old_price": null,
           "old_price_eur": null,
           "discount_pct": null,
@@ -62331,11 +62014,11 @@ const OFFERS_DATA = {
         }
       ],
       "best_price_store": "T-Market",
-      "best_price": 16.19,
+      "best_price": 16.39,
       "comparison_count": 1,
-      "product_id": "tmarket-бяло-саламурено-сирене-булгарче-кг",
-      "name": "Бяло саламурено сирене БУЛГАРЧЕ,кг",
-      "image": "https://tmarketonline.bg/cdn/img/products/55453/balo-salamureno-sirene-medkovec-kg-67c62bf469ee7.jpeg?width=600&height=600&v=1777590025",
+      "product_id": "tmarket-бяло-саламурено-сирене-дон-чепеларе-кг",
+      "name": "Бяло саламурено сирене ДОН ЧЕПЕЛАРЕ, кг",
+      "image": "https://pazarko.bg/api/brochure-images/TMarketBrochure_бяло_саламурено_сирене_дон_чепеларе_кг.jpg",
       "category": "protein",
       "emoji": "🍗",
       "health_score": 3,
@@ -62347,54 +62030,48 @@ const OFFERS_DATA = {
       "is_good_fat": false,
       "is_bulk_worthy": false,
       "is_long_lasting": false,
-      "avg_price": 13.47,
-      "lowest_price": 10.93,
-      "lowest_price_date": "2026-05-16",
+      "avg_price": 14.41,
+      "lowest_price": 12.11,
+      "lowest_price_date": "2026-11-10",
       "price_history": [
         [
           "2026-05-16",
-          10.93,
-          16.19,
-          32
-        ],
-        [
-          "2026-11-09",
-          16.19,
+          15.29,
           null,
           null
         ],
         [
           "2026-11-10",
-          10.93,
-          16.19,
-          32
+          12.11,
+          15.29,
+          21
         ],
         [
           "2026-11-17",
-          16.19,
+          15.29,
           null,
           null
         ],
         [
-          "2026-11-24",
-          10.93,
-          16.19,
-          32
-        ],
-        [
           "2026-12-07",
-          12.95,
-          16.19,
-          20
+          12.11,
+          15.29,
+          21
         ],
         [
           "2026-12-08",
-          16.19,
+          15.29,
+          null,
+          null
+        ],
+        [
+          "2026-12-15",
+          16.39,
           null,
           null
         ]
       ],
-      "price_seen_count": 7,
+      "price_seen_count": 6,
       "price_signal": "wait"
     },
     {
@@ -62585,102 +62262,8 @@ const OFFERS_DATA = {
       "best_price_store": "T-Market",
       "best_price": 17.0,
       "comparison_count": 1,
-      "product_id": "tmarket-бяло-саламурено-сирене-саяна-кг",
-      "name": "Бяло саламурено сирене САЯНА, кг",
-      "image": "https://tmarketonline.bg/cdn/img/products/55453/balo-salamureno-sirene-medkovec-kg-67c62bf469ee7.jpeg?width=600&height=600&v=1777590025",
-      "category": "protein",
-      "emoji": "🍗",
-      "health_score": 3,
-      "is_food": true,
-      "is_junk": false,
-      "is_healthy": false,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "avg_price": 15.2,
-      "lowest_price": 12.5,
-      "lowest_price_date": "2026-11-17",
-      "price_history": [
-        [
-          "2026-05-16",
-          15.82,
-          null,
-          null
-        ],
-        [
-          "2026-11-09",
-          13.46,
-          17.0,
-          21
-        ],
-        [
-          "2026-11-10",
-          17.0,
-          null,
-          null
-        ],
-        [
-          "2026-11-17",
-          12.5,
-          17.0,
-          26
-        ],
-        [
-          "2026-11-24",
-          17.0,
-          null,
-          null
-        ],
-        [
-          "2026-12-07",
-          13.59,
-          17.0,
-          20
-        ],
-        [
-          "2026-12-08",
-          17.0,
-          null,
-          null
-        ]
-      ],
-      "price_seen_count": 7,
-      "price_signal": "wait"
-    },
-    {
-      "store": "T-Market",
-      "address": null,
-      "new_price": 17.99,
-      "new_price_eur": 9.2,
-      "old_price": null,
-      "old_price_eur": null,
-      "discount_pct": null,
-      "valid_from": null,
-      "valid_until": null,
-      "price_per_kg": 17.99,
-      "price_per_kg_eur": 9.2,
-      "source_type": "assortment",
-      "available_stores": [
-        "T-Market"
-      ],
-      "store_prices": [
-        {
-          "store": "T-Market",
-          "price": 17.99,
-          "price_eur": 9.2,
-          "old_price": null,
-          "old_price_eur": null,
-          "discount_pct": null,
-          "source_type": "assortment"
-        }
-      ],
-      "best_price_store": "T-Market",
-      "best_price": 17.99,
-      "comparison_count": 1,
-      "product_id": "tmarket-наденица-делик-житница-макед-нас-вак-кг",
-      "name": "Наденица ДЕЛИК. ЖИТНИЦА Макед.нас.вак.кг",
+      "product_id": "tmarket-кренвирши-деликатес-житница-нас-вак-кг",
+      "name": "Кренвирши ДЕЛИКАТЕС ЖИТНИЦА нас.вак.кг",
       "image": "https://tmarketonline.bg/cdn/img/products/48620/krenvirsi-delikates-zitnica-nas-kg-62ac47a012c4e.png?width=1920&height=1920&v=1777589954",
       "category": "protein",
       "emoji": "🍗",
@@ -62693,55 +62276,413 @@ const OFFERS_DATA = {
       "is_good_fat": false,
       "is_bulk_worthy": false,
       "is_long_lasting": false,
-      "avg_price": 15.53,
-      "lowest_price": 12.3,
-      "lowest_price_date": "2026-11-10",
+      "avg_price": 14.59,
+      "lowest_price": 11.52,
+      "lowest_price_date": "2026-12-08",
       "price_history": [
         [
           "2026-05-16",
-          13.01,
-          17.99,
-          28
-        ],
-        [
-          "2026-10-22",
-          17.99,
+          17.0,
           null,
           null
         ],
         [
-          "2026-11-10",
-          12.3,
-          17.99,
-          32
+          "2026-11-17",
+          11.72,
+          17.0,
+          31
         ],
         [
-          "2026-11-17",
-          17.99,
+          "2026-11-24",
+          17.0,
           null,
           null
         ],
         [
           "2026-11-30",
-          13.5,
-          17.99,
+          12.75,
+          17.0,
           25
         ],
         [
           "2026-12-01",
-          17.99,
+          17.0,
           null,
           null
         ],
         [
           "2026-12-07",
-          13.5,
-          17.99,
+          12.73,
+          17.0,
           25
         ],
         [
           "2026-12-08",
-          17.99,
+          11.52,
+          17.0,
+          32
+        ],
+        [
+          "2026-12-15",
+          17.0,
+          null,
+          null
+        ]
+      ],
+      "price_seen_count": 8,
+      "price_signal": "wait"
+    },
+    {
+      "store": "T-Market",
+      "address": null,
+      "new_price": 17.43,
+      "new_price_eur": 8.91,
+      "old_price": null,
+      "old_price_eur": null,
+      "discount_pct": null,
+      "valid_from": null,
+      "valid_until": null,
+      "price_per_kg": 17.43,
+      "price_per_kg_eur": 8.91,
+      "source_type": "assortment",
+      "available_stores": [
+        "T-Market"
+      ],
+      "store_prices": [
+        {
+          "store": "T-Market",
+          "price": 17.43,
+          "price_eur": 8.91,
+          "old_price": null,
+          "old_price_eur": null,
+          "discount_pct": null,
+          "source_type": "assortment"
+        }
+      ],
+      "best_price_store": "T-Market",
+      "best_price": 17.43,
+      "comparison_count": 1,
+      "product_id": "tmarket-наденица-леки-македонска-нас-кг",
+      "name": "Наденица ЛЕКИ македонска нас.кг",
+      "image": "https://tmarketonline.bg/cdn/img/products/46647/makedonska-nadenica-leki-68815aad961ff.png?width=600&height=600&v=1777590025",
+      "category": "protein",
+      "emoji": "🍗",
+      "health_score": 3,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "avg_price": 15.19,
+      "lowest_price": 11.72,
+      "lowest_price_date": "2026-11-09",
+      "price_history": [
+        [
+          "2026-10-22",
+          17.43,
+          null,
+          null
+        ],
+        [
+          "2026-11-09",
+          11.72,
+          17.43,
+          33
+        ],
+        [
+          "2026-11-10",
+          13.93,
+          17.43,
+          20
+        ],
+        [
+          "2026-11-17",
+          17.43,
+          null,
+          null
+        ],
+        [
+          "2026-11-30",
+          13.06,
+          17.43,
+          25
+        ],
+        [
+          "2026-12-01",
+          17.43,
+          null,
+          null
+        ],
+        [
+          "2026-12-08",
+          11.72,
+          17.43,
+          33
+        ],
+        [
+          "2026-12-15",
+          17.43,
+          null,
+          null
+        ]
+      ],
+      "price_seen_count": 9,
+      "price_signal": "wait"
+    },
+    {
+      "store": "T-Market",
+      "address": null,
+      "new_price": 17.43,
+      "new_price_eur": 8.91,
+      "old_price": null,
+      "old_price_eur": null,
+      "discount_pct": null,
+      "valid_from": null,
+      "valid_until": null,
+      "price_per_kg": 17.43,
+      "price_per_kg_eur": 8.91,
+      "source_type": "assortment",
+      "available_stores": [
+        "T-Market"
+      ],
+      "store_prices": [
+        {
+          "store": "T-Market",
+          "price": 17.43,
+          "price_eur": 8.91,
+          "old_price": null,
+          "old_price_eur": null,
+          "discount_pct": null,
+          "source_type": "assortment"
+        }
+      ],
+      "best_price_store": "T-Market",
+      "best_price": 17.43,
+      "comparison_count": 1,
+      "product_id": "tmarket-наденица-леки-пак-кг-2",
+      "name": "Наденица ЛЕКИ пак.кг",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/2800810000000_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "protein",
+      "emoji": "🍗",
+      "health_score": 3,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "avg_price": 14.57,
+      "lowest_price": 11.72,
+      "lowest_price_date": "2026-12-08",
+      "price_history": [
+        [
+          "2026-12-08",
+          11.72,
+          17.43,
+          33
+        ],
+        [
+          "2026-12-15",
+          17.43,
+          null,
+          null
+        ]
+      ],
+      "price_seen_count": 2,
+      "price_signal": "wait"
+    },
+    {
+      "store": "T-Market",
+      "address": null,
+      "new_price": 17.49,
+      "new_price_eur": 8.94,
+      "old_price": 20.58,
+      "old_price_eur": 10.52,
+      "discount_pct": 15,
+      "valid_from": "2026-12-15",
+      "valid_until": "2026-12-21",
+      "price_per_kg": 17.49,
+      "price_per_kg_eur": 8.94,
+      "source_type": "promo",
+      "available_stores": [
+        "T-Market"
+      ],
+      "store_prices": [
+        {
+          "store": "T-Market",
+          "price": 17.49,
+          "price_eur": 8.94,
+          "old_price": 20.58,
+          "old_price_eur": 10.52,
+          "discount_pct": 15,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "T-Market",
+      "best_price": 17.49,
+      "comparison_count": 1,
+      "product_id": "tmarket-бяло-саламурено-сирене-саяна-домашно-кг",
+      "name": "Бяло саламурено сирене САЯНА, домашно,кг",
+      "image": "https://tmarketonline.bg/cdn/img/products/55453/balo-salamureno-sirene-medkovec-kg-67c62bf469ee7.jpeg?width=600&height=600&v=1777590025",
+      "category": "protein",
+      "emoji": "🍗",
+      "health_score": 3,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "avg_price": 18.97,
+      "lowest_price": 16.47,
+      "lowest_price_date": "2026-12-07",
+      "price_history": [
+        [
+          "2026-05-16",
+          19.62,
+          null,
+          null
+        ],
+        [
+          "2026-10-22",
+          20.58,
+          null,
+          null
+        ],
+        [
+          "2026-11-09",
+          17.49,
+          20.58,
+          15
+        ],
+        [
+          "2026-11-10",
+          20.58,
+          null,
+          null
+        ],
+        [
+          "2026-12-07",
+          16.47,
+          20.58,
+          20
+        ],
+        [
+          "2026-12-08",
+          20.58,
+          null,
+          null
+        ],
+        [
+          "2026-12-15",
+          17.49,
+          20.58,
+          15
+        ]
+      ],
+      "price_seen_count": 7,
+      "price_signal": "normal"
+    },
+    {
+      "store": "T-Market",
+      "address": null,
+      "new_price": 17.56,
+      "new_price_eur": 8.98,
+      "old_price": null,
+      "old_price_eur": null,
+      "discount_pct": null,
+      "valid_from": null,
+      "valid_until": null,
+      "price_per_kg": 17.56,
+      "price_per_kg_eur": 8.98,
+      "source_type": "assortment",
+      "available_stores": [
+        "T-Market"
+      ],
+      "store_prices": [
+        {
+          "store": "T-Market",
+          "price": 17.56,
+          "price_eur": 8.98,
+          "old_price": null,
+          "old_price_eur": null,
+          "discount_pct": null,
+          "source_type": "assortment"
+        }
+      ],
+      "best_price_store": "T-Market",
+      "best_price": 17.56,
+      "comparison_count": 1,
+      "product_id": "tmarket-бяло-саламурено-сирене-булгарче-кг",
+      "name": "Бяло саламурено сирене БУЛГАРЧЕ,кг",
+      "image": "https://tmarketonline.bg/cdn/img/products/55453/balo-salamureno-sirene-medkovec-kg-67c62bf469ee7.jpeg?width=600&height=600&v=1777590025",
+      "category": "protein",
+      "emoji": "🍗",
+      "health_score": 3,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "avg_price": 13.98,
+      "lowest_price": 10.93,
+      "lowest_price_date": "2026-05-16",
+      "price_history": [
+        [
+          "2026-05-16",
+          10.93,
+          16.19,
+          32
+        ],
+        [
+          "2026-11-09",
+          16.19,
+          null,
+          null
+        ],
+        [
+          "2026-11-10",
+          10.93,
+          16.19,
+          32
+        ],
+        [
+          "2026-11-17",
+          16.19,
+          null,
+          null
+        ],
+        [
+          "2026-11-24",
+          10.93,
+          16.19,
+          32
+        ],
+        [
+          "2026-12-07",
+          12.95,
+          16.19,
+          20
+        ],
+        [
+          "2026-12-08",
+          16.19,
+          null,
+          null
+        ],
+        [
+          "2026-12-15",
+          17.56,
           null,
           null
         ]
@@ -62882,94 +62823,6 @@ const OFFERS_DATA = {
       ],
       "price_seen_count": 2,
       "price_signal": "buy"
-    },
-    {
-      "store": "T-Market",
-      "address": null,
-      "new_price": 20.58,
-      "new_price_eur": 10.52,
-      "old_price": null,
-      "old_price_eur": null,
-      "discount_pct": null,
-      "valid_from": null,
-      "valid_until": null,
-      "price_per_kg": 20.58,
-      "price_per_kg_eur": 10.52,
-      "source_type": "assortment",
-      "available_stores": [
-        "T-Market"
-      ],
-      "store_prices": [
-        {
-          "store": "T-Market",
-          "price": 20.58,
-          "price_eur": 10.52,
-          "old_price": null,
-          "old_price_eur": null,
-          "discount_pct": null,
-          "source_type": "assortment"
-        }
-      ],
-      "best_price_store": "T-Market",
-      "best_price": 20.58,
-      "comparison_count": 1,
-      "product_id": "tmarket-бяло-саламурено-сирене-саяна-домашно-кг",
-      "name": "Бяло саламурено сирене САЯНА, домашно,кг",
-      "image": "https://tmarketonline.bg/cdn/img/products/55453/balo-salamureno-sirene-medkovec-kg-67c62bf469ee7.jpeg?width=600&height=600&v=1777590025",
-      "category": "protein",
-      "emoji": "🍗",
-      "health_score": 3,
-      "is_food": true,
-      "is_junk": false,
-      "is_healthy": false,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "avg_price": 19.22,
-      "lowest_price": 16.47,
-      "lowest_price_date": "2026-12-07",
-      "price_history": [
-        [
-          "2026-05-16",
-          19.62,
-          null,
-          null
-        ],
-        [
-          "2026-10-22",
-          20.58,
-          null,
-          null
-        ],
-        [
-          "2026-11-09",
-          17.49,
-          20.58,
-          15
-        ],
-        [
-          "2026-11-10",
-          20.58,
-          null,
-          null
-        ],
-        [
-          "2026-12-07",
-          16.47,
-          20.58,
-          20
-        ],
-        [
-          "2026-12-08",
-          20.58,
-          null,
-          null
-        ]
-      ],
-      "price_seen_count": 6,
-      "price_signal": "normal"
     },
     {
       "store": "T-Market",
@@ -66903,83 +66756,6 @@ const OFFERS_DATA = {
       "price_signal": "buy"
     },
     {
-      "store": "T-Market",
-      "address": null,
-      "new_price": 0.68,
-      "new_price_eur": 0.35,
-      "old_price": 0.9,
-      "old_price_eur": 0.46,
-      "discount_pct": 24,
-      "valid_from": "2026-12-08",
-      "valid_until": "2026-12-14",
-      "price_per_kg": 11.33,
-      "price_per_kg_eur": 5.79,
-      "source_type": "promo",
-      "available_stores": [
-        "T-Market"
-      ],
-      "store_prices": [
-        {
-          "store": "T-Market",
-          "price": 0.68,
-          "price_eur": 0.35,
-          "old_price": 0.9,
-          "old_price_eur": 0.46,
-          "discount_pct": 24,
-          "source_type": "promo"
-        }
-      ],
-      "best_price_store": "T-Market",
-      "best_price": 0.68,
-      "comparison_count": 1,
-      "product_id": "tmarket-кроасан-well-done-какао-60г-60g",
-      "weight_grams": 60,
-      "weight_raw": "60г",
-      "name": "Кроасан WELL DONE какао 60г",
-      "image": "https://tmarketonline.bg/cdn/img/products/51193/kroasan-breamore-kakao-55-gr-64799cc2ba3a4.png?width=600&height=600&v=1777589977",
-      "category": "grain",
-      "emoji": "🌾",
-      "is_food": false,
-      "is_junk": false,
-      "is_healthy": false,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": true,
-      "avg_price": 0.79,
-      "lowest_price": 0.68,
-      "lowest_price_date": "2026-11-09",
-      "price_history": [
-        [
-          "2026-05-16",
-          0.9,
-          null,
-          null
-        ],
-        [
-          "2026-11-09",
-          0.68,
-          0.9,
-          24
-        ],
-        [
-          "2026-11-10",
-          0.9,
-          null,
-          null
-        ],
-        [
-          "2026-12-08",
-          0.68,
-          0.9,
-          24
-        ]
-      ],
-      "price_seen_count": 4,
-      "price_signal": "buy"
-    },
-    {
       "store": "Kaufland",
       "address": null,
       "new_price": 0.69,
@@ -68057,15 +67833,15 @@ const OFFERS_DATA = {
     {
       "store": "T-Market",
       "address": null,
-      "new_price": 0.84,
-      "new_price_eur": 0.43,
-      "old_price": 1.68,
-      "old_price_eur": 0.86,
-      "discount_pct": 50,
-      "valid_from": "2026-12-08",
-      "valid_until": "2026-12-14",
-      "price_per_kg": 7.0,
-      "price_per_kg_eur": 3.58,
+      "new_price": 0.88,
+      "new_price_eur": 0.45,
+      "old_price": 1.25,
+      "old_price_eur": 0.64,
+      "discount_pct": 30,
+      "valid_from": "2026-12-15",
+      "valid_until": "2026-12-21",
+      "price_per_kg": 0.59,
+      "price_per_kg_eur": 0.3,
       "source_type": "promo",
       "available_stores": [
         "T-Market"
@@ -68073,24 +67849,24 @@ const OFFERS_DATA = {
       "store_prices": [
         {
           "store": "T-Market",
-          "price": 0.84,
-          "price_eur": 0.43,
-          "old_price": 1.68,
-          "old_price_eur": 0.86,
-          "discount_pct": 50,
+          "price": 0.88,
+          "price_eur": 0.45,
+          "old_price": 1.25,
+          "old_price_eur": 0.64,
+          "discount_pct": 30,
           "source_type": "promo"
         }
       ],
       "best_price_store": "T-Market",
-      "best_price": 0.84,
+      "best_price": 0.88,
       "comparison_count": 1,
-      "product_id": "tmarket-бисквити-роден-краи-обикновени-120г-120g",
-      "weight_grams": 120,
-      "weight_raw": "120г",
-      "name": "Бисквити РОДЕН КРАЙ обикновени 120г",
-      "image": "https://tmarketonline.bg/cdn/img/products/53171/biskviti-roden-kraj-obiknoveni-120-g-65741de7d8018.jpeg?width=1920&height=1920&v=1777589991",
-      "category": "grain",
-      "emoji": "🌾",
+      "product_id": "tmarket-вода-горна-баня-минерална-1-5л-1500g",
+      "weight_grams": 1500,
+      "weight_raw": "1.5л",
+      "name": "Вода ГОРНА БАНЯ минерална 1.5л",
+      "image": "https://tmarketonline.bg/cdn/img/products/44027/voda-gorna-bana-mineralna-1-5l-image_5f4cf620dfd28.png?width=600&height=600&v=1777589915",
+      "category": "other",
+      "emoji": "🛒",
       "is_food": false,
       "is_junk": false,
       "is_healthy": false,
@@ -68098,55 +67874,37 @@ const OFFERS_DATA = {
       "is_good_carb": false,
       "is_good_fat": false,
       "is_bulk_worthy": false,
-      "is_long_lasting": true,
-      "avg_price": 1.33,
-      "lowest_price": 0.84,
-      "lowest_price_date": "2026-11-09",
+      "is_long_lasting": false,
+      "avg_price": 1.08,
+      "lowest_price": 0.88,
+      "lowest_price_date": "2026-12-15",
       "price_history": [
         [
-          "2026-05-16",
-          1.64,
-          null,
-          null
-        ],
-        [
-          "2026-10-22",
-          1.35,
-          1.68,
-          20
-        ],
-        [
-          "2026-11-09",
-          0.84,
-          1.68,
-          50
-        ],
-        [
-          "2026-11-10",
-          1.68,
+          "2026-04-20",
+          1.25,
           null,
           null
         ],
         [
           "2026-11-24",
-          1.27,
-          1.68,
-          24
+          0.94,
+          1.25,
+          25
         ],
         [
           "2026-12-07",
-          1.68,
+          1.25,
           null,
           null
         ],
         [
-          "2026-12-08",
-          0.84,
-          1.68,
-          50
+          "2026-12-15",
+          0.88,
+          1.25,
+          30
         ]
       ],
-      "price_seen_count": 7,
+      "price_seen_count": 4,
       "price_signal": "buy"
     },
     {
@@ -68308,6 +68066,89 @@ const OFFERS_DATA = {
         [
           "2026-12-14",
           0.89,
+          null,
+          null
+        ]
+      ],
+      "price_seen_count": 5,
+      "price_signal": "wait"
+    },
+    {
+      "store": "T-Market",
+      "address": null,
+      "new_price": 0.9,
+      "new_price_eur": 0.46,
+      "old_price": null,
+      "old_price_eur": null,
+      "discount_pct": null,
+      "valid_from": null,
+      "valid_until": null,
+      "price_per_kg": 15.0,
+      "price_per_kg_eur": 7.67,
+      "source_type": "assortment",
+      "available_stores": [
+        "T-Market"
+      ],
+      "store_prices": [
+        {
+          "store": "T-Market",
+          "price": 0.9,
+          "price_eur": 0.46,
+          "old_price": null,
+          "old_price_eur": null,
+          "discount_pct": null,
+          "source_type": "assortment"
+        }
+      ],
+      "best_price_store": "T-Market",
+      "best_price": 0.9,
+      "comparison_count": 1,
+      "product_id": "tmarket-кроасан-well-done-какао-60г-60g",
+      "weight_grams": 60,
+      "weight_raw": "60г",
+      "name": "Кроасан WELL DONE какао 60г",
+      "image": "https://tmarketonline.bg/cdn/img/products/51193/kroasan-breamore-kakao-55-gr-64799cc2ba3a4.png?width=600&height=600&v=1777589977",
+      "category": "grain",
+      "emoji": "🌾",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": true,
+      "avg_price": 0.81,
+      "lowest_price": 0.68,
+      "lowest_price_date": "2026-11-09",
+      "price_history": [
+        [
+          "2026-05-16",
+          0.9,
+          null,
+          null
+        ],
+        [
+          "2026-11-09",
+          0.68,
+          0.9,
+          24
+        ],
+        [
+          "2026-11-10",
+          0.9,
+          null,
+          null
+        ],
+        [
+          "2026-12-08",
+          0.68,
+          0.9,
+          24
+        ],
+        [
+          "2026-12-15",
+          0.9,
           null,
           null
         ]
@@ -68497,6 +68338,83 @@ const OFFERS_DATA = {
       ],
       "price_seen_count": 1,
       "price_signal": "buy"
+    },
+    {
+      "store": "T-Market",
+      "address": null,
+      "new_price": 0.96,
+      "new_price_eur": 0.49,
+      "old_price": 1.29,
+      "old_price_eur": 0.66,
+      "discount_pct": 26,
+      "valid_from": "2026-12-15",
+      "valid_until": "2026-12-21",
+      "price_per_kg": 0.64,
+      "price_per_kg_eur": 0.33,
+      "source_type": "promo",
+      "available_stores": [
+        "T-Market"
+      ],
+      "store_prices": [
+        {
+          "store": "T-Market",
+          "price": 0.96,
+          "price_eur": 0.49,
+          "old_price": 1.29,
+          "old_price_eur": 0.66,
+          "discount_pct": 26,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "T-Market",
+      "best_price": 0.96,
+      "comparison_count": 1,
+      "product_id": "tmarket-вода-банкя-минерална-1-5л-1500g",
+      "weight_grams": 1500,
+      "weight_raw": "1.5л",
+      "name": "Вода БАНКЯ минерална 1.5л",
+      "category": "other",
+      "emoji": "🛒",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "avg_price": 1.12,
+      "lowest_price": 0.96,
+      "lowest_price_date": "2026-11-10",
+      "price_history": [
+        [
+          "2026-05-16",
+          1.29,
+          null,
+          null
+        ],
+        [
+          "2026-11-10",
+          0.96,
+          1.29,
+          26
+        ],
+        [
+          "2026-11-17",
+          1.29,
+          null,
+          null
+        ],
+        [
+          "2026-12-15",
+          0.96,
+          1.29,
+          26
+        ]
+      ],
+      "price_seen_count": 4,
+      "price_signal": "buy",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/20825506_P?JGstbGVnYWN5LW9uc2l0ZS0zJA=="
     },
     {
       "store": "Kaufland",
@@ -70878,77 +70796,6 @@ const OFFERS_DATA = {
       "price_signal": "normal"
     },
     {
-      "store": "T-Market",
-      "address": null,
-      "new_price": 1.25,
-      "new_price_eur": 0.64,
-      "old_price": null,
-      "old_price_eur": null,
-      "discount_pct": null,
-      "valid_from": null,
-      "valid_until": null,
-      "price_per_kg": 0.83,
-      "price_per_kg_eur": 0.42,
-      "source_type": "assortment",
-      "available_stores": [
-        "T-Market"
-      ],
-      "store_prices": [
-        {
-          "store": "T-Market",
-          "price": 1.25,
-          "price_eur": 0.64,
-          "old_price": null,
-          "old_price_eur": null,
-          "discount_pct": null,
-          "source_type": "assortment"
-        }
-      ],
-      "best_price_store": "T-Market",
-      "best_price": 1.25,
-      "comparison_count": 1,
-      "product_id": "tmarket-вода-горна-баня-минерална-1-5л-1500g",
-      "weight_grams": 1500,
-      "weight_raw": "1.5л",
-      "name": "Вода ГОРНА БАНЯ минерална 1.5л",
-      "image": "https://tmarketonline.bg/cdn/img/products/44027/voda-gorna-bana-mineralna-1-5l-image_5f4cf620dfd28.png?width=600&height=600&v=1777589915",
-      "category": "other",
-      "emoji": "🛒",
-      "is_food": false,
-      "is_junk": false,
-      "is_healthy": false,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "avg_price": 1.15,
-      "lowest_price": 0.94,
-      "lowest_price_date": "2026-11-24",
-      "price_history": [
-        [
-          "2026-04-20",
-          1.25,
-          null,
-          null
-        ],
-        [
-          "2026-11-24",
-          0.94,
-          1.25,
-          25
-        ],
-        [
-          "2026-12-07",
-          1.25,
-          null,
-          null
-        ]
-      ],
-      "price_seen_count": 3,
-      "price_signal": "wait"
-    },
-    {
       "store": "Kaufland",
       "address": null,
       "new_price": 1.26,
@@ -71006,6 +70853,107 @@ const OFFERS_DATA = {
       ],
       "price_seen_count": 1,
       "price_signal": "buy"
+    },
+    {
+      "store": "T-Market",
+      "address": null,
+      "new_price": 1.27,
+      "new_price_eur": 0.65,
+      "old_price": 1.68,
+      "old_price_eur": 0.86,
+      "discount_pct": 24,
+      "valid_from": "2026-12-15",
+      "valid_until": "2026-12-21",
+      "price_per_kg": 10.58,
+      "price_per_kg_eur": 5.41,
+      "source_type": "promo",
+      "available_stores": [
+        "T-Market"
+      ],
+      "store_prices": [
+        {
+          "store": "T-Market",
+          "price": 1.27,
+          "price_eur": 0.65,
+          "old_price": 1.68,
+          "old_price_eur": 0.86,
+          "discount_pct": 24,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "T-Market",
+      "best_price": 1.27,
+      "comparison_count": 1,
+      "product_id": "tmarket-бисквити-роден-краи-обикновени-120г-120g",
+      "weight_grams": 120,
+      "weight_raw": "120г",
+      "name": "Бисквити РОДЕН КРАЙ обикновени 120г",
+      "image": "https://tmarketonline.bg/cdn/img/products/53171/biskviti-roden-kraj-obiknoveni-120-g-65741de7d8018.jpeg?width=1920&height=1920&v=1777589991",
+      "category": "grain",
+      "emoji": "🌾",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": true,
+      "avg_price": 1.32,
+      "lowest_price": 0.84,
+      "lowest_price_date": "2026-11-09",
+      "price_history": [
+        [
+          "2026-05-16",
+          1.64,
+          null,
+          null
+        ],
+        [
+          "2026-10-22",
+          1.35,
+          1.68,
+          20
+        ],
+        [
+          "2026-11-09",
+          0.84,
+          1.68,
+          50
+        ],
+        [
+          "2026-11-10",
+          1.68,
+          null,
+          null
+        ],
+        [
+          "2026-11-24",
+          1.27,
+          1.68,
+          24
+        ],
+        [
+          "2026-12-07",
+          1.68,
+          null,
+          null
+        ],
+        [
+          "2026-12-08",
+          0.84,
+          1.68,
+          50
+        ],
+        [
+          "2026-12-15",
+          1.27,
+          1.68,
+          24
+        ]
+      ],
+      "price_seen_count": 8,
+      "price_signal": "normal"
     },
     {
       "store": "Kaufland",
@@ -71363,77 +71311,6 @@ const OFFERS_DATA = {
       ],
       "price_seen_count": 1,
       "price_signal": "buy"
-    },
-    {
-      "store": "T-Market",
-      "address": null,
-      "new_price": 1.29,
-      "new_price_eur": 0.66,
-      "old_price": null,
-      "old_price_eur": null,
-      "discount_pct": null,
-      "valid_from": null,
-      "valid_until": null,
-      "price_per_kg": 0.86,
-      "price_per_kg_eur": 0.44,
-      "source_type": "assortment",
-      "available_stores": [
-        "T-Market"
-      ],
-      "store_prices": [
-        {
-          "store": "T-Market",
-          "price": 1.29,
-          "price_eur": 0.66,
-          "old_price": null,
-          "old_price_eur": null,
-          "discount_pct": null,
-          "source_type": "assortment"
-        }
-      ],
-      "best_price_store": "T-Market",
-      "best_price": 1.29,
-      "comparison_count": 1,
-      "product_id": "tmarket-вода-банкя-минерална-1-5л-1500g",
-      "weight_grams": 1500,
-      "weight_raw": "1.5л",
-      "name": "Вода БАНКЯ минерална 1.5л",
-      "category": "other",
-      "emoji": "🛒",
-      "is_food": false,
-      "is_junk": false,
-      "is_healthy": false,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "avg_price": 1.18,
-      "lowest_price": 0.96,
-      "lowest_price_date": "2026-11-10",
-      "price_history": [
-        [
-          "2026-05-16",
-          1.29,
-          null,
-          null
-        ],
-        [
-          "2026-11-10",
-          0.96,
-          1.29,
-          26
-        ],
-        [
-          "2026-11-17",
-          1.29,
-          null,
-          null
-        ]
-      ],
-      "price_seen_count": 3,
-      "price_signal": "wait",
-      "image": "https://kaufland.media.schwarz/is/image/schwarz/20825506_P?JGstbGVnYWN5LW9uc2l0ZS0zJA=="
     },
     {
       "store": "Kaufland",
@@ -72818,83 +72695,6 @@ const OFFERS_DATA = {
       "price_signal": "buy"
     },
     {
-      "store": "T-Market",
-      "address": null,
-      "new_price": 1.47,
-      "new_price_eur": 0.75,
-      "old_price": 2.11,
-      "old_price_eur": 1.08,
-      "discount_pct": 30,
-      "valid_from": "2026-12-08",
-      "valid_until": "2026-12-14",
-      "price_per_kg": 18.38,
-      "price_per_kg_eur": 9.4,
-      "source_type": "promo",
-      "available_stores": [
-        "T-Market"
-      ],
-      "store_prices": [
-        {
-          "store": "T-Market",
-          "price": 1.47,
-          "price_eur": 0.75,
-          "old_price": 2.11,
-          "old_price_eur": 1.08,
-          "discount_pct": 30,
-          "source_type": "promo"
-        }
-      ],
-      "best_price_store": "T-Market",
-      "best_price": 1.47,
-      "comparison_count": 1,
-      "product_id": "tmarket-шоколад-млечен-80гр-80g",
-      "weight_grams": 80,
-      "weight_raw": "80гр",
-      "name": "Шоколад МЛЕЧЕН 80гр",
-      "image": "https://tmarketonline.bg/cdn/img/products/50452/vafli-mura-gold-mlecen-sokolad-6x18-gr-642be15f4af39.jpeg?width=600&height=600&v=1777589970",
-      "category": "grain",
-      "emoji": "🌾",
-      "is_food": false,
-      "is_junk": true,
-      "is_healthy": false,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": true,
-      "avg_price": 1.81,
-      "lowest_price": 1.47,
-      "lowest_price_date": "2026-12-08",
-      "price_history": [
-        [
-          "2026-05-16",
-          2.11,
-          null,
-          null
-        ],
-        [
-          "2026-11-17",
-          1.55,
-          2.11,
-          27
-        ],
-        [
-          "2026-11-24",
-          2.11,
-          null,
-          null
-        ],
-        [
-          "2026-12-08",
-          1.47,
-          2.11,
-          30
-        ]
-      ],
-      "price_seen_count": 4,
-      "price_signal": "buy"
-    },
-    {
       "store": "Kaufland",
       "address": null,
       "new_price": 1.49,
@@ -73693,6 +73493,303 @@ const OFFERS_DATA = {
       "address": null,
       "new_price": 1.55,
       "new_price_eur": 0.79,
+      "old_price": 1.99,
+      "old_price_eur": 1.02,
+      "discount_pct": 22,
+      "valid_from": "2026-12-15",
+      "valid_until": "2026-12-21",
+      "price_per_kg": 31.0,
+      "price_per_kg_eur": 15.85,
+      "source_type": "promo",
+      "available_stores": [
+        "T-Market"
+      ],
+      "store_prices": [
+        {
+          "store": "T-Market",
+          "price": 1.55,
+          "price_eur": 0.79,
+          "old_price": 1.99,
+          "old_price_eur": 1.02,
+          "discount_pct": 22,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "T-Market",
+      "best_price": 1.55,
+      "comparison_count": 1,
+      "product_id": "tmarket-кроасан-milka-шоколад-50г-50g",
+      "weight_grams": 50,
+      "weight_raw": "50г",
+      "name": "Кроасан MILKA шоколад 50г",
+      "image": "https://tmarketonline.bg/cdn/img/products/55664/kroasan-milka-sokolad-50-g-680f89729e24c.jpeg?width=1920&height=1920&v=1777590015",
+      "category": "grain",
+      "emoji": "🌾",
+      "is_food": false,
+      "is_junk": true,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": true,
+      "avg_price": 1.79,
+      "lowest_price": 1.51,
+      "lowest_price_date": "2026-12-12",
+      "price_history": [
+        [
+          "2026-05-16",
+          1.99,
+          null,
+          null
+        ],
+        [
+          "2026-10-22",
+          1.55,
+          1.99,
+          22
+        ],
+        [
+          "2026-11-09",
+          1.99,
+          null,
+          null
+        ],
+        [
+          "2026-11-10",
+          1.74,
+          1.99,
+          13
+        ],
+        [
+          "2026-12-07",
+          1.99,
+          null,
+          null
+        ],
+        [
+          "2026-12-12",
+          1.51,
+          1.99,
+          24
+        ],
+        [
+          "2026-12-14",
+          1.99,
+          null,
+          null
+        ],
+        [
+          "2026-12-15",
+          1.55,
+          1.99,
+          22
+        ]
+      ],
+      "price_seen_count": 8,
+      "price_signal": "buy"
+    },
+    {
+      "store": "T-Market",
+      "address": null,
+      "new_price": 1.55,
+      "new_price_eur": 0.79,
+      "old_price": 1.99,
+      "old_price_eur": 1.02,
+      "discount_pct": 22,
+      "valid_from": "2026-12-15",
+      "valid_until": "2026-12-21",
+      "price_per_kg": 31.0,
+      "price_per_kg_eur": 15.85,
+      "source_type": "promo",
+      "available_stores": [
+        "T-Market"
+      ],
+      "store_prices": [
+        {
+          "store": "T-Market",
+          "price": 1.55,
+          "price_eur": 0.79,
+          "old_price": 1.99,
+          "old_price_eur": 1.02,
+          "discount_pct": 22,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "T-Market",
+      "best_price": 1.55,
+      "comparison_count": 1,
+      "product_id": "tmarket-кроасан-milka-ванилия-50г-50g",
+      "weight_grams": 50,
+      "weight_raw": "50г",
+      "name": "Кроасан MILKA ванилия 50г",
+      "image": "https://tmarketonline.bg/cdn/img/products/55665/kroasan-milka-vanilia-50-g-680f89b6254f7.png?width=1920&height=1920&v=1777590015",
+      "category": "grain",
+      "emoji": "🌾",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": true,
+      "avg_price": 1.79,
+      "lowest_price": 1.51,
+      "lowest_price_date": "2026-12-12",
+      "price_history": [
+        [
+          "2026-05-16",
+          1.99,
+          null,
+          null
+        ],
+        [
+          "2026-10-22",
+          1.55,
+          1.99,
+          22
+        ],
+        [
+          "2026-11-09",
+          1.99,
+          null,
+          null
+        ],
+        [
+          "2026-11-10",
+          1.74,
+          1.99,
+          13
+        ],
+        [
+          "2026-12-07",
+          1.99,
+          null,
+          null
+        ],
+        [
+          "2026-12-12",
+          1.51,
+          1.99,
+          24
+        ],
+        [
+          "2026-12-14",
+          1.99,
+          null,
+          null
+        ],
+        [
+          "2026-12-15",
+          1.55,
+          1.99,
+          22
+        ]
+      ],
+      "price_seen_count": 8,
+      "price_signal": "buy"
+    },
+    {
+      "store": "T-Market",
+      "address": null,
+      "new_price": 1.55,
+      "new_price_eur": 0.79,
+      "old_price": 3.27,
+      "old_price_eur": 1.67,
+      "discount_pct": 53,
+      "valid_from": "2026-12-15",
+      "valid_until": "2026-12-21",
+      "price_per_kg": 17.22,
+      "price_per_kg_eur": 8.8,
+      "source_type": "promo",
+      "available_stores": [
+        "T-Market"
+      ],
+      "store_prices": [
+        {
+          "store": "T-Market",
+          "price": 1.55,
+          "price_eur": 0.79,
+          "old_price": 3.27,
+          "old_price_eur": 1.67,
+          "discount_pct": 53,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "T-Market",
+      "best_price": 1.55,
+      "comparison_count": 1,
+      "product_id": "tmarket-шоколад-lacmi-млечен-90г-90g",
+      "weight_grams": 90,
+      "weight_raw": "90г",
+      "name": "Шоколад LACMI млечен 90г",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/4823077632570_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "grain",
+      "emoji": "🌾",
+      "is_food": false,
+      "is_junk": true,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": true,
+      "avg_price": 2.57,
+      "lowest_price": 1.55,
+      "lowest_price_date": "2026-11-10",
+      "price_history": [
+        [
+          "2026-05-16",
+          3.27,
+          null,
+          null
+        ],
+        [
+          "2026-11-10",
+          1.55,
+          3.27,
+          53
+        ],
+        [
+          "2026-11-17",
+          3.27,
+          null,
+          null
+        ],
+        [
+          "2026-11-23",
+          2.62,
+          3.27,
+          20
+        ],
+        [
+          "2026-11-24",
+          3.27,
+          null,
+          null
+        ],
+        [
+          "2026-12-08",
+          2.44,
+          3.27,
+          25
+        ],
+        [
+          "2026-12-15",
+          1.55,
+          3.27,
+          53
+        ]
+      ],
+      "price_seen_count": 7,
+      "price_signal": "buy"
+    },
+    {
+      "store": "T-Market",
+      "address": null,
+      "new_price": 1.55,
+      "new_price_eur": 0.79,
       "old_price": null,
       "old_price_eur": null,
       "discount_pct": null,
@@ -74295,6 +74392,107 @@ const OFFERS_DATA = {
       "price_signal": "buy"
     },
     {
+      "store": "T-Market",
+      "address": null,
+      "new_price": 1.66,
+      "new_price_eur": 0.85,
+      "old_price": 2.33,
+      "old_price_eur": 1.19,
+      "discount_pct": 29,
+      "valid_from": "2026-12-15",
+      "valid_until": "2026-12-21",
+      "price_per_kg": 1.66,
+      "price_per_kg_eur": 0.85,
+      "source_type": "promo",
+      "available_stores": [
+        "T-Market"
+      ],
+      "store_prices": [
+        {
+          "store": "T-Market",
+          "price": 1.66,
+          "price_eur": 0.85,
+          "old_price": 2.33,
+          "old_price_eur": 1.19,
+          "discount_pct": 29,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "T-Market",
+      "best_price": 1.66,
+      "comparison_count": 1,
+      "product_id": "tmarket-захар-инком-1-кг-1000g",
+      "weight_grams": 1000,
+      "weight_raw": "1 кг",
+      "name": "Захар Инком - 1 кг.",
+      "image": "https://tmarketonline.bg/cdn/img/products/56221/zahar-inkom-1-kg-6985d320d1f10.png?width=600&height=600&v=1777590024",
+      "category": "other",
+      "emoji": "🛒",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "avg_price": 1.93,
+      "lowest_price": 1.55,
+      "lowest_price_date": "2026-11-09",
+      "price_history": [
+        [
+          "2026-04-20",
+          1.99,
+          null,
+          null
+        ],
+        [
+          "2026-11-09",
+          1.55,
+          2.33,
+          33
+        ],
+        [
+          "2026-11-10",
+          2.33,
+          null,
+          null
+        ],
+        [
+          "2026-11-17",
+          1.55,
+          2.33,
+          33
+        ],
+        [
+          "2026-11-24",
+          2.33,
+          null,
+          null
+        ],
+        [
+          "2026-12-07",
+          1.66,
+          2.33,
+          29
+        ],
+        [
+          "2026-12-08",
+          2.33,
+          null,
+          null
+        ],
+        [
+          "2026-12-15",
+          1.66,
+          2.33,
+          29
+        ]
+      ],
+      "price_seen_count": 8,
+      "price_signal": "good"
+    },
+    {
       "store": "Kaufland",
       "address": null,
       "new_price": 1.69,
@@ -74694,13 +74892,13 @@ const OFFERS_DATA = {
       "address": null,
       "new_price": 1.74,
       "new_price_eur": 0.89,
-      "old_price": 2.72,
-      "old_price_eur": 1.39,
-      "discount_pct": 36,
-      "valid_from": "2026-12-08",
-      "valid_until": "2026-12-14",
-      "price_per_kg": 21.75,
-      "price_per_kg_eur": 11.12,
+      "old_price": 2.31,
+      "old_price_eur": 1.18,
+      "discount_pct": 25,
+      "valid_from": "2026-12-15",
+      "valid_until": "2026-12-21",
+      "price_per_kg": 9.16,
+      "price_per_kg_eur": 4.68,
       "source_type": "promo",
       "available_stores": [
         "T-Market"
@@ -74710,85 +74908,79 @@ const OFFERS_DATA = {
           "store": "T-Market",
           "price": 1.74,
           "price_eur": 0.89,
-          "old_price": 2.72,
-          "old_price_eur": 1.39,
-          "discount_pct": 36,
+          "old_price": 2.31,
+          "old_price_eur": 1.18,
+          "discount_pct": 25,
           "source_type": "promo"
         }
       ],
       "best_price_store": "T-Market",
       "best_price": 1.74,
       "comparison_count": 1,
-      "product_id": "tmarket-шоколад-roshen-milk-bubble-80гр-80g",
-      "weight_grams": 80,
-      "weight_raw": "80гр",
-      "name": "Шоколад ROSHEN milk bubble 80гр",
-      "image": "https://tmarketonline.bg/cdn/img/products/39770/sokolad-roshen-bubble-milk-chocolate-80-g-69aacde4db7f9.png?width=1920&height=1920&v=1777590040",
+      "product_id": "tmarket-бисквити-роден-краи-обикновени-190г-190g",
+      "weight_grams": 190,
+      "weight_raw": "190г",
+      "name": "Бисквити РОДЕН КРАЙ обикновени 190г",
+      "image": "https://tmarketonline.bg/cdn/img/products/48523/biskviti-roden-kraj-obiknoveni-190g-6288b5f3114e6.png?width=600&height=600&v=1777589952",
       "category": "grain",
       "emoji": "🌾",
       "is_food": false,
-      "is_junk": true,
+      "is_junk": false,
       "is_healthy": false,
       "is_high_protein": false,
       "is_good_carb": false,
       "is_good_fat": false,
       "is_bulk_worthy": false,
       "is_long_lasting": true,
-      "avg_price": 2.12,
-      "lowest_price": 1.47,
+      "avg_price": 1.98,
+      "lowest_price": 1.74,
       "lowest_price_date": "2026-11-09",
       "price_history": [
         [
-          "2026-05-16",
-          2.72,
+          "2026-04-20",
+          2.19,
           null,
           null
         ],
         [
           "2026-10-22",
-          1.94,
-          2.72,
-          29
-        ],
-        [
-          "2026-11-09",
-          1.47,
-          2.72,
-          46
-        ],
-        [
-          "2026-11-10",
-          2.72,
-          null,
-          null
-        ],
-        [
-          "2026-11-23",
-          2.17,
-          2.72,
+          1.84,
+          2.31,
           20
         ],
         [
-          "2026-11-24",
-          2.72,
+          "2026-11-09",
+          1.74,
+          2.31,
+          25
+        ],
+        [
+          "2026-11-10",
+          2.31,
           null,
           null
         ],
         [
-          "2026-12-07",
-          1.47,
-          2.72,
-          46
+          "2026-11-24",
+          1.74,
+          2.31,
+          25
         ],
         [
-          "2026-12-08",
+          "2026-12-07",
+          2.31,
+          null,
+          null
+        ],
+        [
+          "2026-12-15",
           1.74,
-          2.72,
-          36
+          2.31,
+          25
         ]
       ],
-      "price_seen_count": 8,
-      "price_signal": "good"
+      "price_seen_count": 7,
+      "price_signal": "buy"
     },
     {
       "store": "T-Market",
@@ -77693,196 +77885,6 @@ const OFFERS_DATA = {
       "discount_pct": null,
       "valid_from": null,
       "valid_until": null,
-      "price_per_kg": 39.8,
-      "price_per_kg_eur": 20.35,
-      "source_type": "assortment",
-      "available_stores": [
-        "T-Market"
-      ],
-      "store_prices": [
-        {
-          "store": "T-Market",
-          "price": 1.99,
-          "price_eur": 1.02,
-          "old_price": null,
-          "old_price_eur": null,
-          "discount_pct": null,
-          "source_type": "assortment"
-        }
-      ],
-      "best_price_store": "T-Market",
-      "best_price": 1.99,
-      "comparison_count": 1,
-      "product_id": "tmarket-кроасан-milka-шоколад-50г-50g",
-      "weight_grams": 50,
-      "weight_raw": "50г",
-      "name": "Кроасан MILKA шоколад 50г",
-      "image": "https://tmarketonline.bg/cdn/img/products/55664/kroasan-milka-sokolad-50-g-680f89729e24c.jpeg?width=1920&height=1920&v=1777590015",
-      "category": "grain",
-      "emoji": "🌾",
-      "is_food": false,
-      "is_junk": true,
-      "is_healthy": false,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": true,
-      "avg_price": 1.82,
-      "lowest_price": 1.51,
-      "lowest_price_date": "2026-12-12",
-      "price_history": [
-        [
-          "2026-05-16",
-          1.99,
-          null,
-          null
-        ],
-        [
-          "2026-10-22",
-          1.55,
-          1.99,
-          22
-        ],
-        [
-          "2026-11-09",
-          1.99,
-          null,
-          null
-        ],
-        [
-          "2026-11-10",
-          1.74,
-          1.99,
-          13
-        ],
-        [
-          "2026-12-07",
-          1.99,
-          null,
-          null
-        ],
-        [
-          "2026-12-12",
-          1.51,
-          1.99,
-          24
-        ],
-        [
-          "2026-12-14",
-          1.99,
-          null,
-          null
-        ]
-      ],
-      "price_seen_count": 7,
-      "price_signal": "wait"
-    },
-    {
-      "store": "T-Market",
-      "address": null,
-      "new_price": 1.99,
-      "new_price_eur": 1.02,
-      "old_price": null,
-      "old_price_eur": null,
-      "discount_pct": null,
-      "valid_from": null,
-      "valid_until": null,
-      "price_per_kg": 39.8,
-      "price_per_kg_eur": 20.35,
-      "source_type": "assortment",
-      "available_stores": [
-        "T-Market"
-      ],
-      "store_prices": [
-        {
-          "store": "T-Market",
-          "price": 1.99,
-          "price_eur": 1.02,
-          "old_price": null,
-          "old_price_eur": null,
-          "discount_pct": null,
-          "source_type": "assortment"
-        }
-      ],
-      "best_price_store": "T-Market",
-      "best_price": 1.99,
-      "comparison_count": 1,
-      "product_id": "tmarket-кроасан-milka-ванилия-50г-50g",
-      "weight_grams": 50,
-      "weight_raw": "50г",
-      "name": "Кроасан MILKA ванилия 50г",
-      "image": "https://tmarketonline.bg/cdn/img/products/55665/kroasan-milka-vanilia-50-g-680f89b6254f7.png?width=1920&height=1920&v=1777590015",
-      "category": "grain",
-      "emoji": "🌾",
-      "is_food": false,
-      "is_junk": false,
-      "is_healthy": false,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": true,
-      "avg_price": 1.82,
-      "lowest_price": 1.51,
-      "lowest_price_date": "2026-12-12",
-      "price_history": [
-        [
-          "2026-05-16",
-          1.99,
-          null,
-          null
-        ],
-        [
-          "2026-10-22",
-          1.55,
-          1.99,
-          22
-        ],
-        [
-          "2026-11-09",
-          1.99,
-          null,
-          null
-        ],
-        [
-          "2026-11-10",
-          1.74,
-          1.99,
-          13
-        ],
-        [
-          "2026-12-07",
-          1.99,
-          null,
-          null
-        ],
-        [
-          "2026-12-12",
-          1.51,
-          1.99,
-          24
-        ],
-        [
-          "2026-12-14",
-          1.99,
-          null,
-          null
-        ]
-      ],
-      "price_seen_count": 7,
-      "price_signal": "wait"
-    },
-    {
-      "store": "T-Market",
-      "address": null,
-      "new_price": 1.99,
-      "new_price_eur": 1.02,
-      "old_price": null,
-      "old_price_eur": null,
-      "discount_pct": null,
-      "valid_from": null,
-      "valid_until": null,
       "price_per_kg": 22.11,
       "price_per_kg_eur": 11.3,
       "source_type": "assortment",
@@ -78965,6 +78967,89 @@ const OFFERS_DATA = {
     {
       "store": "T-Market",
       "address": null,
+      "new_price": 2.11,
+      "new_price_eur": 1.08,
+      "old_price": null,
+      "old_price_eur": null,
+      "discount_pct": null,
+      "valid_from": null,
+      "valid_until": null,
+      "price_per_kg": 26.38,
+      "price_per_kg_eur": 13.49,
+      "source_type": "assortment",
+      "available_stores": [
+        "T-Market"
+      ],
+      "store_prices": [
+        {
+          "store": "T-Market",
+          "price": 2.11,
+          "price_eur": 1.08,
+          "old_price": null,
+          "old_price_eur": null,
+          "discount_pct": null,
+          "source_type": "assortment"
+        }
+      ],
+      "best_price_store": "T-Market",
+      "best_price": 2.11,
+      "comparison_count": 1,
+      "product_id": "tmarket-шоколад-млечен-80гр-80g",
+      "weight_grams": 80,
+      "weight_raw": "80гр",
+      "name": "Шоколад МЛЕЧЕН 80гр",
+      "image": "https://tmarketonline.bg/cdn/img/products/50452/vafli-mura-gold-mlecen-sokolad-6x18-gr-642be15f4af39.jpeg?width=600&height=600&v=1777589970",
+      "category": "grain",
+      "emoji": "🌾",
+      "is_food": false,
+      "is_junk": true,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": true,
+      "avg_price": 1.87,
+      "lowest_price": 1.47,
+      "lowest_price_date": "2026-12-08",
+      "price_history": [
+        [
+          "2026-05-16",
+          2.11,
+          null,
+          null
+        ],
+        [
+          "2026-11-17",
+          1.55,
+          2.11,
+          27
+        ],
+        [
+          "2026-11-24",
+          2.11,
+          null,
+          null
+        ],
+        [
+          "2026-12-08",
+          1.47,
+          2.11,
+          30
+        ],
+        [
+          "2026-12-15",
+          2.11,
+          null,
+          null
+        ]
+      ],
+      "price_seen_count": 5,
+      "price_signal": "wait"
+    },
+    {
+      "store": "T-Market",
+      "address": null,
       "new_price": 2.13,
       "new_price_eur": 1.09,
       "old_price": null,
@@ -79483,71 +79568,6 @@ const OFFERS_DATA = {
       ],
       "price_seen_count": 2,
       "price_signal": "normal"
-    },
-    {
-      "store": "T-Market",
-      "address": null,
-      "new_price": 2.25,
-      "new_price_eur": 1.15,
-      "old_price": 3.29,
-      "old_price_eur": 1.68,
-      "discount_pct": 32,
-      "valid_from": "2026-12-08",
-      "valid_until": "2026-12-14",
-      "price_per_kg": 1.12,
-      "price_per_kg_eur": 0.57,
-      "source_type": "promo",
-      "available_stores": [
-        "T-Market"
-      ],
-      "store_prices": [
-        {
-          "store": "T-Market",
-          "price": 2.25,
-          "price_eur": 1.15,
-          "old_price": 3.29,
-          "old_price_eur": 1.68,
-          "discount_pct": 32,
-          "source_type": "promo"
-        }
-      ],
-      "best_price_store": "T-Market",
-      "best_price": 2.25,
-      "comparison_count": 1,
-      "product_id": "tmarket-бира-zagorka-pet-5-2л-2000g",
-      "weight_grams": 2000,
-      "weight_raw": "2л",
-      "name": "Бира ZAGORKA pet 5% 2л",
-      "category": "drinks",
-      "emoji": "🍺",
-      "is_food": false,
-      "is_junk": false,
-      "is_healthy": false,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "avg_price": 2.77,
-      "lowest_price": 2.25,
-      "lowest_price_date": "2026-12-08",
-      "price_history": [
-        [
-          "2026-12-07",
-          3.29,
-          null,
-          null
-        ],
-        [
-          "2026-12-08",
-          2.25,
-          3.29,
-          32
-        ]
-      ],
-      "price_seen_count": 2,
-      "price_signal": "buy",
-      "image": "https://kaufland.media.schwarz/is/image/schwarz/3800022701032_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA=="
     },
     {
       "store": "T-Market",
@@ -80465,190 +80485,6 @@ const OFFERS_DATA = {
       "price_signal": "good"
     },
     {
-      "store": "T-Market",
-      "address": null,
-      "new_price": 2.31,
-      "new_price_eur": 1.18,
-      "old_price": null,
-      "old_price_eur": null,
-      "discount_pct": null,
-      "valid_from": null,
-      "valid_until": null,
-      "price_per_kg": 12.16,
-      "price_per_kg_eur": 6.22,
-      "source_type": "assortment",
-      "available_stores": [
-        "T-Market"
-      ],
-      "store_prices": [
-        {
-          "store": "T-Market",
-          "price": 2.31,
-          "price_eur": 1.18,
-          "old_price": null,
-          "old_price_eur": null,
-          "discount_pct": null,
-          "source_type": "assortment"
-        }
-      ],
-      "best_price_store": "T-Market",
-      "best_price": 2.31,
-      "comparison_count": 1,
-      "product_id": "tmarket-бисквити-роден-краи-обикновени-190г-190g",
-      "weight_grams": 190,
-      "weight_raw": "190г",
-      "name": "Бисквити РОДЕН КРАЙ обикновени 190г",
-      "image": "https://tmarketonline.bg/cdn/img/products/48523/biskviti-roden-kraj-obiknoveni-190g-6288b5f3114e6.png?width=600&height=600&v=1777589952",
-      "category": "grain",
-      "emoji": "🌾",
-      "is_food": false,
-      "is_junk": false,
-      "is_healthy": false,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": true,
-      "avg_price": 2.02,
-      "lowest_price": 1.74,
-      "lowest_price_date": "2026-11-09",
-      "price_history": [
-        [
-          "2026-04-20",
-          2.19,
-          null,
-          null
-        ],
-        [
-          "2026-10-22",
-          1.84,
-          2.31,
-          20
-        ],
-        [
-          "2026-11-09",
-          1.74,
-          2.31,
-          25
-        ],
-        [
-          "2026-11-10",
-          2.31,
-          null,
-          null
-        ],
-        [
-          "2026-11-24",
-          1.74,
-          2.31,
-          25
-        ],
-        [
-          "2026-12-07",
-          2.31,
-          null,
-          null
-        ]
-      ],
-      "price_seen_count": 6,
-      "price_signal": "wait"
-    },
-    {
-      "store": "T-Market",
-      "address": null,
-      "new_price": 2.33,
-      "new_price_eur": 1.19,
-      "old_price": null,
-      "old_price_eur": null,
-      "discount_pct": null,
-      "valid_from": null,
-      "valid_until": null,
-      "price_per_kg": 2.33,
-      "price_per_kg_eur": 1.19,
-      "source_type": "assortment",
-      "available_stores": [
-        "T-Market"
-      ],
-      "store_prices": [
-        {
-          "store": "T-Market",
-          "price": 2.33,
-          "price_eur": 1.19,
-          "old_price": null,
-          "old_price_eur": null,
-          "discount_pct": null,
-          "source_type": "assortment"
-        }
-      ],
-      "best_price_store": "T-Market",
-      "best_price": 2.33,
-      "comparison_count": 1,
-      "product_id": "tmarket-захар-инком-1-кг-1000g",
-      "weight_grams": 1000,
-      "weight_raw": "1 кг",
-      "name": "Захар Инком - 1 кг.",
-      "image": "https://tmarketonline.bg/cdn/img/products/56221/zahar-inkom-1-kg-6985d320d1f10.png?width=600&height=600&v=1777590024",
-      "category": "other",
-      "emoji": "🛒",
-      "is_food": false,
-      "is_junk": false,
-      "is_healthy": false,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "avg_price": 1.96,
-      "lowest_price": 1.55,
-      "lowest_price_date": "2026-11-09",
-      "price_history": [
-        [
-          "2026-04-20",
-          1.99,
-          null,
-          null
-        ],
-        [
-          "2026-11-09",
-          1.55,
-          2.33,
-          33
-        ],
-        [
-          "2026-11-10",
-          2.33,
-          null,
-          null
-        ],
-        [
-          "2026-11-17",
-          1.55,
-          2.33,
-          33
-        ],
-        [
-          "2026-11-24",
-          2.33,
-          null,
-          null
-        ],
-        [
-          "2026-12-07",
-          1.66,
-          2.33,
-          29
-        ],
-        [
-          "2026-12-08",
-          2.33,
-          null,
-          null
-        ]
-      ],
-      "price_seen_count": 7,
-      "price_signal": "wait"
-    },
-    {
       "store": "Kaufland",
       "address": null,
       "new_price": 2.35,
@@ -81088,95 +80924,6 @@ const OFFERS_DATA = {
       ],
       "price_seen_count": 2,
       "price_signal": "buy"
-    },
-    {
-      "store": "T-Market",
-      "address": null,
-      "new_price": 2.44,
-      "new_price_eur": 1.25,
-      "old_price": 3.27,
-      "old_price_eur": 1.67,
-      "discount_pct": 25,
-      "valid_from": "2026-12-08",
-      "valid_until": "2026-12-14",
-      "price_per_kg": 27.11,
-      "price_per_kg_eur": 13.86,
-      "source_type": "promo",
-      "available_stores": [
-        "T-Market"
-      ],
-      "store_prices": [
-        {
-          "store": "T-Market",
-          "price": 2.44,
-          "price_eur": 1.25,
-          "old_price": 3.27,
-          "old_price_eur": 1.67,
-          "discount_pct": 25,
-          "source_type": "promo"
-        }
-      ],
-      "best_price_store": "T-Market",
-      "best_price": 2.44,
-      "comparison_count": 1,
-      "product_id": "tmarket-шоколад-lacmi-млечен-90г-90g",
-      "weight_grams": 90,
-      "weight_raw": "90г",
-      "name": "Шоколад LACMI млечен 90г",
-      "image": "https://kaufland.media.schwarz/is/image/schwarz/4823077632570_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
-      "category": "grain",
-      "emoji": "🌾",
-      "is_food": false,
-      "is_junk": true,
-      "is_healthy": false,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": true,
-      "avg_price": 2.74,
-      "lowest_price": 1.55,
-      "lowest_price_date": "2026-11-10",
-      "price_history": [
-        [
-          "2026-05-16",
-          3.27,
-          null,
-          null
-        ],
-        [
-          "2026-11-10",
-          1.55,
-          3.27,
-          53
-        ],
-        [
-          "2026-11-17",
-          3.27,
-          null,
-          null
-        ],
-        [
-          "2026-11-23",
-          2.62,
-          3.27,
-          20
-        ],
-        [
-          "2026-11-24",
-          3.27,
-          null,
-          null
-        ],
-        [
-          "2026-12-08",
-          2.44,
-          3.27,
-          25
-        ]
-      ],
-      "price_seen_count": 6,
-      "price_signal": "good"
     },
     {
       "store": "T-Market",
@@ -81907,160 +81654,6 @@ const OFFERS_DATA = {
       "image": "https://tmarketonline.bg/cdn/img/products/49679/prep-za-sad--medix-ce-applepine-800ml-63835bdc01b20.jpeg?width=1920&height=1920&v=1777589962"
     },
     {
-      "store": "T-Market",
-      "address": null,
-      "new_price": 2.54,
-      "new_price_eur": 1.3,
-      "old_price": null,
-      "old_price_eur": null,
-      "discount_pct": null,
-      "valid_from": null,
-      "valid_until": null,
-      "price_per_kg": 23.09,
-      "price_per_kg_eur": 11.81,
-      "source_type": "assortment",
-      "available_stores": [
-        "T-Market"
-      ],
-      "store_prices": [
-        {
-          "store": "T-Market",
-          "price": 2.54,
-          "price_eur": 1.3,
-          "old_price": null,
-          "old_price_eur": null,
-          "discount_pct": null,
-          "source_type": "assortment"
-        }
-      ],
-      "best_price_store": "T-Market",
-      "best_price": 2.54,
-      "comparison_count": 1,
-      "product_id": "tmarket-паста-за-зъби-astera-total-charcoal-110г-110g",
-      "weight_grams": 110,
-      "weight_raw": "110г",
-      "name": "Паста за зъби ASTERA Total Charcoal 110г",
-      "image": "https://tmarketonline.bg/cdn/img/products/44759/pasta-za-zabi-astera-total-charcoal-100-ml-image_5f4cfbd01ed4e.jpeg?width=1920&height=1920&v=1777589918",
-      "category": "hygiene",
-      "emoji": "🧴",
-      "is_food": false,
-      "is_junk": false,
-      "is_healthy": false,
-      "is_high_protein": false,
-      "is_good_carb": true,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": true,
-      "avg_price": 2.29,
-      "lowest_price": 2.05,
-      "lowest_price_date": "2026-05-16",
-      "price_history": [
-        [
-          "2026-05-16",
-          2.05,
-          2.54,
-          19
-        ],
-        [
-          "2026-10-22",
-          2.54,
-          null,
-          null
-        ],
-        [
-          "2026-11-09",
-          2.05,
-          2.54,
-          19
-        ],
-        [
-          "2026-11-16",
-          2.54,
-          null,
-          null
-        ]
-      ],
-      "price_seen_count": 4,
-      "price_signal": "wait"
-    },
-    {
-      "store": "T-Market",
-      "address": null,
-      "new_price": 2.54,
-      "new_price_eur": 1.3,
-      "old_price": null,
-      "old_price_eur": null,
-      "discount_pct": null,
-      "valid_from": null,
-      "valid_until": null,
-      "price_per_kg": 23.09,
-      "price_per_kg_eur": 11.81,
-      "source_type": "assortment",
-      "available_stores": [
-        "T-Market"
-      ],
-      "store_prices": [
-        {
-          "store": "T-Market",
-          "price": 2.54,
-          "price_eur": 1.3,
-          "old_price": null,
-          "old_price_eur": null,
-          "discount_pct": null,
-          "source_type": "assortment"
-        }
-      ],
-      "best_price_store": "T-Market",
-      "best_price": 2.54,
-      "comparison_count": 1,
-      "product_id": "tmarket-паста-за-зъби-astera-vitamin-3-110г-110g",
-      "weight_grams": 110,
-      "weight_raw": "110г",
-      "name": "Паста за зъби ASTERA Vitamin 3 110г",
-      "image": "https://tmarketonline.bg/cdn/img/products/50898/pasta-za-zabi-colgate-whitening-75ml-64550559b56ce.jpeg?width=1920&height=1920&v=1777589973",
-      "category": "hygiene",
-      "emoji": "🧴",
-      "is_food": false,
-      "is_junk": false,
-      "is_healthy": false,
-      "is_high_protein": false,
-      "is_good_carb": true,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": true,
-      "avg_price": 2.29,
-      "lowest_price": 2.05,
-      "lowest_price_date": "2026-05-16",
-      "price_history": [
-        [
-          "2026-05-16",
-          2.05,
-          2.54,
-          19
-        ],
-        [
-          "2026-10-22",
-          2.54,
-          null,
-          null
-        ],
-        [
-          "2026-11-09",
-          2.05,
-          2.54,
-          19
-        ],
-        [
-          "2026-11-16",
-          2.54,
-          null,
-          null
-        ]
-      ],
-      "price_seen_count": 4,
-      "price_signal": "wait"
-    },
-    {
       "store": "Kaufland",
       "address": null,
       "new_price": 2.55,
@@ -82640,6 +82233,101 @@ const OFFERS_DATA = {
       "price_signal": "buy"
     },
     {
+      "store": "T-Market",
+      "address": null,
+      "new_price": 2.56,
+      "new_price_eur": 1.31,
+      "old_price": 3.42,
+      "old_price_eur": 1.75,
+      "discount_pct": 25,
+      "valid_from": "2026-12-15",
+      "valid_until": "2026-12-21",
+      "price_per_kg": 10.24,
+      "price_per_kg_eur": 5.24,
+      "source_type": "promo",
+      "available_stores": [
+        "T-Market"
+      ],
+      "store_prices": [
+        {
+          "store": "T-Market",
+          "price": 2.56,
+          "price_eur": 1.31,
+          "old_price": 3.42,
+          "old_price_eur": 1.75,
+          "discount_pct": 25,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "T-Market",
+      "best_price": 2.56,
+      "comparison_count": 1,
+      "product_id": "tmarket-бисквити-роден-краи-250-гр-250g",
+      "weight_grams": 250,
+      "weight_raw": "250 гр",
+      "name": "Бисквити РОДЕН КРАЙ 250 гр",
+      "image": "https://tmarketonline.bg/cdn/img/products/48518/biskviti-roden-kraj-250-gr-6288b3fab1154.png?width=600&height=600&v=1777589951",
+      "category": "grain",
+      "emoji": "🌾",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": true,
+      "avg_price": 2.94,
+      "lowest_price": 2.56,
+      "lowest_price_date": "2026-11-09",
+      "price_history": [
+        [
+          "2026-04-20",
+          3.29,
+          null,
+          null
+        ],
+        [
+          "2026-10-22",
+          2.74,
+          3.42,
+          20
+        ],
+        [
+          "2026-11-09",
+          2.56,
+          3.42,
+          25
+        ],
+        [
+          "2026-11-10",
+          3.42,
+          null,
+          null
+        ],
+        [
+          "2026-11-24",
+          2.56,
+          3.42,
+          25
+        ],
+        [
+          "2026-12-07",
+          3.42,
+          null,
+          null
+        ],
+        [
+          "2026-12-15",
+          2.56,
+          3.42,
+          25
+        ]
+      ],
+      "price_seen_count": 7,
+      "price_signal": "buy"
+    },
+    {
       "store": "Kaufland",
       "address": null,
       "new_price": 2.58,
@@ -83066,6 +82754,172 @@ const OFFERS_DATA = {
       "price_seen_count": 2,
       "price_signal": "wait",
       "image": "https://kaufland.media.schwarz/is/image/schwarz/3800211960356_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA=="
+    },
+    {
+      "store": "T-Market",
+      "address": null,
+      "new_price": 2.66,
+      "new_price_eur": 1.36,
+      "old_price": null,
+      "old_price_eur": null,
+      "discount_pct": null,
+      "valid_from": null,
+      "valid_until": null,
+      "price_per_kg": 24.18,
+      "price_per_kg_eur": 12.36,
+      "source_type": "assortment",
+      "available_stores": [
+        "T-Market"
+      ],
+      "store_prices": [
+        {
+          "store": "T-Market",
+          "price": 2.66,
+          "price_eur": 1.36,
+          "old_price": null,
+          "old_price_eur": null,
+          "discount_pct": null,
+          "source_type": "assortment"
+        }
+      ],
+      "best_price_store": "T-Market",
+      "best_price": 2.66,
+      "comparison_count": 1,
+      "product_id": "tmarket-паста-за-зъби-astera-total-charcoal-110г-110g",
+      "weight_grams": 110,
+      "weight_raw": "110г",
+      "name": "Паста за зъби ASTERA Total Charcoal 110г",
+      "image": "https://tmarketonline.bg/cdn/img/products/44759/pasta-za-zabi-astera-total-charcoal-100-ml-image_5f4cfbd01ed4e.jpeg?width=1920&height=1920&v=1777589918",
+      "category": "hygiene",
+      "emoji": "🧴",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": true,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": true,
+      "avg_price": 2.37,
+      "lowest_price": 2.05,
+      "lowest_price_date": "2026-05-16",
+      "price_history": [
+        [
+          "2026-05-16",
+          2.05,
+          2.54,
+          19
+        ],
+        [
+          "2026-10-22",
+          2.54,
+          null,
+          null
+        ],
+        [
+          "2026-11-09",
+          2.05,
+          2.54,
+          19
+        ],
+        [
+          "2026-11-16",
+          2.54,
+          null,
+          null
+        ],
+        [
+          "2026-12-15",
+          2.66,
+          null,
+          null
+        ]
+      ],
+      "price_seen_count": 5,
+      "price_signal": "wait"
+    },
+    {
+      "store": "T-Market",
+      "address": null,
+      "new_price": 2.66,
+      "new_price_eur": 1.36,
+      "old_price": null,
+      "old_price_eur": null,
+      "discount_pct": null,
+      "valid_from": null,
+      "valid_until": null,
+      "price_per_kg": 24.18,
+      "price_per_kg_eur": 12.36,
+      "source_type": "assortment",
+      "available_stores": [
+        "T-Market"
+      ],
+      "store_prices": [
+        {
+          "store": "T-Market",
+          "price": 2.66,
+          "price_eur": 1.36,
+          "old_price": null,
+          "old_price_eur": null,
+          "discount_pct": null,
+          "source_type": "assortment"
+        }
+      ],
+      "best_price_store": "T-Market",
+      "best_price": 2.66,
+      "comparison_count": 1,
+      "product_id": "tmarket-паста-за-зъби-astera-vitamin-3-110г-110g",
+      "weight_grams": 110,
+      "weight_raw": "110г",
+      "name": "Паста за зъби ASTERA Vitamin 3 110г",
+      "image": "https://tmarketonline.bg/cdn/img/products/50898/pasta-za-zabi-colgate-whitening-75ml-64550559b56ce.jpeg?width=1920&height=1920&v=1777589973",
+      "category": "hygiene",
+      "emoji": "🧴",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": true,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": true,
+      "avg_price": 2.37,
+      "lowest_price": 2.05,
+      "lowest_price_date": "2026-05-16",
+      "price_history": [
+        [
+          "2026-05-16",
+          2.05,
+          2.54,
+          19
+        ],
+        [
+          "2026-10-22",
+          2.54,
+          null,
+          null
+        ],
+        [
+          "2026-11-09",
+          2.05,
+          2.54,
+          19
+        ],
+        [
+          "2026-11-16",
+          2.54,
+          null,
+          null
+        ],
+        [
+          "2026-12-15",
+          2.66,
+          null,
+          null
+        ]
+      ],
+      "price_seen_count": 5,
+      "price_signal": "wait"
     },
     {
       "store": "Kaufland",
@@ -83763,6 +83617,107 @@ const OFFERS_DATA = {
       "address": null,
       "new_price": 2.72,
       "new_price_eur": 1.39,
+      "old_price": null,
+      "old_price_eur": null,
+      "discount_pct": null,
+      "valid_from": null,
+      "valid_until": null,
+      "price_per_kg": 34.0,
+      "price_per_kg_eur": 17.38,
+      "source_type": "assortment",
+      "available_stores": [
+        "T-Market"
+      ],
+      "store_prices": [
+        {
+          "store": "T-Market",
+          "price": 2.72,
+          "price_eur": 1.39,
+          "old_price": null,
+          "old_price_eur": null,
+          "discount_pct": null,
+          "source_type": "assortment"
+        }
+      ],
+      "best_price_store": "T-Market",
+      "best_price": 2.72,
+      "comparison_count": 1,
+      "product_id": "tmarket-шоколад-roshen-milk-bubble-80гр-80g",
+      "weight_grams": 80,
+      "weight_raw": "80гр",
+      "name": "Шоколад ROSHEN milk bubble 80гр",
+      "image": "https://tmarketonline.bg/cdn/img/products/39770/sokolad-roshen-bubble-milk-chocolate-80-g-69aacde4db7f9.png?width=1920&height=1920&v=1777590040",
+      "category": "grain",
+      "emoji": "🌾",
+      "is_food": false,
+      "is_junk": true,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": true,
+      "avg_price": 2.19,
+      "lowest_price": 1.47,
+      "lowest_price_date": "2026-11-09",
+      "price_history": [
+        [
+          "2026-10-22",
+          1.94,
+          2.72,
+          29
+        ],
+        [
+          "2026-11-09",
+          1.47,
+          2.72,
+          46
+        ],
+        [
+          "2026-11-10",
+          2.72,
+          null,
+          null
+        ],
+        [
+          "2026-11-23",
+          2.17,
+          2.72,
+          20
+        ],
+        [
+          "2026-11-24",
+          2.72,
+          null,
+          null
+        ],
+        [
+          "2026-12-07",
+          1.47,
+          2.72,
+          46
+        ],
+        [
+          "2026-12-08",
+          1.74,
+          2.72,
+          36
+        ],
+        [
+          "2026-12-15",
+          2.72,
+          null,
+          null
+        ]
+      ],
+      "price_seen_count": 9,
+      "price_signal": "wait"
+    },
+    {
+      "store": "T-Market",
+      "address": null,
+      "new_price": 2.72,
+      "new_price_eur": 1.39,
       "old_price": 3.29,
       "old_price_eur": 1.68,
       "discount_pct": 17,
@@ -83816,6 +83771,243 @@ const OFFERS_DATA = {
       "price_seen_count": 1,
       "price_signal": "buy",
       "image": "https://kaufland.media.schwarz/is/image/schwarz/3800022701032_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA=="
+    },
+    {
+      "store": "T-Market",
+      "address": null,
+      "new_price": 2.72,
+      "new_price_eur": 1.39,
+      "old_price": 4.19,
+      "old_price_eur": 2.14,
+      "discount_pct": 35,
+      "valid_from": "2026-12-15",
+      "valid_until": "2026-12-21",
+      "price_per_kg": 6.8,
+      "price_per_kg_eur": 3.48,
+      "source_type": "promo",
+      "available_stores": [
+        "T-Market"
+      ],
+      "store_prices": [
+        {
+          "store": "T-Market",
+          "price": 2.72,
+          "price_eur": 1.39,
+          "old_price": 4.19,
+          "old_price_eur": 2.14,
+          "discount_pct": 35,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "T-Market",
+      "best_price": 2.72,
+      "comparison_count": 1,
+      "product_id": "tmarket-преп-за-съдове-ехо-балсам-лаика-400мл-400g",
+      "weight_grams": 400,
+      "weight_raw": "400мл",
+      "name": "Преп. за съдове ЕХО Балсам Лайка 400мл",
+      "image": "https://api.bulmag.org/thumbnails/572cc548cce103e1ba25df2125212c5a.JPG",
+      "category": "other",
+      "emoji": "🛒",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "avg_price": 3.44,
+      "lowest_price": 2.64,
+      "lowest_price_date": "2026-11-09",
+      "price_history": [
+        [
+          "2026-05-16",
+          4.19,
+          null,
+          null
+        ],
+        [
+          "2026-11-09",
+          2.64,
+          4.19,
+          37
+        ],
+        [
+          "2026-11-10",
+          4.19,
+          null,
+          null
+        ],
+        [
+          "2026-12-15",
+          2.72,
+          4.19,
+          35
+        ]
+      ],
+      "price_seen_count": 4,
+      "price_signal": "good"
+    },
+    {
+      "store": "T-Market",
+      "address": null,
+      "new_price": 2.72,
+      "new_price_eur": 1.39,
+      "old_price": 4.19,
+      "old_price_eur": 2.14,
+      "discount_pct": 35,
+      "valid_from": "2026-12-15",
+      "valid_until": "2026-12-21",
+      "price_per_kg": 6.8,
+      "price_per_kg_eur": 3.48,
+      "source_type": "promo",
+      "available_stores": [
+        "T-Market"
+      ],
+      "store_prices": [
+        {
+          "store": "T-Market",
+          "price": 2.72,
+          "price_eur": 1.39,
+          "old_price": 4.19,
+          "old_price_eur": 2.14,
+          "discount_pct": 35,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "T-Market",
+      "best_price": 2.72,
+      "comparison_count": 1,
+      "product_id": "tmarket-преп-за-съдове-ехо-балсам-люляк-400мл-400g",
+      "weight_grams": 400,
+      "weight_raw": "400мл",
+      "name": "Преп. за съдове ЕХО Балсам Люляк 400мл",
+      "image": "https://api.bulmag.org/thumbnails/ddd939749731353367c573079030c299.png",
+      "category": "other",
+      "emoji": "🛒",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "avg_price": 3.44,
+      "lowest_price": 2.64,
+      "lowest_price_date": "2026-11-09",
+      "price_history": [
+        [
+          "2026-05-16",
+          4.19,
+          null,
+          null
+        ],
+        [
+          "2026-11-09",
+          2.64,
+          4.19,
+          37
+        ],
+        [
+          "2026-11-10",
+          4.19,
+          null,
+          null
+        ],
+        [
+          "2026-12-15",
+          2.72,
+          4.19,
+          35
+        ]
+      ],
+      "price_seen_count": 4,
+      "price_signal": "good"
+    },
+    {
+      "store": "T-Market",
+      "address": null,
+      "new_price": 2.78,
+      "new_price_eur": 1.42,
+      "old_price": 3.46,
+      "old_price_eur": 1.77,
+      "discount_pct": 20,
+      "valid_from": "2026-12-15",
+      "valid_until": "2026-12-21",
+      "price_per_kg": 1.39,
+      "price_per_kg_eur": 0.71,
+      "source_type": "promo",
+      "available_stores": [
+        "T-Market"
+      ],
+      "store_prices": [
+        {
+          "store": "T-Market",
+          "price": 2.78,
+          "price_eur": 1.42,
+          "old_price": 3.46,
+          "old_price_eur": 1.77,
+          "discount_pct": 20,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "T-Market",
+      "best_price": 2.78,
+      "comparison_count": 1,
+      "product_id": "tmarket-бира-шуменско-рет-2л-2000g",
+      "weight_grams": 2000,
+      "weight_raw": "2л",
+      "name": "Бира ШУМЕНСКО РЕТ 2л",
+      "category": "drinks",
+      "emoji": "🍺",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "avg_price": 3.15,
+      "lowest_price": 2.78,
+      "lowest_price_date": "2026-12-07",
+      "price_history": [
+        [
+          "2026-05-16",
+          3.25,
+          null,
+          null
+        ],
+        [
+          "2026-10-22",
+          3.46,
+          null,
+          null
+        ],
+        [
+          "2026-12-07",
+          2.78,
+          3.46,
+          20
+        ],
+        [
+          "2026-12-08",
+          3.46,
+          null,
+          null
+        ],
+        [
+          "2026-12-15",
+          2.78,
+          3.46,
+          20
+        ]
+      ],
+      "price_seen_count": 5,
+      "price_signal": "buy",
+      "image": "https://tmarketonline.bg/cdn/img/products/56180/bira-sumensko-ken-multipak-6h500-ml-68a59af22bfdd.jpeg?width=600&height=600&v=1777590028"
     },
     {
       "store": "Kaufland",
@@ -84177,6 +84369,101 @@ const OFFERS_DATA = {
       "price_signal": "buy"
     },
     {
+      "store": "T-Market",
+      "address": null,
+      "new_price": 2.91,
+      "new_price_eur": 1.49,
+      "old_price": 4.22,
+      "old_price_eur": 2.16,
+      "discount_pct": 31,
+      "valid_from": "2026-12-15",
+      "valid_until": "2026-12-21",
+      "price_per_kg": 7.28,
+      "price_per_kg_eur": 3.72,
+      "source_type": "promo",
+      "available_stores": [
+        "T-Market"
+      ],
+      "store_prices": [
+        {
+          "store": "T-Market",
+          "price": 2.91,
+          "price_eur": 1.49,
+          "old_price": 4.22,
+          "old_price_eur": 2.16,
+          "discount_pct": 31,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "T-Market",
+      "best_price": 2.91,
+      "comparison_count": 1,
+      "product_id": "tmarket-точени-кори-bella-400гр-400g",
+      "weight_grams": 400,
+      "weight_raw": "400гр",
+      "name": "Точени кори BELLA 400гр",
+      "category": "other",
+      "emoji": "🛒",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "avg_price": 3.5,
+      "lowest_price": 2.84,
+      "lowest_price_date": "2026-10-22",
+      "price_history": [
+        [
+          "2026-05-16",
+          3.99,
+          null,
+          null
+        ],
+        [
+          "2026-10-22",
+          2.84,
+          4.22,
+          33
+        ],
+        [
+          "2026-11-09",
+          3.38,
+          4.22,
+          20
+        ],
+        [
+          "2026-11-10",
+          4.22,
+          null,
+          null
+        ],
+        [
+          "2026-11-17",
+          2.91,
+          4.22,
+          31
+        ],
+        [
+          "2026-11-24",
+          4.22,
+          null,
+          null
+        ],
+        [
+          "2026-12-15",
+          2.91,
+          4.22,
+          31
+        ]
+      ],
+      "price_seen_count": 7,
+      "price_signal": "buy",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/254_01201720_P?JGstbGVnYWN5LW9uc2l0ZS0zJA=="
+    },
+    {
       "store": "Kaufland",
       "address": null,
       "new_price": 2.94,
@@ -84240,71 +84527,6 @@ const OFFERS_DATA = {
       ],
       "price_seen_count": 2,
       "price_signal": "buy"
-    },
-    {
-      "store": "T-Market",
-      "address": null,
-      "new_price": 2.95,
-      "new_price_eur": 1.51,
-      "old_price": null,
-      "old_price_eur": null,
-      "discount_pct": null,
-      "valid_from": null,
-      "valid_until": null,
-      "price_per_kg": 1.48,
-      "price_per_kg_eur": 0.76,
-      "source_type": "assortment",
-      "available_stores": [
-        "T-Market"
-      ],
-      "store_prices": [
-        {
-          "store": "T-Market",
-          "price": 2.95,
-          "price_eur": 1.51,
-          "old_price": null,
-          "old_price_eur": null,
-          "discount_pct": null,
-          "source_type": "assortment"
-        }
-      ],
-      "best_price_store": "T-Market",
-      "best_price": 2.95,
-      "comparison_count": 1,
-      "product_id": "tmarket-бира-ариана-pet-4-5-2л-2000g",
-      "weight_grams": 2000,
-      "weight_raw": "2л",
-      "name": "Бира АРИАНА pet 4.5% 2л",
-      "category": "drinks",
-      "emoji": "🍺",
-      "is_food": false,
-      "is_junk": false,
-      "is_healthy": false,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "avg_price": 2.54,
-      "lowest_price": 2.13,
-      "lowest_price_date": "2026-12-07",
-      "price_history": [
-        [
-          "2026-12-07",
-          2.13,
-          2.95,
-          28
-        ],
-        [
-          "2026-12-08",
-          2.95,
-          null,
-          null
-        ]
-      ],
-      "price_seen_count": 2,
-      "price_signal": "wait",
-      "image": "https://kaufland.media.schwarz/is/image/schwarz/3800022701032_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA=="
     },
     {
       "store": "Kaufland",
@@ -85853,6 +86075,77 @@ const OFFERS_DATA = {
       ],
       "price_seen_count": 1,
       "price_signal": "buy"
+    },
+    {
+      "store": "T-Market",
+      "address": null,
+      "new_price": 3.09,
+      "new_price_eur": 1.58,
+      "old_price": null,
+      "old_price_eur": null,
+      "discount_pct": null,
+      "valid_from": null,
+      "valid_until": null,
+      "price_per_kg": 1.54,
+      "price_per_kg_eur": 0.79,
+      "source_type": "assortment",
+      "available_stores": [
+        "T-Market"
+      ],
+      "store_prices": [
+        {
+          "store": "T-Market",
+          "price": 3.09,
+          "price_eur": 1.58,
+          "old_price": null,
+          "old_price_eur": null,
+          "discount_pct": null,
+          "source_type": "assortment"
+        }
+      ],
+      "best_price_store": "T-Market",
+      "best_price": 3.09,
+      "comparison_count": 1,
+      "product_id": "tmarket-бира-ариана-pet-4-5-2л-2000g",
+      "weight_grams": 2000,
+      "weight_raw": "2л",
+      "name": "Бира АРИАНА pet 4.5% 2л",
+      "category": "drinks",
+      "emoji": "🍺",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "avg_price": 2.72,
+      "lowest_price": 2.13,
+      "lowest_price_date": "2026-12-07",
+      "price_history": [
+        [
+          "2026-12-07",
+          2.13,
+          2.95,
+          28
+        ],
+        [
+          "2026-12-08",
+          2.95,
+          null,
+          null
+        ],
+        [
+          "2026-12-15",
+          3.09,
+          null,
+          null
+        ]
+      ],
+      "price_seen_count": 3,
+      "price_signal": "wait",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/3800022701032_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA=="
     },
     {
       "store": "Kaufland",
@@ -87563,172 +87856,6 @@ const OFFERS_DATA = {
       "price_signal": "buy"
     },
     {
-      "store": "T-Market",
-      "address": null,
-      "new_price": 3.42,
-      "new_price_eur": 1.75,
-      "old_price": null,
-      "old_price_eur": null,
-      "discount_pct": null,
-      "valid_from": null,
-      "valid_until": null,
-      "price_per_kg": 13.68,
-      "price_per_kg_eur": 6.99,
-      "source_type": "assortment",
-      "available_stores": [
-        "T-Market"
-      ],
-      "store_prices": [
-        {
-          "store": "T-Market",
-          "price": 3.42,
-          "price_eur": 1.75,
-          "old_price": null,
-          "old_price_eur": null,
-          "discount_pct": null,
-          "source_type": "assortment"
-        }
-      ],
-      "best_price_store": "T-Market",
-      "best_price": 3.42,
-      "comparison_count": 1,
-      "product_id": "tmarket-бисквити-роден-краи-250-гр-250g",
-      "weight_grams": 250,
-      "weight_raw": "250 гр",
-      "name": "Бисквити РОДЕН КРАЙ 250 гр",
-      "image": "https://tmarketonline.bg/cdn/img/products/48518/biskviti-roden-kraj-250-gr-6288b3fab1154.png?width=600&height=600&v=1777589951",
-      "category": "grain",
-      "emoji": "🌾",
-      "is_food": false,
-      "is_junk": false,
-      "is_healthy": false,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": true,
-      "avg_price": 3.0,
-      "lowest_price": 2.56,
-      "lowest_price_date": "2026-11-09",
-      "price_history": [
-        [
-          "2026-04-20",
-          3.29,
-          null,
-          null
-        ],
-        [
-          "2026-10-22",
-          2.74,
-          3.42,
-          20
-        ],
-        [
-          "2026-11-09",
-          2.56,
-          3.42,
-          25
-        ],
-        [
-          "2026-11-10",
-          3.42,
-          null,
-          null
-        ],
-        [
-          "2026-11-24",
-          2.56,
-          3.42,
-          25
-        ],
-        [
-          "2026-12-07",
-          3.42,
-          null,
-          null
-        ]
-      ],
-      "price_seen_count": 6,
-      "price_signal": "wait"
-    },
-    {
-      "store": "T-Market",
-      "address": null,
-      "new_price": 3.46,
-      "new_price_eur": 1.77,
-      "old_price": null,
-      "old_price_eur": null,
-      "discount_pct": null,
-      "valid_from": null,
-      "valid_until": null,
-      "price_per_kg": 1.73,
-      "price_per_kg_eur": 0.88,
-      "source_type": "assortment",
-      "available_stores": [
-        "T-Market"
-      ],
-      "store_prices": [
-        {
-          "store": "T-Market",
-          "price": 3.46,
-          "price_eur": 1.77,
-          "old_price": null,
-          "old_price_eur": null,
-          "discount_pct": null,
-          "source_type": "assortment"
-        }
-      ],
-      "best_price_store": "T-Market",
-      "best_price": 3.46,
-      "comparison_count": 1,
-      "product_id": "tmarket-бира-шуменско-рет-2л-2000g",
-      "weight_grams": 2000,
-      "weight_raw": "2л",
-      "name": "Бира ШУМЕНСКО РЕТ 2л",
-      "category": "drinks",
-      "emoji": "🍺",
-      "is_food": false,
-      "is_junk": false,
-      "is_healthy": false,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "avg_price": 3.24,
-      "lowest_price": 2.78,
-      "lowest_price_date": "2026-12-07",
-      "price_history": [
-        [
-          "2026-05-16",
-          3.25,
-          null,
-          null
-        ],
-        [
-          "2026-10-22",
-          3.46,
-          null,
-          null
-        ],
-        [
-          "2026-12-07",
-          2.78,
-          3.46,
-          20
-        ],
-        [
-          "2026-12-08",
-          3.46,
-          null,
-          null
-        ]
-      ],
-      "price_seen_count": 4,
-      "price_signal": "normal",
-      "image": "https://tmarketonline.bg/cdn/img/products/56180/bira-sumensko-ken-multipak-6h500-ml-68a59af22bfdd.jpeg?width=600&height=600&v=1777590028"
-    },
-    {
       "store": "Kaufland",
       "address": null,
       "new_price": 3.49,
@@ -88615,6 +88742,77 @@ const OFFERS_DATA = {
       "price_signal": "buy"
     },
     {
+      "store": "T-Market",
+      "address": null,
+      "new_price": 3.5,
+      "new_price_eur": 1.79,
+      "old_price": null,
+      "old_price_eur": null,
+      "discount_pct": null,
+      "valid_from": null,
+      "valid_until": null,
+      "price_per_kg": 1.75,
+      "price_per_kg_eur": 0.89,
+      "source_type": "assortment",
+      "available_stores": [
+        "T-Market"
+      ],
+      "store_prices": [
+        {
+          "store": "T-Market",
+          "price": 3.5,
+          "price_eur": 1.79,
+          "old_price": null,
+          "old_price_eur": null,
+          "discount_pct": null,
+          "source_type": "assortment"
+        }
+      ],
+      "best_price_store": "T-Market",
+      "best_price": 3.5,
+      "comparison_count": 1,
+      "product_id": "tmarket-бира-zagorka-pet-5-2л-2000g",
+      "weight_grams": 2000,
+      "weight_raw": "2л",
+      "name": "Бира ZAGORKA pet 5% 2л",
+      "category": "drinks",
+      "emoji": "🍺",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "avg_price": 3.01,
+      "lowest_price": 2.25,
+      "lowest_price_date": "2026-12-08",
+      "price_history": [
+        [
+          "2026-12-07",
+          3.29,
+          null,
+          null
+        ],
+        [
+          "2026-12-08",
+          2.25,
+          3.29,
+          32
+        ],
+        [
+          "2026-12-15",
+          3.5,
+          null,
+          null
+        ]
+      ],
+      "price_seen_count": 3,
+      "price_signal": "wait",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/3800022701032_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA=="
+    },
+    {
       "store": "Kaufland",
       "address": null,
       "new_price": 3.55,
@@ -89424,83 +89622,6 @@ const OFFERS_DATA = {
     {
       "store": "T-Market",
       "address": null,
-      "new_price": 3.7,
-      "new_price_eur": 1.89,
-      "old_price": 4.75,
-      "old_price_eur": 2.43,
-      "discount_pct": 22,
-      "valid_from": "2026-12-08",
-      "valid_until": "2026-12-14",
-      "price_per_kg": 6.61,
-      "price_per_kg_eur": 3.38,
-      "source_type": "promo",
-      "available_stores": [
-        "T-Market"
-      ],
-      "store_prices": [
-        {
-          "store": "T-Market",
-          "price": 3.7,
-          "price_eur": 1.89,
-          "old_price": 4.75,
-          "old_price_eur": 2.43,
-          "discount_pct": 22,
-          "source_type": "promo"
-        }
-      ],
-      "best_price_store": "T-Market",
-      "best_price": 3.7,
-      "comparison_count": 1,
-      "product_id": "tmarket-лютеница-първомаиски-оркестър-560г-560g",
-      "weight_grams": 560,
-      "weight_raw": "560г",
-      "name": "Лютеница ПЪРВОМАЙСКИ ОРКЕСТЪР 560г",
-      "category": "other",
-      "emoji": "🛒",
-      "is_food": false,
-      "is_junk": false,
-      "is_healthy": false,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "avg_price": 4.08,
-      "lowest_price": 3.11,
-      "lowest_price_date": "2026-11-10",
-      "price_history": [
-        [
-          "2026-05-16",
-          4.75,
-          null,
-          null
-        ],
-        [
-          "2026-11-10",
-          3.11,
-          4.75,
-          35
-        ],
-        [
-          "2026-11-17",
-          4.75,
-          null,
-          null
-        ],
-        [
-          "2026-12-08",
-          3.7,
-          4.75,
-          22
-        ]
-      ],
-      "price_seen_count": 4,
-      "price_signal": "good",
-      "image": "https://tmarketonline.bg/cdn/img/products/43117/lutenica-pa̱rvomajski-orkesta̱r-310-g-69ae9a48cfeeb.jpeg?width=600&height=600&v=1777590041"
-    },
-    {
-      "store": "T-Market",
-      "address": null,
       "new_price": 3.76,
       "new_price_eur": 1.92,
       "old_price": null,
@@ -90012,13 +90133,13 @@ const OFFERS_DATA = {
       "address": null,
       "new_price": 3.89,
       "new_price_eur": 1.99,
-      "old_price": 6.12,
-      "old_price_eur": 3.13,
-      "discount_pct": 36,
-      "valid_from": "2026-12-08",
-      "valid_until": "2026-12-14",
-      "price_per_kg": 5.19,
-      "price_per_kg_eur": 2.65,
+      "old_price": 8.0,
+      "old_price_eur": 4.09,
+      "discount_pct": 51,
+      "valid_from": "2026-12-15",
+      "valid_until": "2026-12-21",
+      "price_per_kg": null,
+      "price_per_kg_eur": null,
       "source_type": "promo",
       "available_stores": [
         "T-Market"
@@ -90028,19 +90149,17 @@ const OFFERS_DATA = {
           "store": "T-Market",
           "price": 3.89,
           "price_eur": 1.99,
-          "old_price": 6.12,
-          "old_price_eur": 3.13,
-          "discount_pct": 36,
+          "old_price": 8.0,
+          "old_price_eur": 4.09,
+          "discount_pct": 51,
           "source_type": "promo"
         }
       ],
       "best_price_store": "T-Market",
       "best_price": 3.89,
       "comparison_count": 1,
-      "product_id": "tmarket-колбас-колбасо-хамбургски-750гр-750g",
-      "weight_grams": 750,
-      "weight_raw": "750гр",
-      "name": "Колбас КОЛБАСО хамбургски 750гр",
+      "product_id": "tmarket-тоал-хартия-familia-magic-fl-3пл-8бр",
+      "name": "Тоал.хартия FAMILIA Magic Fl.3пл 8бр.",
       "category": "other",
       "emoji": "🛒",
       "is_food": false,
@@ -90051,163 +90170,50 @@ const OFFERS_DATA = {
       "is_good_fat": false,
       "is_bulk_worthy": false,
       "is_long_lasting": false,
-      "avg_price": 5.03,
+      "avg_price": 5.9,
       "lowest_price": 3.89,
-      "lowest_price_date": "2026-11-17",
+      "lowest_price_date": "2026-12-15",
       "price_history": [
         [
+          "2026-05-16",
+          4.0,
+          8.0,
+          50
+        ],
+        [
           "2026-10-22",
-          4.5,
-          5.98,
-          25
+          6.83,
+          8.0,
+          15
         ],
         [
           "2026-11-09",
-          5.98,
+          8.0,
           null,
           null
         ],
         [
           "2026-11-10",
-          6.12,
+          4.67,
+          8.0,
+          42
+        ],
+        [
+          "2026-12-07",
+          8.0,
           null,
           null
         ],
         [
-          "2026-11-17",
+          "2026-12-15",
           3.89,
-          6.12,
-          36
-        ],
-        [
-          "2026-11-24",
-          6.12,
-          null,
-          null
-        ],
-        [
-          "2026-11-30",
-          4.6,
-          6.12,
-          25
-        ],
-        [
-          "2026-12-01",
-          6.12,
-          null,
-          null
-        ],
-        [
-          "2026-12-08",
-          3.89,
-          6.12,
-          36
+          8.0,
+          51
         ]
       ],
-      "price_seen_count": 9,
+      "price_seen_count": 6,
       "price_signal": "buy",
-      "image": "https://tmarketonline.bg/cdn/img/products/55708/kolbas-kolbaso-hamburski-500-g-6857b1923648c.jpeg?width=600&height=600&v=1777590015"
-    },
-    {
-      "store": "T-Market",
-      "address": null,
-      "new_price": 3.89,
-      "new_price_eur": 1.99,
-      "old_price": 6.12,
-      "old_price_eur": 3.13,
-      "discount_pct": 36,
-      "valid_from": "2026-12-08",
-      "valid_until": "2026-12-14",
-      "price_per_kg": 5.19,
-      "price_per_kg_eur": 2.65,
-      "source_type": "promo",
-      "available_stores": [
-        "T-Market"
-      ],
-      "store_prices": [
-        {
-          "store": "T-Market",
-          "price": 3.89,
-          "price_eur": 1.99,
-          "old_price": 6.12,
-          "old_price_eur": 3.13,
-          "discount_pct": 36,
-          "source_type": "promo"
-        }
-      ],
-      "best_price_store": "T-Market",
-      "best_price": 3.89,
-      "comparison_count": 1,
-      "product_id": "tmarket-колбас-колбасо-камчия-750гр-750g",
-      "weight_grams": 750,
-      "weight_raw": "750гр",
-      "name": "Колбас КОЛБАСО камчия 750гр",
-      "category": "other",
-      "emoji": "🛒",
-      "is_food": false,
-      "is_junk": false,
-      "is_healthy": false,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "avg_price": 5.03,
-      "lowest_price": 3.89,
-      "lowest_price_date": "2026-11-17",
-      "price_history": [
-        [
-          "2026-10-22",
-          4.5,
-          5.98,
-          25
-        ],
-        [
-          "2026-11-09",
-          5.98,
-          null,
-          null
-        ],
-        [
-          "2026-11-10",
-          6.12,
-          null,
-          null
-        ],
-        [
-          "2026-11-17",
-          3.89,
-          6.12,
-          36
-        ],
-        [
-          "2026-11-24",
-          6.12,
-          null,
-          null
-        ],
-        [
-          "2026-11-30",
-          4.6,
-          6.12,
-          25
-        ],
-        [
-          "2026-12-01",
-          6.12,
-          null,
-          null
-        ],
-        [
-          "2026-12-08",
-          3.89,
-          6.12,
-          36
-        ]
-      ],
-      "price_seen_count": 9,
-      "price_signal": "buy",
-      "image": "https://tmarketonline.bg/cdn/img/products/55705/kolbas-kolbaso-kamcia-500-g-6857b208470ea.jpeg?width=600&height=600&v=1777590015"
+      "image": "https://api.bulmag.org/thumbnails/25919708a9694110d1c3d897d2578fe1.png"
     },
     {
       "store": "T-Market",
@@ -90386,6 +90392,87 @@ const OFFERS_DATA = {
       ],
       "price_seen_count": 6,
       "price_signal": "wait"
+    },
+    {
+      "store": "T-Market",
+      "address": null,
+      "new_price": 3.89,
+      "new_price_eur": 1.99,
+      "old_price": 8.0,
+      "old_price_eur": 4.09,
+      "discount_pct": 51,
+      "valid_from": "2026-12-15",
+      "valid_until": "2026-12-21",
+      "price_per_kg": null,
+      "price_per_kg_eur": null,
+      "source_type": "promo",
+      "available_stores": [
+        "T-Market"
+      ],
+      "store_prices": [
+        {
+          "store": "T-Market",
+          "price": 3.89,
+          "price_eur": 1.99,
+          "old_price": 8.0,
+          "old_price_eur": 4.09,
+          "discount_pct": 51,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "T-Market",
+      "best_price": 3.89,
+      "comparison_count": 1,
+      "product_id": "tmarket-тоал-хартия-familia-бяла-3пл-8бр",
+      "name": "Тоал.хартия FAMILIA бяла 3пл 8бр.",
+      "category": "other",
+      "emoji": "🛒",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "avg_price": 5.71,
+      "lowest_price": 3.89,
+      "lowest_price_date": "2026-12-15",
+      "price_history": [
+        [
+          "2026-05-16",
+          4.0,
+          8.0,
+          50
+        ],
+        [
+          "2026-10-22",
+          8.0,
+          null,
+          null
+        ],
+        [
+          "2026-11-10",
+          4.67,
+          8.0,
+          42
+        ],
+        [
+          "2026-12-07",
+          8.0,
+          null,
+          null
+        ],
+        [
+          "2026-12-15",
+          3.89,
+          8.0,
+          51
+        ]
+      ],
+      "price_seen_count": 5,
+      "price_signal": "buy",
+      "image": "https://api.bulmag.org/thumbnails/502e2a38cbbd88f2c26f170a108cbf96.png"
     },
     {
       "store": "Kaufland",
@@ -92510,148 +92597,6 @@ const OFFERS_DATA = {
       "discount_pct": null,
       "valid_from": null,
       "valid_until": null,
-      "price_per_kg": 10.48,
-      "price_per_kg_eur": 5.36,
-      "source_type": "assortment",
-      "available_stores": [
-        "T-Market"
-      ],
-      "store_prices": [
-        {
-          "store": "T-Market",
-          "price": 4.19,
-          "price_eur": 2.14,
-          "old_price": null,
-          "old_price_eur": null,
-          "discount_pct": null,
-          "source_type": "assortment"
-        }
-      ],
-      "best_price_store": "T-Market",
-      "best_price": 4.19,
-      "comparison_count": 1,
-      "product_id": "tmarket-преп-за-съдове-ехо-балсам-лаика-400мл-400g",
-      "weight_grams": 400,
-      "weight_raw": "400мл",
-      "name": "Преп. за съдове ЕХО Балсам Лайка 400мл",
-      "image": "https://api.bulmag.org/thumbnails/572cc548cce103e1ba25df2125212c5a.JPG",
-      "category": "other",
-      "emoji": "🛒",
-      "is_food": false,
-      "is_junk": false,
-      "is_healthy": false,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "avg_price": 3.67,
-      "lowest_price": 2.64,
-      "lowest_price_date": "2026-11-09",
-      "price_history": [
-        [
-          "2026-05-16",
-          4.19,
-          null,
-          null
-        ],
-        [
-          "2026-11-09",
-          2.64,
-          4.19,
-          37
-        ],
-        [
-          "2026-11-10",
-          4.19,
-          null,
-          null
-        ]
-      ],
-      "price_seen_count": 3,
-      "price_signal": "wait"
-    },
-    {
-      "store": "T-Market",
-      "address": null,
-      "new_price": 4.19,
-      "new_price_eur": 2.14,
-      "old_price": null,
-      "old_price_eur": null,
-      "discount_pct": null,
-      "valid_from": null,
-      "valid_until": null,
-      "price_per_kg": 10.48,
-      "price_per_kg_eur": 5.36,
-      "source_type": "assortment",
-      "available_stores": [
-        "T-Market"
-      ],
-      "store_prices": [
-        {
-          "store": "T-Market",
-          "price": 4.19,
-          "price_eur": 2.14,
-          "old_price": null,
-          "old_price_eur": null,
-          "discount_pct": null,
-          "source_type": "assortment"
-        }
-      ],
-      "best_price_store": "T-Market",
-      "best_price": 4.19,
-      "comparison_count": 1,
-      "product_id": "tmarket-преп-за-съдове-ехо-балсам-люляк-400мл-400g",
-      "weight_grams": 400,
-      "weight_raw": "400мл",
-      "name": "Преп. за съдове ЕХО Балсам Люляк 400мл",
-      "image": "https://api.bulmag.org/thumbnails/ddd939749731353367c573079030c299.png",
-      "category": "other",
-      "emoji": "🛒",
-      "is_food": false,
-      "is_junk": false,
-      "is_healthy": false,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "avg_price": 3.67,
-      "lowest_price": 2.64,
-      "lowest_price_date": "2026-11-09",
-      "price_history": [
-        [
-          "2026-05-16",
-          4.19,
-          null,
-          null
-        ],
-        [
-          "2026-11-09",
-          2.64,
-          4.19,
-          37
-        ],
-        [
-          "2026-11-10",
-          4.19,
-          null,
-          null
-        ]
-      ],
-      "price_seen_count": 3,
-      "price_signal": "wait"
-    },
-    {
-      "store": "T-Market",
-      "address": null,
-      "new_price": 4.19,
-      "new_price_eur": 2.14,
-      "old_price": null,
-      "old_price_eur": null,
-      "discount_pct": null,
-      "valid_from": null,
-      "valid_until": null,
       "price_per_kg": null,
       "price_per_kg_eur": null,
       "source_type": "assortment",
@@ -92803,95 +92748,6 @@ const OFFERS_DATA = {
       ],
       "price_seen_count": 14,
       "price_signal": "buy"
-    },
-    {
-      "store": "T-Market",
-      "address": null,
-      "new_price": 4.22,
-      "new_price_eur": 2.16,
-      "old_price": null,
-      "old_price_eur": null,
-      "discount_pct": null,
-      "valid_from": null,
-      "valid_until": null,
-      "price_per_kg": 10.55,
-      "price_per_kg_eur": 5.39,
-      "source_type": "assortment",
-      "available_stores": [
-        "T-Market"
-      ],
-      "store_prices": [
-        {
-          "store": "T-Market",
-          "price": 4.22,
-          "price_eur": 2.16,
-          "old_price": null,
-          "old_price_eur": null,
-          "discount_pct": null,
-          "source_type": "assortment"
-        }
-      ],
-      "best_price_store": "T-Market",
-      "best_price": 4.22,
-      "comparison_count": 1,
-      "product_id": "tmarket-точени-кори-bella-400гр-400g",
-      "weight_grams": 400,
-      "weight_raw": "400гр",
-      "name": "Точени кори BELLA 400гр",
-      "category": "other",
-      "emoji": "🛒",
-      "is_food": false,
-      "is_junk": false,
-      "is_healthy": false,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "avg_price": 3.59,
-      "lowest_price": 2.84,
-      "lowest_price_date": "2026-10-22",
-      "price_history": [
-        [
-          "2026-05-16",
-          3.99,
-          null,
-          null
-        ],
-        [
-          "2026-10-22",
-          2.84,
-          4.22,
-          33
-        ],
-        [
-          "2026-11-09",
-          3.38,
-          4.22,
-          20
-        ],
-        [
-          "2026-11-10",
-          4.22,
-          null,
-          null
-        ],
-        [
-          "2026-11-17",
-          2.91,
-          4.22,
-          31
-        ],
-        [
-          "2026-11-24",
-          4.22,
-          null,
-          null
-        ]
-      ],
-      "price_seen_count": 6,
-      "price_signal": "wait",
-      "image": "https://kaufland.media.schwarz/is/image/schwarz/254_01201720_P?JGstbGVnYWN5LW9uc2l0ZS0zJA=="
     },
     {
       "store": "Kaufland",
@@ -94604,196 +94460,6 @@ const OFFERS_DATA = {
     {
       "store": "T-Market",
       "address": null,
-      "new_price": 4.5,
-      "new_price_eur": 2.3,
-      "old_price": 5.98,
-      "old_price_eur": 3.06,
-      "discount_pct": 25,
-      "valid_from": "2026-12-08",
-      "valid_until": "2026-12-14",
-      "price_per_kg": 15.0,
-      "price_per_kg_eur": 7.67,
-      "source_type": "promo",
-      "available_stores": [
-        "T-Market"
-      ],
-      "store_prices": [
-        {
-          "store": "T-Market",
-          "price": 4.5,
-          "price_eur": 2.3,
-          "old_price": 5.98,
-          "old_price_eur": 3.06,
-          "discount_pct": 25,
-          "source_type": "promo"
-        }
-      ],
-      "best_price_store": "T-Market",
-      "best_price": 4.5,
-      "comparison_count": 1,
-      "product_id": "tmarket-колбас-тандем-камчия-300гр-300g",
-      "weight_grams": 300,
-      "weight_raw": "300гр",
-      "name": "Колбас ТАНДЕМ камчия 300гр",
-      "category": "other",
-      "emoji": "🛒",
-      "is_food": false,
-      "is_junk": false,
-      "is_healthy": false,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "avg_price": 5.05,
-      "lowest_price": 3.89,
-      "lowest_price_date": "2026-11-09",
-      "price_history": [
-        [
-          "2026-05-16",
-          4.49,
-          5.98,
-          25
-        ],
-        [
-          "2026-10-22",
-          5.98,
-          null,
-          null
-        ],
-        [
-          "2026-11-09",
-          3.89,
-          5.98,
-          35
-        ],
-        [
-          "2026-11-10",
-          5.98,
-          null,
-          null
-        ],
-        [
-          "2026-11-30",
-          4.5,
-          5.98,
-          25
-        ],
-        [
-          "2026-12-01",
-          5.98,
-          null,
-          null
-        ],
-        [
-          "2026-12-08",
-          4.5,
-          5.98,
-          25
-        ]
-      ],
-      "price_seen_count": 7,
-      "price_signal": "good",
-      "image": "https://tmarketonline.bg/cdn/img/products/39482/kolbas-tandem-kamcia-300-g-69834297c3c12.jpeg?width=600&height=600&v=1777590031"
-    },
-    {
-      "store": "T-Market",
-      "address": null,
-      "new_price": 4.5,
-      "new_price_eur": 2.3,
-      "old_price": 5.98,
-      "old_price_eur": 3.06,
-      "discount_pct": 25,
-      "valid_from": "2026-12-08",
-      "valid_until": "2026-12-14",
-      "price_per_kg": 15.0,
-      "price_per_kg_eur": 7.67,
-      "source_type": "promo",
-      "available_stores": [
-        "T-Market"
-      ],
-      "store_prices": [
-        {
-          "store": "T-Market",
-          "price": 4.5,
-          "price_eur": 2.3,
-          "old_price": 5.98,
-          "old_price_eur": 3.06,
-          "discount_pct": 25,
-          "source_type": "promo"
-        }
-      ],
-      "best_price_store": "T-Market",
-      "best_price": 4.5,
-      "comparison_count": 1,
-      "product_id": "tmarket-колбас-тандем-хамбургски-300гр-300g",
-      "weight_grams": 300,
-      "weight_raw": "300гр",
-      "name": "Колбас ТАНДЕМ хамбургски 300гр",
-      "category": "other",
-      "emoji": "🛒",
-      "is_food": false,
-      "is_junk": false,
-      "is_healthy": false,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "avg_price": 5.05,
-      "lowest_price": 3.89,
-      "lowest_price_date": "2026-11-09",
-      "price_history": [
-        [
-          "2026-05-16",
-          4.49,
-          5.98,
-          25
-        ],
-        [
-          "2026-10-22",
-          5.98,
-          null,
-          null
-        ],
-        [
-          "2026-11-09",
-          3.89,
-          5.98,
-          35
-        ],
-        [
-          "2026-11-10",
-          5.98,
-          null,
-          null
-        ],
-        [
-          "2026-11-30",
-          4.5,
-          5.98,
-          25
-        ],
-        [
-          "2026-12-01",
-          5.98,
-          null,
-          null
-        ],
-        [
-          "2026-12-08",
-          4.5,
-          5.98,
-          25
-        ]
-      ],
-      "price_seen_count": 7,
-      "price_signal": "good",
-      "image": "https://tmarketonline.bg/cdn/img/products/39485/kolbas-tandem-hamburgski-300-g-698342bf822e5.jpeg?width=600&height=600&v=1777590031"
-    },
-    {
-      "store": "T-Market",
-      "address": null,
       "new_price": 4.52,
       "new_price_eur": 2.31,
       "old_price": null,
@@ -95473,6 +95139,89 @@ const OFFERS_DATA = {
       ],
       "price_seen_count": 2,
       "price_signal": "buy"
+    },
+    {
+      "store": "T-Market",
+      "address": null,
+      "new_price": 4.75,
+      "new_price_eur": 2.43,
+      "old_price": null,
+      "old_price_eur": null,
+      "discount_pct": null,
+      "valid_from": null,
+      "valid_until": null,
+      "price_per_kg": 8.48,
+      "price_per_kg_eur": 4.34,
+      "source_type": "assortment",
+      "available_stores": [
+        "T-Market"
+      ],
+      "store_prices": [
+        {
+          "store": "T-Market",
+          "price": 4.75,
+          "price_eur": 2.43,
+          "old_price": null,
+          "old_price_eur": null,
+          "discount_pct": null,
+          "source_type": "assortment"
+        }
+      ],
+      "best_price_store": "T-Market",
+      "best_price": 4.75,
+      "comparison_count": 1,
+      "product_id": "tmarket-лютеница-първомаиски-оркестър-560г-560g",
+      "weight_grams": 560,
+      "weight_raw": "560г",
+      "name": "Лютеница ПЪРВОМАЙСКИ ОРКЕСТЪР 560г",
+      "category": "other",
+      "emoji": "🛒",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "avg_price": 4.21,
+      "lowest_price": 3.11,
+      "lowest_price_date": "2026-11-10",
+      "price_history": [
+        [
+          "2026-05-16",
+          4.75,
+          null,
+          null
+        ],
+        [
+          "2026-11-10",
+          3.11,
+          4.75,
+          35
+        ],
+        [
+          "2026-11-17",
+          4.75,
+          null,
+          null
+        ],
+        [
+          "2026-12-08",
+          3.7,
+          4.75,
+          22
+        ],
+        [
+          "2026-12-15",
+          4.75,
+          null,
+          null
+        ]
+      ],
+      "price_seen_count": 5,
+      "price_signal": "wait",
+      "image": "https://tmarketonline.bg/cdn/img/products/43117/lutenica-pa̱rvomajski-orkesta̱r-310-g-69ae9a48cfeeb.jpeg?width=600&height=600&v=1777590041"
     },
     {
       "store": "T-Market",
@@ -99224,160 +98973,6 @@ const OFFERS_DATA = {
       "price_signal": "normal"
     },
     {
-      "store": "T-Market",
-      "address": null,
-      "new_price": 5.57,
-      "new_price_eur": 2.85,
-      "old_price": 7.84,
-      "old_price_eur": 4.01,
-      "discount_pct": 29,
-      "valid_from": "2026-12-08",
-      "valid_until": "2026-12-14",
-      "price_per_kg": 6.19,
-      "price_per_kg_eur": 3.16,
-      "source_type": "promo",
-      "available_stores": [
-        "T-Market"
-      ],
-      "store_prices": [
-        {
-          "store": "T-Market",
-          "price": 5.57,
-          "price_eur": 2.85,
-          "old_price": 7.84,
-          "old_price_eur": 4.01,
-          "discount_pct": 29,
-          "source_type": "promo"
-        }
-      ],
-      "best_price_store": "T-Market",
-      "best_price": 5.57,
-      "comparison_count": 1,
-      "product_id": "tmarket-препарат-за-съдове-fairy-pom-oran-900мл-900g",
-      "weight_grams": 900,
-      "weight_raw": "900мл",
-      "name": "Препарат за съдове FAIRY Pom&Oran 900мл",
-      "image": "https://kaufland.media.schwarz/is/image/schwarz/00045043?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
-      "category": "household",
-      "emoji": "🧹",
-      "is_food": false,
-      "is_junk": false,
-      "is_healthy": false,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": true,
-      "is_long_lasting": true,
-      "avg_price": 6.71,
-      "lowest_price": 5.57,
-      "lowest_price_date": "2026-11-10",
-      "price_history": [
-        [
-          "2026-05-16",
-          7.84,
-          null,
-          null
-        ],
-        [
-          "2026-11-10",
-          5.57,
-          7.84,
-          29
-        ],
-        [
-          "2026-11-17",
-          7.84,
-          null,
-          null
-        ],
-        [
-          "2026-12-08",
-          5.57,
-          7.84,
-          29
-        ]
-      ],
-      "price_seen_count": 4,
-      "price_signal": "buy"
-    },
-    {
-      "store": "T-Market",
-      "address": null,
-      "new_price": 5.57,
-      "new_price_eur": 2.85,
-      "old_price": 7.84,
-      "old_price_eur": 4.01,
-      "discount_pct": 29,
-      "valid_from": "2026-12-08",
-      "valid_until": "2026-12-14",
-      "price_per_kg": 6.19,
-      "price_per_kg_eur": 3.16,
-      "source_type": "promo",
-      "available_stores": [
-        "T-Market"
-      ],
-      "store_prices": [
-        {
-          "store": "T-Market",
-          "price": 5.57,
-          "price_eur": 2.85,
-          "old_price": 7.84,
-          "old_price_eur": 4.01,
-          "discount_pct": 29,
-          "source_type": "promo"
-        }
-      ],
-      "best_price_store": "T-Market",
-      "best_price": 5.57,
-      "comparison_count": 1,
-      "product_id": "tmarket-препарат-за-съдове-fairy-lemon-900мл-900g",
-      "weight_grams": 900,
-      "weight_raw": "900мл",
-      "name": "Препарат за съдове FAIRY Lemon 900мл",
-      "image": "https://tmarketonline.bg/cdn/img/products/55735/preparat-za-sadove-fairy-lemon-2x750-ml-68587b60b40af.jpeg?width=1920&height=1920&v=1777590016",
-      "category": "household",
-      "emoji": "🧹",
-      "is_food": false,
-      "is_junk": false,
-      "is_healthy": false,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": true,
-      "is_long_lasting": true,
-      "avg_price": 6.71,
-      "lowest_price": 5.57,
-      "lowest_price_date": "2026-11-10",
-      "price_history": [
-        [
-          "2026-05-16",
-          7.84,
-          null,
-          null
-        ],
-        [
-          "2026-11-10",
-          5.57,
-          7.84,
-          29
-        ],
-        [
-          "2026-11-17",
-          7.84,
-          null,
-          null
-        ],
-        [
-          "2026-12-08",
-          5.57,
-          7.84,
-          29
-        ]
-      ],
-      "price_seen_count": 4,
-      "price_signal": "buy"
-    },
-    {
       "store": "Kaufland",
       "address": null,
       "new_price": 5.59,
@@ -100201,190 +99796,6 @@ const OFFERS_DATA = {
       "address": null,
       "new_price": 5.85,
       "new_price_eur": 2.99,
-      "old_price": 12.56,
-      "old_price_eur": 6.42,
-      "discount_pct": 53,
-      "valid_from": "2026-12-08",
-      "valid_until": "2026-12-14",
-      "price_per_kg": null,
-      "price_per_kg_eur": null,
-      "source_type": "promo",
-      "available_stores": [
-        "T-Market"
-      ],
-      "store_prices": [
-        {
-          "store": "T-Market",
-          "price": 5.85,
-          "price_eur": 2.99,
-          "old_price": 12.56,
-          "old_price_eur": 6.42,
-          "discount_pct": 53,
-          "source_type": "promo"
-        }
-      ],
-      "best_price_store": "T-Market",
-      "best_price": 5.85,
-      "comparison_count": 1,
-      "product_id": "tmarket-св-плешка-без-кост-нас-кг-пр-испания",
-      "name": "Св.плешка без кост нас.кг пр. Испания",
-      "category": "other",
-      "emoji": "🛒",
-      "is_food": false,
-      "is_junk": false,
-      "is_healthy": false,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "avg_price": 9.0,
-      "lowest_price": 5.85,
-      "lowest_price_date": "2026-10-22",
-      "price_history": [
-        [
-          "2026-05-16",
-          12.56,
-          null,
-          null
-        ],
-        [
-          "2026-10-22",
-          5.85,
-          12.56,
-          53
-        ],
-        [
-          "2026-11-10",
-          12.56,
-          null,
-          null
-        ],
-        [
-          "2026-11-17",
-          5.85,
-          12.56,
-          53
-        ],
-        [
-          "2026-11-24",
-          12.56,
-          null,
-          null
-        ],
-        [
-          "2026-12-07",
-          7.8,
-          12.56,
-          38
-        ],
-        [
-          "2026-12-08",
-          5.85,
-          12.56,
-          53
-        ]
-      ],
-      "price_seen_count": 7,
-      "price_signal": "buy"
-    },
-    {
-      "store": "T-Market",
-      "address": null,
-      "new_price": 5.85,
-      "new_price_eur": 2.99,
-      "old_price": 12.56,
-      "old_price_eur": 6.42,
-      "discount_pct": 53,
-      "valid_from": "2026-12-08",
-      "valid_until": "2026-12-14",
-      "price_per_kg": 5.85,
-      "price_per_kg_eur": 2.99,
-      "source_type": "promo",
-      "available_stores": [
-        "T-Market"
-      ],
-      "store_prices": [
-        {
-          "store": "T-Market",
-          "price": 5.85,
-          "price_eur": 2.99,
-          "old_price": 12.56,
-          "old_price_eur": 6.42,
-          "discount_pct": 53,
-          "source_type": "promo"
-        }
-      ],
-      "best_price_store": "T-Market",
-      "best_price": 5.85,
-      "comparison_count": 1,
-      "product_id": "tmarket-св-плешка-без-кост-пр-испания-вак-кг",
-      "name": "Св. плешка без кост пр. Испания вак.кг",
-      "category": "other",
-      "emoji": "🛒",
-      "is_food": false,
-      "is_junk": false,
-      "is_healthy": false,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "avg_price": 9.0,
-      "lowest_price": 5.85,
-      "lowest_price_date": "2026-10-22",
-      "price_history": [
-        [
-          "2026-05-16",
-          12.56,
-          null,
-          null
-        ],
-        [
-          "2026-10-22",
-          5.85,
-          12.56,
-          53
-        ],
-        [
-          "2026-11-10",
-          12.56,
-          null,
-          null
-        ],
-        [
-          "2026-11-17",
-          5.85,
-          12.56,
-          53
-        ],
-        [
-          "2026-11-24",
-          12.56,
-          null,
-          null
-        ],
-        [
-          "2026-12-07",
-          7.8,
-          12.56,
-          38
-        ],
-        [
-          "2026-12-08",
-          5.85,
-          12.56,
-          53
-        ]
-      ],
-      "price_seen_count": 7,
-      "price_signal": "buy"
-    },
-    {
-      "store": "T-Market",
-      "address": null,
-      "new_price": 5.85,
-      "new_price_eur": 2.99,
       "old_price": 7.73,
       "old_price_eur": 3.95,
       "discount_pct": 24,
@@ -100756,6 +100167,208 @@ const OFFERS_DATA = {
       ],
       "price_seen_count": 4,
       "price_signal": "buy"
+    },
+    {
+      "store": "T-Market",
+      "address": null,
+      "new_price": 5.98,
+      "new_price_eur": 3.06,
+      "old_price": null,
+      "old_price_eur": null,
+      "discount_pct": null,
+      "valid_from": null,
+      "valid_until": null,
+      "price_per_kg": 19.93,
+      "price_per_kg_eur": 10.19,
+      "source_type": "assortment",
+      "available_stores": [
+        "T-Market"
+      ],
+      "store_prices": [
+        {
+          "store": "T-Market",
+          "price": 5.98,
+          "price_eur": 3.06,
+          "old_price": null,
+          "old_price_eur": null,
+          "discount_pct": null,
+          "source_type": "assortment"
+        }
+      ],
+      "best_price_store": "T-Market",
+      "best_price": 5.98,
+      "comparison_count": 1,
+      "product_id": "tmarket-колбас-тандем-камчия-300гр-300g",
+      "weight_grams": 300,
+      "weight_raw": "300гр",
+      "name": "Колбас ТАНДЕМ камчия 300гр",
+      "category": "other",
+      "emoji": "🛒",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "avg_price": 5.16,
+      "lowest_price": 3.89,
+      "lowest_price_date": "2026-11-09",
+      "price_history": [
+        [
+          "2026-05-16",
+          4.49,
+          5.98,
+          25
+        ],
+        [
+          "2026-10-22",
+          5.98,
+          null,
+          null
+        ],
+        [
+          "2026-11-09",
+          3.89,
+          5.98,
+          35
+        ],
+        [
+          "2026-11-10",
+          5.98,
+          null,
+          null
+        ],
+        [
+          "2026-11-30",
+          4.5,
+          5.98,
+          25
+        ],
+        [
+          "2026-12-01",
+          5.98,
+          null,
+          null
+        ],
+        [
+          "2026-12-08",
+          4.5,
+          5.98,
+          25
+        ],
+        [
+          "2026-12-15",
+          5.98,
+          null,
+          null
+        ]
+      ],
+      "price_seen_count": 8,
+      "price_signal": "wait",
+      "image": "https://tmarketonline.bg/cdn/img/products/39482/kolbas-tandem-kamcia-300-g-69834297c3c12.jpeg?width=600&height=600&v=1777590031"
+    },
+    {
+      "store": "T-Market",
+      "address": null,
+      "new_price": 5.98,
+      "new_price_eur": 3.06,
+      "old_price": null,
+      "old_price_eur": null,
+      "discount_pct": null,
+      "valid_from": null,
+      "valid_until": null,
+      "price_per_kg": 19.93,
+      "price_per_kg_eur": 10.19,
+      "source_type": "assortment",
+      "available_stores": [
+        "T-Market"
+      ],
+      "store_prices": [
+        {
+          "store": "T-Market",
+          "price": 5.98,
+          "price_eur": 3.06,
+          "old_price": null,
+          "old_price_eur": null,
+          "discount_pct": null,
+          "source_type": "assortment"
+        }
+      ],
+      "best_price_store": "T-Market",
+      "best_price": 5.98,
+      "comparison_count": 1,
+      "product_id": "tmarket-колбас-тандем-хамбургски-300гр-300g",
+      "weight_grams": 300,
+      "weight_raw": "300гр",
+      "name": "Колбас ТАНДЕМ хамбургски 300гр",
+      "category": "other",
+      "emoji": "🛒",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "avg_price": 5.16,
+      "lowest_price": 3.89,
+      "lowest_price_date": "2026-11-09",
+      "price_history": [
+        [
+          "2026-05-16",
+          4.49,
+          5.98,
+          25
+        ],
+        [
+          "2026-10-22",
+          5.98,
+          null,
+          null
+        ],
+        [
+          "2026-11-09",
+          3.89,
+          5.98,
+          35
+        ],
+        [
+          "2026-11-10",
+          5.98,
+          null,
+          null
+        ],
+        [
+          "2026-11-30",
+          4.5,
+          5.98,
+          25
+        ],
+        [
+          "2026-12-01",
+          5.98,
+          null,
+          null
+        ],
+        [
+          "2026-12-08",
+          4.5,
+          5.98,
+          25
+        ],
+        [
+          "2026-12-15",
+          5.98,
+          null,
+          null
+        ]
+      ],
+      "price_seen_count": 8,
+      "price_signal": "wait",
+      "image": "https://tmarketonline.bg/cdn/img/products/39485/kolbas-tandem-hamburgski-300-g-698342bf822e5.jpeg?width=600&height=600&v=1777590031"
     },
     {
       "store": "Kaufland",
@@ -101948,6 +101561,208 @@ const OFFERS_DATA = {
       "price_signal": "buy"
     },
     {
+      "store": "T-Market",
+      "address": null,
+      "new_price": 6.12,
+      "new_price_eur": 3.13,
+      "old_price": null,
+      "old_price_eur": null,
+      "discount_pct": null,
+      "valid_from": null,
+      "valid_until": null,
+      "price_per_kg": 8.16,
+      "price_per_kg_eur": 4.17,
+      "source_type": "assortment",
+      "available_stores": [
+        "T-Market"
+      ],
+      "store_prices": [
+        {
+          "store": "T-Market",
+          "price": 6.12,
+          "price_eur": 3.13,
+          "old_price": null,
+          "old_price_eur": null,
+          "discount_pct": null,
+          "source_type": "assortment"
+        }
+      ],
+      "best_price_store": "T-Market",
+      "best_price": 6.12,
+      "comparison_count": 1,
+      "product_id": "tmarket-колбас-колбасо-хамбургски-750гр-750g",
+      "weight_grams": 750,
+      "weight_raw": "750гр",
+      "name": "Колбас КОЛБАСО хамбургски 750гр",
+      "category": "other",
+      "emoji": "🛒",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "avg_price": 5.14,
+      "lowest_price": 3.89,
+      "lowest_price_date": "2026-11-17",
+      "price_history": [
+        [
+          "2026-11-09",
+          5.98,
+          null,
+          null
+        ],
+        [
+          "2026-11-10",
+          6.12,
+          null,
+          null
+        ],
+        [
+          "2026-11-17",
+          3.89,
+          6.12,
+          36
+        ],
+        [
+          "2026-11-24",
+          6.12,
+          null,
+          null
+        ],
+        [
+          "2026-11-30",
+          4.6,
+          6.12,
+          25
+        ],
+        [
+          "2026-12-01",
+          6.12,
+          null,
+          null
+        ],
+        [
+          "2026-12-08",
+          3.89,
+          6.12,
+          36
+        ],
+        [
+          "2026-12-15",
+          6.12,
+          null,
+          null
+        ]
+      ],
+      "price_seen_count": 10,
+      "price_signal": "wait",
+      "image": "https://tmarketonline.bg/cdn/img/products/55708/kolbas-kolbaso-hamburski-500-g-6857b1923648c.jpeg?width=600&height=600&v=1777590015"
+    },
+    {
+      "store": "T-Market",
+      "address": null,
+      "new_price": 6.12,
+      "new_price_eur": 3.13,
+      "old_price": null,
+      "old_price_eur": null,
+      "discount_pct": null,
+      "valid_from": null,
+      "valid_until": null,
+      "price_per_kg": 8.16,
+      "price_per_kg_eur": 4.17,
+      "source_type": "assortment",
+      "available_stores": [
+        "T-Market"
+      ],
+      "store_prices": [
+        {
+          "store": "T-Market",
+          "price": 6.12,
+          "price_eur": 3.13,
+          "old_price": null,
+          "old_price_eur": null,
+          "discount_pct": null,
+          "source_type": "assortment"
+        }
+      ],
+      "best_price_store": "T-Market",
+      "best_price": 6.12,
+      "comparison_count": 1,
+      "product_id": "tmarket-колбас-колбасо-камчия-750гр-750g",
+      "weight_grams": 750,
+      "weight_raw": "750гр",
+      "name": "Колбас КОЛБАСО камчия 750гр",
+      "category": "other",
+      "emoji": "🛒",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "avg_price": 5.14,
+      "lowest_price": 3.89,
+      "lowest_price_date": "2026-11-17",
+      "price_history": [
+        [
+          "2026-11-09",
+          5.98,
+          null,
+          null
+        ],
+        [
+          "2026-11-10",
+          6.12,
+          null,
+          null
+        ],
+        [
+          "2026-11-17",
+          3.89,
+          6.12,
+          36
+        ],
+        [
+          "2026-11-24",
+          6.12,
+          null,
+          null
+        ],
+        [
+          "2026-11-30",
+          4.6,
+          6.12,
+          25
+        ],
+        [
+          "2026-12-01",
+          6.12,
+          null,
+          null
+        ],
+        [
+          "2026-12-08",
+          3.89,
+          6.12,
+          36
+        ],
+        [
+          "2026-12-15",
+          6.12,
+          null,
+          null
+        ]
+      ],
+      "price_seen_count": 10,
+      "price_signal": "wait",
+      "image": "https://tmarketonline.bg/cdn/img/products/55705/kolbas-kolbaso-kamcia-500-g-6857b208470ea.jpeg?width=600&height=600&v=1777590015"
+    },
+    {
       "store": "Kaufland",
       "address": null,
       "new_price": 6.19,
@@ -102506,77 +102321,6 @@ const OFFERS_DATA = {
       ],
       "price_seen_count": 1,
       "price_signal": "buy"
-    },
-    {
-      "store": "T-Market",
-      "address": null,
-      "new_price": 6.3,
-      "new_price_eur": 3.22,
-      "old_price": null,
-      "old_price_eur": null,
-      "discount_pct": null,
-      "valid_from": null,
-      "valid_until": null,
-      "price_per_kg": 84.0,
-      "price_per_kg_eur": 42.95,
-      "source_type": "assortment",
-      "available_stores": [
-        "T-Market"
-      ],
-      "store_prices": [
-        {
-          "store": "T-Market",
-          "price": 6.3,
-          "price_eur": 3.22,
-          "old_price": null,
-          "old_price_eur": null,
-          "discount_pct": null,
-          "source_type": "assortment"
-        }
-      ],
-      "best_price_store": "T-Market",
-      "best_price": 6.3,
-      "comparison_count": 1,
-      "product_id": "tmarket-паста-за-зъби-parodont-active-75мл-75g",
-      "weight_grams": 75,
-      "weight_raw": "75мл",
-      "name": "Паста за зъби PARODONT Active 75мл",
-      "image": "https://tmarketonline.bg/cdn/img/products/39315/pasta-za-zabi-astera-parodont-active-75-ml-image_5ea2ca470ba9e.png?width=1920&height=1920&v=1777589875",
-      "category": "hygiene",
-      "emoji": "🧴",
-      "is_food": false,
-      "is_junk": false,
-      "is_healthy": false,
-      "is_high_protein": false,
-      "is_good_carb": true,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": true,
-      "avg_price": 5.67,
-      "lowest_price": 4.4,
-      "lowest_price_date": "2026-10-22",
-      "price_history": [
-        [
-          "2026-05-16",
-          6.3,
-          null,
-          null
-        ],
-        [
-          "2026-10-22",
-          4.4,
-          6.3,
-          30
-        ],
-        [
-          "2026-11-10",
-          6.3,
-          null,
-          null
-        ]
-      ],
-      "price_seen_count": 3,
-      "price_signal": "wait"
     },
     {
       "store": "T-Market",
@@ -105273,6 +105017,83 @@ const OFFERS_DATA = {
     {
       "store": "T-Market",
       "address": null,
+      "new_price": 6.9,
+      "new_price_eur": 3.53,
+      "old_price": null,
+      "old_price_eur": null,
+      "discount_pct": null,
+      "valid_from": null,
+      "valid_until": null,
+      "price_per_kg": 92.0,
+      "price_per_kg_eur": 47.04,
+      "source_type": "assortment",
+      "available_stores": [
+        "T-Market"
+      ],
+      "store_prices": [
+        {
+          "store": "T-Market",
+          "price": 6.9,
+          "price_eur": 3.53,
+          "old_price": null,
+          "old_price_eur": null,
+          "discount_pct": null,
+          "source_type": "assortment"
+        }
+      ],
+      "best_price_store": "T-Market",
+      "best_price": 6.9,
+      "comparison_count": 1,
+      "product_id": "tmarket-паста-за-зъби-parodont-active-75мл-75g",
+      "weight_grams": 75,
+      "weight_raw": "75мл",
+      "name": "Паста за зъби PARODONT Active 75мл",
+      "image": "https://tmarketonline.bg/cdn/img/products/39315/pasta-za-zabi-astera-parodont-active-75-ml-image_5ea2ca470ba9e.png?width=1920&height=1920&v=1777589875",
+      "category": "hygiene",
+      "emoji": "🧴",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": true,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": true,
+      "avg_price": 5.97,
+      "lowest_price": 4.4,
+      "lowest_price_date": "2026-10-22",
+      "price_history": [
+        [
+          "2026-05-16",
+          6.3,
+          null,
+          null
+        ],
+        [
+          "2026-10-22",
+          4.4,
+          6.3,
+          30
+        ],
+        [
+          "2026-11-10",
+          6.3,
+          null,
+          null
+        ],
+        [
+          "2026-12-15",
+          6.9,
+          null,
+          null
+        ]
+      ],
+      "price_seen_count": 4,
+      "price_signal": "wait"
+    },
+    {
+      "store": "T-Market",
+      "address": null,
       "new_price": 6.94,
       "new_price_eur": 3.55,
       "old_price": 9.25,
@@ -107427,63 +107248,6 @@ const OFFERS_DATA = {
       "image": "https://kaufland.media.schwarz/is/image/schwarz/4063367005657_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA=="
     },
     {
-      "store": "T-Market",
-      "address": null,
-      "new_price": 7.45,
-      "new_price_eur": 3.81,
-      "old_price": null,
-      "old_price_eur": null,
-      "discount_pct": null,
-      "valid_from": null,
-      "valid_until": null,
-      "price_per_kg": null,
-      "price_per_kg_eur": null,
-      "source_type": "assortment",
-      "available_stores": [
-        "T-Market"
-      ],
-      "store_prices": [
-        {
-          "store": "T-Market",
-          "price": 7.45,
-          "price_eur": 3.81,
-          "old_price": null,
-          "old_price_eur": null,
-          "discount_pct": null,
-          "source_type": "assortment"
-        }
-      ],
-      "best_price_store": "T-Market",
-      "best_price": 7.45,
-      "comparison_count": 1,
-      "product_id": "tmarket-тоал-хартия-maliva-atlantic-3пл-8бр",
-      "name": "Тоал.хартия MALIVA Atlantic 3пл 8бр",
-      "category": "other",
-      "emoji": "🛒",
-      "is_food": false,
-      "is_junk": false,
-      "is_healthy": false,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "avg_price": 7.45,
-      "lowest_price": 7.45,
-      "lowest_price_date": "2026-05-16",
-      "price_history": [
-        [
-          "2026-05-16",
-          7.45,
-          null,
-          null
-        ]
-      ],
-      "price_seen_count": 1,
-      "price_signal": "buy",
-      "image": "https://api.bulmag.org/thumbnails/25919708a9694110d1c3d897d2578fe1.png"
-    },
-    {
       "store": "Kaufland",
       "address": null,
       "new_price": 7.49,
@@ -108169,6 +107933,237 @@ const OFFERS_DATA = {
     {
       "store": "T-Market",
       "address": null,
+      "new_price": 7.53,
+      "new_price_eur": 3.85,
+      "old_price": 11.99,
+      "old_price_eur": 6.13,
+      "discount_pct": 37,
+      "valid_from": "2026-12-15",
+      "valid_until": "2026-12-21",
+      "price_per_kg": 17.11,
+      "price_per_kg_eur": 8.75,
+      "source_type": "promo",
+      "available_stores": [
+        "T-Market"
+      ],
+      "store_prices": [
+        {
+          "store": "T-Market",
+          "price": 7.53,
+          "price_eur": 3.85,
+          "old_price": 11.99,
+          "old_price_eur": 6.13,
+          "discount_pct": 37,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "T-Market",
+      "best_price": 7.53,
+      "comparison_count": 1,
+      "product_id": "tmarket-шампоан-syoss-keratin-440мл-440g",
+      "weight_grams": 440,
+      "weight_raw": "440мл",
+      "name": "Шампоан SYOSS Keratin 440мл",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/631_00083965?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "hygiene",
+      "emoji": "🧴",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": true,
+      "avg_price": 7.88,
+      "lowest_price": 5.99,
+      "lowest_price_date": "2026-05-16",
+      "price_history": [
+        [
+          "2026-05-16",
+          5.99,
+          11.99,
+          50
+        ],
+        [
+          "2026-10-22",
+          6.0,
+          11.99,
+          50
+        ],
+        [
+          "2026-11-16",
+          11.99,
+          null,
+          null
+        ],
+        [
+          "2026-12-15",
+          7.53,
+          11.99,
+          37
+        ]
+      ],
+      "price_seen_count": 4,
+      "price_signal": "normal"
+    },
+    {
+      "store": "T-Market",
+      "address": null,
+      "new_price": 7.53,
+      "new_price_eur": 3.85,
+      "old_price": 11.99,
+      "old_price_eur": 6.13,
+      "discount_pct": 37,
+      "valid_from": "2026-12-15",
+      "valid_until": "2026-12-21",
+      "price_per_kg": 17.11,
+      "price_per_kg_eur": 8.75,
+      "source_type": "promo",
+      "available_stores": [
+        "T-Market"
+      ],
+      "store_prices": [
+        {
+          "store": "T-Market",
+          "price": 7.53,
+          "price_eur": 3.85,
+          "old_price": 11.99,
+          "old_price_eur": 6.13,
+          "discount_pct": 37,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "T-Market",
+      "best_price": 7.53,
+      "comparison_count": 1,
+      "product_id": "tmarket-шампоан-syoss-anti-dandruff-440мл-440g",
+      "weight_grams": 440,
+      "weight_raw": "440мл",
+      "name": "Шампоан SYOSS Anti Dandruff 440мл",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/631_00083965?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "hygiene",
+      "emoji": "🧴",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": true,
+      "avg_price": 7.88,
+      "lowest_price": 5.99,
+      "lowest_price_date": "2026-05-16",
+      "price_history": [
+        [
+          "2026-05-16",
+          5.99,
+          11.99,
+          50
+        ],
+        [
+          "2026-10-22",
+          6.0,
+          11.99,
+          50
+        ],
+        [
+          "2026-11-16",
+          11.99,
+          null,
+          null
+        ],
+        [
+          "2026-12-15",
+          7.53,
+          11.99,
+          37
+        ]
+      ],
+      "price_seen_count": 4,
+      "price_signal": "normal"
+    },
+    {
+      "store": "T-Market",
+      "address": null,
+      "new_price": 7.53,
+      "new_price_eur": 3.85,
+      "old_price": 11.99,
+      "old_price_eur": 6.13,
+      "discount_pct": 37,
+      "valid_from": "2026-12-15",
+      "valid_until": "2026-12-21",
+      "price_per_kg": 17.11,
+      "price_per_kg_eur": 8.75,
+      "source_type": "promo",
+      "available_stores": [
+        "T-Market"
+      ],
+      "store_prices": [
+        {
+          "store": "T-Market",
+          "price": 7.53,
+          "price_eur": 3.85,
+          "old_price": 11.99,
+          "old_price_eur": 6.13,
+          "discount_pct": 37,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "T-Market",
+      "best_price": 7.53,
+      "comparison_count": 1,
+      "product_id": "tmarket-шампоан-syoss-intense-plex-440мл-440g",
+      "weight_grams": 440,
+      "weight_raw": "440мл",
+      "name": "Шампоан SYOSS Intense Plex 440мл",
+      "image": "https://tmarketonline.bg/cdn/img/products/56140/sampoan-syoss-intense-plex-440ml-686c35c7c774b.jpeg?width=1920&height=1920&v=1777590021",
+      "category": "hygiene",
+      "emoji": "🧴",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": true,
+      "avg_price": 7.88,
+      "lowest_price": 5.99,
+      "lowest_price_date": "2026-05-16",
+      "price_history": [
+        [
+          "2026-05-16",
+          5.99,
+          11.99,
+          50
+        ],
+        [
+          "2026-10-22",
+          6.0,
+          11.99,
+          50
+        ],
+        [
+          "2026-11-16",
+          11.99,
+          null,
+          null
+        ],
+        [
+          "2026-12-15",
+          7.53,
+          11.99,
+          37
+        ]
+      ],
+      "price_seen_count": 4,
+      "price_signal": "normal"
+    },
+    {
+      "store": "T-Market",
+      "address": null,
       "new_price": 7.55,
       "new_price_eur": 3.86,
       "old_price": 12.6,
@@ -108619,273 +108614,6 @@ const OFFERS_DATA = {
     {
       "store": "T-Market",
       "address": null,
-      "new_price": 7.8,
-      "new_price_eur": 3.99,
-      "old_price": 13.89,
-      "old_price_eur": 7.1,
-      "discount_pct": 44,
-      "valid_from": "2026-12-08",
-      "valid_until": "2026-12-14",
-      "price_per_kg": 10.4,
-      "price_per_kg_eur": 5.32,
-      "source_type": "promo",
-      "available_stores": [
-        "T-Market"
-      ],
-      "store_prices": [
-        {
-          "store": "T-Market",
-          "price": 7.8,
-          "price_eur": 3.99,
-          "old_price": 13.89,
-          "old_price_eur": 7.1,
-          "discount_pct": 44,
-          "source_type": "promo"
-        }
-      ],
-      "best_price_store": "T-Market",
-      "best_price": 7.8,
-      "comparison_count": 1,
-      "product_id": "tmarket-вино-emine-совиньон-блан-13-5-750мл-750g",
-      "weight_grams": 750,
-      "weight_raw": "750мл",
-      "name": "Вино EMINE Совиньон блан 13.5% 750мл",
-      "image": "https://tmarketonline.bg/cdn/img/products/56220/vino-emine-sovinon-blan-13-5--750ml-6981dd72377f3.webp?width=600&height=600&v=1777590031",
-      "category": "drinks",
-      "emoji": "🍺",
-      "is_food": false,
-      "is_junk": false,
-      "is_healthy": false,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "avg_price": 11.97,
-      "lowest_price": 7.8,
-      "lowest_price_date": "2026-11-09",
-      "price_history": [
-        [
-          "2026-04-20",
-          14.98,
-          null,
-          null
-        ],
-        [
-          "2026-05-16",
-          13.48,
-          null,
-          null
-        ],
-        [
-          "2026-10-22",
-          13.89,
-          null,
-          null
-        ],
-        [
-          "2026-11-09",
-          7.8,
-          13.89,
-          44
-        ],
-        [
-          "2026-11-10",
-          13.89,
-          null,
-          null
-        ],
-        [
-          "2026-12-08",
-          7.8,
-          13.89,
-          44
-        ]
-      ],
-      "price_seen_count": 6,
-      "price_signal": "buy"
-    },
-    {
-      "store": "T-Market",
-      "address": null,
-      "new_price": 7.8,
-      "new_price_eur": 3.99,
-      "old_price": 13.89,
-      "old_price_eur": 7.1,
-      "discount_pct": 44,
-      "valid_from": "2026-12-08",
-      "valid_until": "2026-12-14",
-      "price_per_kg": 10.4,
-      "price_per_kg_eur": 5.32,
-      "source_type": "promo",
-      "available_stores": [
-        "T-Market"
-      ],
-      "store_prices": [
-        {
-          "store": "T-Market",
-          "price": 7.8,
-          "price_eur": 3.99,
-          "old_price": 13.89,
-          "old_price_eur": 7.1,
-          "discount_pct": 44,
-          "source_type": "promo"
-        }
-      ],
-      "best_price_store": "T-Market",
-      "best_price": 7.8,
-      "comparison_count": 1,
-      "product_id": "tmarket-вино-emine-шардоне-резерва-13-5-750мл-750g",
-      "weight_grams": 750,
-      "weight_raw": "750мл",
-      "name": "Вино EMINE Шардоне резерва 13.5% 750мл",
-      "image": "https://tmarketonline.bg/cdn/img/products/55859/vino-emine-sardone-rezerva-13-5--750ml-68684a184bf90.png?width=600&height=600&v=1777590024",
-      "category": "drinks",
-      "emoji": "🍺",
-      "is_food": false,
-      "is_junk": false,
-      "is_healthy": false,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "avg_price": 11.97,
-      "lowest_price": 7.8,
-      "lowest_price_date": "2026-11-09",
-      "price_history": [
-        [
-          "2026-04-20",
-          14.98,
-          null,
-          null
-        ],
-        [
-          "2026-05-16",
-          13.48,
-          null,
-          null
-        ],
-        [
-          "2026-10-22",
-          13.89,
-          null,
-          null
-        ],
-        [
-          "2026-11-09",
-          7.8,
-          13.89,
-          44
-        ],
-        [
-          "2026-11-10",
-          13.89,
-          null,
-          null
-        ],
-        [
-          "2026-12-08",
-          7.8,
-          13.89,
-          44
-        ]
-      ],
-      "price_seen_count": 6,
-      "price_signal": "buy"
-    },
-    {
-      "store": "T-Market",
-      "address": null,
-      "new_price": 7.8,
-      "new_price_eur": 3.99,
-      "old_price": 13.89,
-      "old_price_eur": 7.1,
-      "discount_pct": 44,
-      "valid_from": "2026-12-08",
-      "valid_until": "2026-12-14",
-      "price_per_kg": 10.4,
-      "price_per_kg_eur": 5.32,
-      "source_type": "promo",
-      "available_stores": [
-        "T-Market"
-      ],
-      "store_prices": [
-        {
-          "store": "T-Market",
-          "price": 7.8,
-          "price_eur": 3.99,
-          "old_price": 13.89,
-          "old_price_eur": 7.1,
-          "discount_pct": 44,
-          "source_type": "promo"
-        }
-      ],
-      "best_price_store": "T-Market",
-      "best_price": 7.8,
-      "comparison_count": 1,
-      "product_id": "tmarket-вино-emine-каберне-сов-мерло12-750мл-750g",
-      "weight_grams": 750,
-      "weight_raw": "750мл",
-      "name": "Вино EMINE Каберне Сов.&Мерло12%750мл",
-      "image": "https://tmarketonline.bg/cdn/img/products/56219/vino-emine-kaberne-sov-merlo12-750ml-6981dc7056b07.webp?width=600&height=600&v=1777590031",
-      "category": "drinks",
-      "emoji": "🍺",
-      "is_food": false,
-      "is_junk": false,
-      "is_healthy": false,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "avg_price": 11.97,
-      "lowest_price": 7.8,
-      "lowest_price_date": "2026-11-09",
-      "price_history": [
-        [
-          "2026-04-20",
-          14.98,
-          null,
-          null
-        ],
-        [
-          "2026-05-16",
-          13.48,
-          null,
-          null
-        ],
-        [
-          "2026-10-22",
-          13.89,
-          null,
-          null
-        ],
-        [
-          "2026-11-09",
-          7.8,
-          13.89,
-          44
-        ],
-        [
-          "2026-11-10",
-          13.89,
-          null,
-          null
-        ],
-        [
-          "2026-12-08",
-          7.8,
-          13.89,
-          44
-        ]
-      ],
-      "price_seen_count": 6,
-      "price_signal": "buy"
-    },
-    {
-      "store": "T-Market",
-      "address": null,
       "new_price": 7.84,
       "new_price_eur": 4.01,
       "old_price": null,
@@ -108953,6 +108681,172 @@ const OFFERS_DATA = {
       "price_seen_count": 3,
       "price_signal": "wait",
       "image": "https://tmarketonline.bg/cdn/img/products/47798/lutenica-velika-klasiceska-finosml--525g-image_617fb49d32bb2.jpeg?width=600&height=600&v=1777589949"
+    },
+    {
+      "store": "T-Market",
+      "address": null,
+      "new_price": 7.84,
+      "new_price_eur": 4.01,
+      "old_price": null,
+      "old_price_eur": null,
+      "discount_pct": null,
+      "valid_from": null,
+      "valid_until": null,
+      "price_per_kg": 8.71,
+      "price_per_kg_eur": 4.45,
+      "source_type": "assortment",
+      "available_stores": [
+        "T-Market"
+      ],
+      "store_prices": [
+        {
+          "store": "T-Market",
+          "price": 7.84,
+          "price_eur": 4.01,
+          "old_price": null,
+          "old_price_eur": null,
+          "discount_pct": null,
+          "source_type": "assortment"
+        }
+      ],
+      "best_price_store": "T-Market",
+      "best_price": 7.84,
+      "comparison_count": 1,
+      "product_id": "tmarket-препарат-за-съдове-fairy-pom-oran-900мл-900g",
+      "weight_grams": 900,
+      "weight_raw": "900мл",
+      "name": "Препарат за съдове FAIRY Pom&Oran 900мл",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/00045043?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "household",
+      "emoji": "🧹",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": true,
+      "is_long_lasting": true,
+      "avg_price": 6.93,
+      "lowest_price": 5.57,
+      "lowest_price_date": "2026-11-10",
+      "price_history": [
+        [
+          "2026-05-16",
+          7.84,
+          null,
+          null
+        ],
+        [
+          "2026-11-10",
+          5.57,
+          7.84,
+          29
+        ],
+        [
+          "2026-11-17",
+          7.84,
+          null,
+          null
+        ],
+        [
+          "2026-12-08",
+          5.57,
+          7.84,
+          29
+        ],
+        [
+          "2026-12-15",
+          7.84,
+          null,
+          null
+        ]
+      ],
+      "price_seen_count": 5,
+      "price_signal": "wait"
+    },
+    {
+      "store": "T-Market",
+      "address": null,
+      "new_price": 7.84,
+      "new_price_eur": 4.01,
+      "old_price": null,
+      "old_price_eur": null,
+      "discount_pct": null,
+      "valid_from": null,
+      "valid_until": null,
+      "price_per_kg": 8.71,
+      "price_per_kg_eur": 4.45,
+      "source_type": "assortment",
+      "available_stores": [
+        "T-Market"
+      ],
+      "store_prices": [
+        {
+          "store": "T-Market",
+          "price": 7.84,
+          "price_eur": 4.01,
+          "old_price": null,
+          "old_price_eur": null,
+          "discount_pct": null,
+          "source_type": "assortment"
+        }
+      ],
+      "best_price_store": "T-Market",
+      "best_price": 7.84,
+      "comparison_count": 1,
+      "product_id": "tmarket-препарат-за-съдове-fairy-lemon-900мл-900g",
+      "weight_grams": 900,
+      "weight_raw": "900мл",
+      "name": "Препарат за съдове FAIRY Lemon 900мл",
+      "image": "https://tmarketonline.bg/cdn/img/products/55735/preparat-za-sadove-fairy-lemon-2x750-ml-68587b60b40af.jpeg?width=1920&height=1920&v=1777590016",
+      "category": "household",
+      "emoji": "🧹",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": true,
+      "is_long_lasting": true,
+      "avg_price": 6.93,
+      "lowest_price": 5.57,
+      "lowest_price_date": "2026-11-10",
+      "price_history": [
+        [
+          "2026-05-16",
+          7.84,
+          null,
+          null
+        ],
+        [
+          "2026-11-10",
+          5.57,
+          7.84,
+          29
+        ],
+        [
+          "2026-11-17",
+          7.84,
+          null,
+          null
+        ],
+        [
+          "2026-12-08",
+          5.57,
+          7.84,
+          29
+        ],
+        [
+          "2026-12-15",
+          7.84,
+          null,
+          null
+        ]
+      ],
+      "price_seen_count": 5,
+      "price_signal": "wait"
     },
     {
       "store": "T-Market",
@@ -111655,87 +111549,6 @@ const OFFERS_DATA = {
       "discount_pct": null,
       "valid_from": null,
       "valid_until": null,
-      "price_per_kg": null,
-      "price_per_kg_eur": null,
-      "source_type": "assortment",
-      "available_stores": [
-        "T-Market"
-      ],
-      "store_prices": [
-        {
-          "store": "T-Market",
-          "price": 8.0,
-          "price_eur": 4.09,
-          "old_price": null,
-          "old_price_eur": null,
-          "discount_pct": null,
-          "source_type": "assortment"
-        }
-      ],
-      "best_price_store": "T-Market",
-      "best_price": 8.0,
-      "comparison_count": 1,
-      "product_id": "tmarket-тоал-хартия-familia-magic-fl-3пл-8бр",
-      "name": "Тоал.хартия FAMILIA Magic Fl.3пл 8бр.",
-      "category": "other",
-      "emoji": "🛒",
-      "is_food": false,
-      "is_junk": false,
-      "is_healthy": false,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "avg_price": 6.3,
-      "lowest_price": 4.0,
-      "lowest_price_date": "2026-05-16",
-      "price_history": [
-        [
-          "2026-05-16",
-          4.0,
-          8.0,
-          50
-        ],
-        [
-          "2026-10-22",
-          6.83,
-          8.0,
-          15
-        ],
-        [
-          "2026-11-09",
-          8.0,
-          null,
-          null
-        ],
-        [
-          "2026-11-10",
-          4.67,
-          8.0,
-          42
-        ],
-        [
-          "2026-12-07",
-          8.0,
-          null,
-          null
-        ]
-      ],
-      "price_seen_count": 5,
-      "price_signal": "wait",
-      "image": "https://api.bulmag.org/thumbnails/25919708a9694110d1c3d897d2578fe1.png"
-    },
-    {
-      "store": "T-Market",
-      "address": null,
-      "new_price": 8.0,
-      "new_price_eur": 4.09,
-      "old_price": null,
-      "old_price_eur": null,
-      "discount_pct": null,
-      "valid_from": null,
-      "valid_until": null,
       "price_per_kg": 20.0,
       "price_per_kg_eur": 10.23,
       "source_type": "assortment",
@@ -111867,81 +111680,6 @@ const OFFERS_DATA = {
       ],
       "price_seen_count": 3,
       "price_signal": "wait"
-    },
-    {
-      "store": "T-Market",
-      "address": null,
-      "new_price": 8.0,
-      "new_price_eur": 4.09,
-      "old_price": null,
-      "old_price_eur": null,
-      "discount_pct": null,
-      "valid_from": null,
-      "valid_until": null,
-      "price_per_kg": null,
-      "price_per_kg_eur": null,
-      "source_type": "assortment",
-      "available_stores": [
-        "T-Market"
-      ],
-      "store_prices": [
-        {
-          "store": "T-Market",
-          "price": 8.0,
-          "price_eur": 4.09,
-          "old_price": null,
-          "old_price_eur": null,
-          "discount_pct": null,
-          "source_type": "assortment"
-        }
-      ],
-      "best_price_store": "T-Market",
-      "best_price": 8.0,
-      "comparison_count": 1,
-      "product_id": "tmarket-тоал-хартия-familia-бяла-3пл-8бр",
-      "name": "Тоал.хартия FAMILIA бяла 3пл 8бр.",
-      "category": "other",
-      "emoji": "🛒",
-      "is_food": false,
-      "is_junk": false,
-      "is_healthy": false,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "avg_price": 6.17,
-      "lowest_price": 4.0,
-      "lowest_price_date": "2026-05-16",
-      "price_history": [
-        [
-          "2026-05-16",
-          4.0,
-          8.0,
-          50
-        ],
-        [
-          "2026-10-22",
-          8.0,
-          null,
-          null
-        ],
-        [
-          "2026-11-10",
-          4.67,
-          8.0,
-          42
-        ],
-        [
-          "2026-12-07",
-          8.0,
-          null,
-          null
-        ]
-      ],
-      "price_seen_count": 4,
-      "price_signal": "wait",
-      "image": "https://api.bulmag.org/thumbnails/502e2a38cbbd88f2c26f170a108cbf96.png"
     },
     {
       "store": "Kaufland",
@@ -115104,136 +114842,6 @@ const OFFERS_DATA = {
       "price_signal": "wait"
     },
     {
-      "store": "T-Market",
-      "address": null,
-      "new_price": 9.15,
-      "new_price_eur": 4.68,
-      "old_price": null,
-      "old_price_eur": null,
-      "discount_pct": null,
-      "valid_from": null,
-      "valid_until": null,
-      "price_per_kg": 23.46,
-      "price_per_kg_eur": 11.99,
-      "source_type": "assortment",
-      "available_stores": [
-        "T-Market"
-      ],
-      "store_prices": [
-        {
-          "store": "T-Market",
-          "price": 9.15,
-          "price_eur": 4.68,
-          "old_price": null,
-          "old_price_eur": null,
-          "discount_pct": null,
-          "source_type": "assortment"
-        }
-      ],
-      "best_price_store": "T-Market",
-      "best_price": 9.15,
-      "comparison_count": 1,
-      "product_id": "tmarket-шампоан-здраве-актив-активен-въглен390мл-390g",
-      "weight_grams": 390,
-      "weight_raw": "390мл",
-      "name": "Шампоан ЗДРАВЕ Актив Активен въглен390мл",
-      "image": "https://kaufland.media.schwarz/is/image/schwarz/3800013535745_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
-      "category": "hygiene",
-      "emoji": "🧴",
-      "is_food": false,
-      "is_junk": false,
-      "is_healthy": false,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": true,
-      "is_bulk_worthy": false,
-      "is_long_lasting": true,
-      "avg_price": 8.28,
-      "lowest_price": 7.41,
-      "lowest_price_date": "2026-05-16",
-      "price_history": [
-        [
-          "2026-05-16",
-          7.41,
-          9.15,
-          19
-        ],
-        [
-          "2026-10-22",
-          9.15,
-          null,
-          null
-        ]
-      ],
-      "price_seen_count": 2,
-      "price_signal": "wait"
-    },
-    {
-      "store": "T-Market",
-      "address": null,
-      "new_price": 9.15,
-      "new_price_eur": 4.68,
-      "old_price": null,
-      "old_price_eur": null,
-      "discount_pct": null,
-      "valid_from": null,
-      "valid_until": null,
-      "price_per_kg": 23.46,
-      "price_per_kg_eur": 11.99,
-      "source_type": "assortment",
-      "available_stores": [
-        "T-Market"
-      ],
-      "store_prices": [
-        {
-          "store": "T-Market",
-          "price": 9.15,
-          "price_eur": 4.68,
-          "old_price": null,
-          "old_price_eur": null,
-          "discount_pct": null,
-          "source_type": "assortment"
-        }
-      ],
-      "best_price_store": "T-Market",
-      "best_price": 9.15,
-      "comparison_count": 1,
-      "product_id": "tmarket-шампоан-здраве-актив-пантенол-хинин390мл-390g",
-      "weight_grams": 390,
-      "weight_raw": "390мл",
-      "name": "Шампоан ЗДРАВЕ Актив Пантенол&Хинин390мл",
-      "image": "https://kaufland.media.schwarz/is/image/schwarz/20872138?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
-      "category": "hygiene",
-      "emoji": "🧴",
-      "is_food": false,
-      "is_junk": false,
-      "is_healthy": false,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": true,
-      "avg_price": 8.28,
-      "lowest_price": 7.41,
-      "lowest_price_date": "2026-05-16",
-      "price_history": [
-        [
-          "2026-05-16",
-          7.41,
-          9.15,
-          19
-        ],
-        [
-          "2026-10-22",
-          9.15,
-          null,
-          null
-        ]
-      ],
-      "price_seen_count": 2,
-      "price_signal": "wait"
-    },
-    {
       "store": "Kaufland",
       "address": null,
       "new_price": 9.19,
@@ -115987,6 +115595,148 @@ const OFFERS_DATA = {
       ],
       "price_seen_count": 2,
       "price_signal": "buy"
+    },
+    {
+      "store": "T-Market",
+      "address": null,
+      "new_price": 9.94,
+      "new_price_eur": 5.08,
+      "old_price": null,
+      "old_price_eur": null,
+      "discount_pct": null,
+      "valid_from": null,
+      "valid_until": null,
+      "price_per_kg": 25.49,
+      "price_per_kg_eur": 13.03,
+      "source_type": "assortment",
+      "available_stores": [
+        "T-Market"
+      ],
+      "store_prices": [
+        {
+          "store": "T-Market",
+          "price": 9.94,
+          "price_eur": 5.08,
+          "old_price": null,
+          "old_price_eur": null,
+          "discount_pct": null,
+          "source_type": "assortment"
+        }
+      ],
+      "best_price_store": "T-Market",
+      "best_price": 9.94,
+      "comparison_count": 1,
+      "product_id": "tmarket-шампоан-здраве-актив-активен-въглен390мл-390g",
+      "weight_grams": 390,
+      "weight_raw": "390мл",
+      "name": "Шампоан ЗДРАВЕ Актив Активен въглен390мл",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/3800013535745_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "hygiene",
+      "emoji": "🧴",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": true,
+      "is_bulk_worthy": false,
+      "is_long_lasting": true,
+      "avg_price": 8.83,
+      "lowest_price": 7.41,
+      "lowest_price_date": "2026-05-16",
+      "price_history": [
+        [
+          "2026-05-16",
+          7.41,
+          9.15,
+          19
+        ],
+        [
+          "2026-10-22",
+          9.15,
+          null,
+          null
+        ],
+        [
+          "2026-12-15",
+          9.94,
+          null,
+          null
+        ]
+      ],
+      "price_seen_count": 3,
+      "price_signal": "wait"
+    },
+    {
+      "store": "T-Market",
+      "address": null,
+      "new_price": 9.94,
+      "new_price_eur": 5.08,
+      "old_price": null,
+      "old_price_eur": null,
+      "discount_pct": null,
+      "valid_from": null,
+      "valid_until": null,
+      "price_per_kg": 25.49,
+      "price_per_kg_eur": 13.03,
+      "source_type": "assortment",
+      "available_stores": [
+        "T-Market"
+      ],
+      "store_prices": [
+        {
+          "store": "T-Market",
+          "price": 9.94,
+          "price_eur": 5.08,
+          "old_price": null,
+          "old_price_eur": null,
+          "discount_pct": null,
+          "source_type": "assortment"
+        }
+      ],
+      "best_price_store": "T-Market",
+      "best_price": 9.94,
+      "comparison_count": 1,
+      "product_id": "tmarket-шампоан-здраве-актив-пантенол-хинин390мл-390g",
+      "weight_grams": 390,
+      "weight_raw": "390мл",
+      "name": "Шампоан ЗДРАВЕ Актив Пантенол&Хинин390мл",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/20872138?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+      "category": "hygiene",
+      "emoji": "🧴",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": true,
+      "avg_price": 8.83,
+      "lowest_price": 7.41,
+      "lowest_price_date": "2026-05-16",
+      "price_history": [
+        [
+          "2026-05-16",
+          7.41,
+          9.15,
+          19
+        ],
+        [
+          "2026-10-22",
+          9.15,
+          null,
+          null
+        ],
+        [
+          "2026-12-15",
+          9.94,
+          null,
+          null
+        ]
+      ],
+      "price_seen_count": 3,
+      "price_signal": "wait"
     },
     {
       "store": "Kaufland",
@@ -119735,77 +119485,6 @@ const OFFERS_DATA = {
       "price_signal": "buy"
     },
     {
-      "store": "T-Market",
-      "address": null,
-      "new_price": 10.54,
-      "new_price_eur": 5.39,
-      "old_price": null,
-      "old_price_eur": null,
-      "discount_pct": null,
-      "valid_from": null,
-      "valid_until": null,
-      "price_per_kg": 140.53,
-      "price_per_kg_eur": 71.85,
-      "source_type": "assortment",
-      "available_stores": [
-        "T-Market"
-      ],
-      "store_prices": [
-        {
-          "store": "T-Market",
-          "price": 10.54,
-          "price_eur": 5.39,
-          "old_price": null,
-          "old_price_eur": null,
-          "discount_pct": null,
-          "source_type": "assortment"
-        }
-      ],
-      "best_price_store": "T-Market",
-      "best_price": 10.54,
-      "comparison_count": 1,
-      "product_id": "tmarket-паста-за-зъби-elmex-sensitive-prof-75мл-75g",
-      "weight_grams": 75,
-      "weight_raw": "75мл",
-      "name": "Паста за зъби ELMEX Sensitive Prof. 75мл",
-      "image": "https://tmarketonline.bg/cdn/img/products/55015/pasta-za-zabi-elmex-sensitive-75-ml-673e6655c51d5.jpeg?width=1920&height=1920&v=1777590010",
-      "category": "hygiene",
-      "emoji": "🧴",
-      "is_food": false,
-      "is_junk": false,
-      "is_healthy": false,
-      "is_high_protein": false,
-      "is_good_carb": true,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": true,
-      "avg_price": 9.84,
-      "lowest_price": 8.43,
-      "lowest_price_date": "2026-11-10",
-      "price_history": [
-        [
-          "2026-05-16",
-          10.54,
-          null,
-          null
-        ],
-        [
-          "2026-11-10",
-          8.43,
-          10.54,
-          20
-        ],
-        [
-          "2026-12-07",
-          10.54,
-          null,
-          null
-        ]
-      ],
-      "price_seen_count": 3,
-      "price_signal": "normal"
-    },
-    {
       "store": "Kaufland",
       "address": null,
       "new_price": 10.59,
@@ -122065,6 +121744,99 @@ const OFFERS_DATA = {
       "address": null,
       "new_price": 11.72,
       "new_price_eur": 5.99,
+      "old_price": 12.93,
+      "old_price_eur": 6.61,
+      "discount_pct": 9,
+      "valid_from": "2026-12-15",
+      "valid_until": "2026-12-21",
+      "price_per_kg": null,
+      "price_per_kg_eur": null,
+      "source_type": "promo",
+      "available_stores": [
+        "T-Market"
+      ],
+      "store_prices": [
+        {
+          "store": "T-Market",
+          "price": 11.72,
+          "price_eur": 5.99,
+          "old_price": 12.93,
+          "old_price_eur": 6.61,
+          "discount_pct": 9,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "T-Market",
+      "best_price": 11.72,
+      "comparison_count": 1,
+      "product_id": "tmarket-св-врат-с-кост-нас-кг-пр-българия",
+      "name": "Св. врат с кост нас.кг пр.България",
+      "category": "other",
+      "emoji": "🛒",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "avg_price": 12.19,
+      "lowest_price": 11.13,
+      "lowest_price_date": "2026-10-22",
+      "price_history": [
+        [
+          "2026-05-16",
+          12.6,
+          null,
+          null
+        ],
+        [
+          "2026-10-22",
+          11.13,
+          12.6,
+          12
+        ],
+        [
+          "2026-11-09",
+          12.6,
+          null,
+          null
+        ],
+        [
+          "2026-11-10",
+          11.72,
+          12.6,
+          7
+        ],
+        [
+          "2026-11-17",
+          12.6,
+          null,
+          null
+        ],
+        [
+          "2026-12-07",
+          12.93,
+          null,
+          null
+        ],
+        [
+          "2026-12-15",
+          11.72,
+          12.93,
+          9
+        ]
+      ],
+      "price_seen_count": 7,
+      "price_signal": "normal",
+      "image": "https://tmarketonline.bg/cdn/img/products/48902/sv--pusen-vrat-kolbaso-nas-kg-6304ce87cc932.jpeg?width=600&height=600&v=1777589955"
+    },
+    {
+      "store": "T-Market",
+      "address": null,
+      "new_price": 11.72,
+      "new_price_eur": 5.99,
       "old_price": 13.96,
       "old_price_eur": 7.14,
       "discount_pct": 16,
@@ -122969,219 +122741,6 @@ const OFFERS_DATA = {
     {
       "store": "T-Market",
       "address": null,
-      "new_price": 11.99,
-      "new_price_eur": 6.13,
-      "old_price": null,
-      "old_price_eur": null,
-      "discount_pct": null,
-      "valid_from": null,
-      "valid_until": null,
-      "price_per_kg": 27.25,
-      "price_per_kg_eur": 13.93,
-      "source_type": "assortment",
-      "available_stores": [
-        "T-Market"
-      ],
-      "store_prices": [
-        {
-          "store": "T-Market",
-          "price": 11.99,
-          "price_eur": 6.13,
-          "old_price": null,
-          "old_price_eur": null,
-          "discount_pct": null,
-          "source_type": "assortment"
-        }
-      ],
-      "best_price_store": "T-Market",
-      "best_price": 11.99,
-      "comparison_count": 1,
-      "product_id": "tmarket-шампоан-syoss-keratin-440мл-440g",
-      "weight_grams": 440,
-      "weight_raw": "440мл",
-      "name": "Шампоан SYOSS Keratin 440мл",
-      "image": "https://kaufland.media.schwarz/is/image/schwarz/631_00083965?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
-      "category": "hygiene",
-      "emoji": "🧴",
-      "is_food": false,
-      "is_junk": false,
-      "is_healthy": false,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": true,
-      "avg_price": 7.99,
-      "lowest_price": 5.99,
-      "lowest_price_date": "2026-05-16",
-      "price_history": [
-        [
-          "2026-05-16",
-          5.99,
-          11.99,
-          50
-        ],
-        [
-          "2026-10-22",
-          6.0,
-          11.99,
-          50
-        ],
-        [
-          "2026-11-16",
-          11.99,
-          null,
-          null
-        ]
-      ],
-      "price_seen_count": 3,
-      "price_signal": "wait"
-    },
-    {
-      "store": "T-Market",
-      "address": null,
-      "new_price": 11.99,
-      "new_price_eur": 6.13,
-      "old_price": null,
-      "old_price_eur": null,
-      "discount_pct": null,
-      "valid_from": null,
-      "valid_until": null,
-      "price_per_kg": 27.25,
-      "price_per_kg_eur": 13.93,
-      "source_type": "assortment",
-      "available_stores": [
-        "T-Market"
-      ],
-      "store_prices": [
-        {
-          "store": "T-Market",
-          "price": 11.99,
-          "price_eur": 6.13,
-          "old_price": null,
-          "old_price_eur": null,
-          "discount_pct": null,
-          "source_type": "assortment"
-        }
-      ],
-      "best_price_store": "T-Market",
-      "best_price": 11.99,
-      "comparison_count": 1,
-      "product_id": "tmarket-шампоан-syoss-anti-dandruff-440мл-440g",
-      "weight_grams": 440,
-      "weight_raw": "440мл",
-      "name": "Шампоан SYOSS Anti Dandruff 440мл",
-      "image": "https://kaufland.media.schwarz/is/image/schwarz/631_00083965?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
-      "category": "hygiene",
-      "emoji": "🧴",
-      "is_food": false,
-      "is_junk": false,
-      "is_healthy": false,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": true,
-      "avg_price": 7.99,
-      "lowest_price": 5.99,
-      "lowest_price_date": "2026-05-16",
-      "price_history": [
-        [
-          "2026-05-16",
-          5.99,
-          11.99,
-          50
-        ],
-        [
-          "2026-10-22",
-          6.0,
-          11.99,
-          50
-        ],
-        [
-          "2026-11-16",
-          11.99,
-          null,
-          null
-        ]
-      ],
-      "price_seen_count": 3,
-      "price_signal": "wait"
-    },
-    {
-      "store": "T-Market",
-      "address": null,
-      "new_price": 11.99,
-      "new_price_eur": 6.13,
-      "old_price": null,
-      "old_price_eur": null,
-      "discount_pct": null,
-      "valid_from": null,
-      "valid_until": null,
-      "price_per_kg": 27.25,
-      "price_per_kg_eur": 13.93,
-      "source_type": "assortment",
-      "available_stores": [
-        "T-Market"
-      ],
-      "store_prices": [
-        {
-          "store": "T-Market",
-          "price": 11.99,
-          "price_eur": 6.13,
-          "old_price": null,
-          "old_price_eur": null,
-          "discount_pct": null,
-          "source_type": "assortment"
-        }
-      ],
-      "best_price_store": "T-Market",
-      "best_price": 11.99,
-      "comparison_count": 1,
-      "product_id": "tmarket-шампоан-syoss-intense-plex-440мл-440g",
-      "weight_grams": 440,
-      "weight_raw": "440мл",
-      "name": "Шампоан SYOSS Intense Plex 440мл",
-      "image": "https://tmarketonline.bg/cdn/img/products/56140/sampoan-syoss-intense-plex-440ml-686c35c7c774b.jpeg?width=1920&height=1920&v=1777590021",
-      "category": "hygiene",
-      "emoji": "🧴",
-      "is_food": false,
-      "is_junk": false,
-      "is_healthy": false,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": true,
-      "avg_price": 7.99,
-      "lowest_price": 5.99,
-      "lowest_price_date": "2026-05-16",
-      "price_history": [
-        [
-          "2026-05-16",
-          5.99,
-          11.99,
-          50
-        ],
-        [
-          "2026-10-22",
-          6.0,
-          11.99,
-          50
-        ],
-        [
-          "2026-11-16",
-          11.99,
-          null,
-          null
-        ]
-      ],
-      "price_seen_count": 3,
-      "price_signal": "wait"
-    },
-    {
-      "store": "T-Market",
-      "address": null,
       "new_price": 12.11,
       "new_price_eur": 6.19,
       "old_price": 15.14,
@@ -123732,6 +123291,160 @@ const OFFERS_DATA = {
       "discount_pct": null,
       "valid_from": null,
       "valid_until": null,
+      "price_per_kg": null,
+      "price_per_kg_eur": null,
+      "source_type": "assortment",
+      "available_stores": [
+        "T-Market"
+      ],
+      "store_prices": [
+        {
+          "store": "T-Market",
+          "price": 12.56,
+          "price_eur": 6.42,
+          "old_price": null,
+          "old_price_eur": null,
+          "discount_pct": null,
+          "source_type": "assortment"
+        }
+      ],
+      "best_price_store": "T-Market",
+      "best_price": 12.56,
+      "comparison_count": 1,
+      "product_id": "tmarket-св-плешка-без-кост-нас-кг-пр-полша",
+      "name": "Св.плешка без кост нас.кг пр. Полша",
+      "category": "other",
+      "emoji": "🛒",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "avg_price": 12.56,
+      "lowest_price": 12.56,
+      "lowest_price_date": "2026-12-15",
+      "price_history": [
+        [
+          "2026-12-15",
+          12.56,
+          null,
+          null
+        ]
+      ],
+      "price_seen_count": 1,
+      "price_signal": "buy"
+    },
+    {
+      "store": "T-Market",
+      "address": null,
+      "new_price": 12.56,
+      "new_price_eur": 6.42,
+      "old_price": null,
+      "old_price_eur": null,
+      "discount_pct": null,
+      "valid_from": null,
+      "valid_until": null,
+      "price_per_kg": 12.56,
+      "price_per_kg_eur": 6.42,
+      "source_type": "assortment",
+      "available_stores": [
+        "T-Market"
+      ],
+      "store_prices": [
+        {
+          "store": "T-Market",
+          "price": 12.56,
+          "price_eur": 6.42,
+          "old_price": null,
+          "old_price_eur": null,
+          "discount_pct": null,
+          "source_type": "assortment"
+        }
+      ],
+      "best_price_store": "T-Market",
+      "best_price": 12.56,
+      "comparison_count": 1,
+      "product_id": "tmarket-св-плешка-без-кост-пр-испания-вак-кг",
+      "name": "Св. плешка без кост пр. Испания вак.кг",
+      "category": "other",
+      "emoji": "🛒",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "avg_price": 9.45,
+      "lowest_price": 5.85,
+      "lowest_price_date": "2026-10-22",
+      "price_history": [
+        [
+          "2026-05-16",
+          12.56,
+          null,
+          null
+        ],
+        [
+          "2026-10-22",
+          5.85,
+          12.56,
+          53
+        ],
+        [
+          "2026-11-10",
+          12.56,
+          null,
+          null
+        ],
+        [
+          "2026-11-17",
+          5.85,
+          12.56,
+          53
+        ],
+        [
+          "2026-11-24",
+          12.56,
+          null,
+          null
+        ],
+        [
+          "2026-12-07",
+          7.8,
+          12.56,
+          38
+        ],
+        [
+          "2026-12-08",
+          5.85,
+          12.56,
+          53
+        ],
+        [
+          "2026-12-15",
+          12.56,
+          null,
+          null
+        ]
+      ],
+      "price_seen_count": 8,
+      "price_signal": "wait"
+    },
+    {
+      "store": "T-Market",
+      "address": null,
+      "new_price": 12.56,
+      "new_price_eur": 6.42,
+      "old_price": null,
+      "old_price_eur": null,
+      "discount_pct": null,
+      "valid_from": null,
+      "valid_until": null,
       "price_per_kg": 16.75,
       "price_per_kg_eur": 8.56,
       "source_type": "assortment",
@@ -123849,62 +123562,6 @@ const OFFERS_DATA = {
       "price_seen_count": 1,
       "price_signal": "buy",
       "image": "https://tmarketonline.bg/cdn/img/products/48902/sv--pusen-vrat-kolbaso-nas-kg-6304ce87cc932.jpeg?width=600&height=600&v=1777589955"
-    },
-    {
-      "store": "T-Market",
-      "address": null,
-      "new_price": 12.56,
-      "new_price_eur": 6.42,
-      "old_price": null,
-      "old_price_eur": null,
-      "discount_pct": null,
-      "valid_from": null,
-      "valid_until": null,
-      "price_per_kg": 12.56,
-      "price_per_kg_eur": 6.42,
-      "source_type": "assortment",
-      "available_stores": [
-        "T-Market"
-      ],
-      "store_prices": [
-        {
-          "store": "T-Market",
-          "price": 12.56,
-          "price_eur": 6.42,
-          "old_price": null,
-          "old_price_eur": null,
-          "discount_pct": null,
-          "source_type": "assortment"
-        }
-      ],
-      "best_price_store": "T-Market",
-      "best_price": 12.56,
-      "comparison_count": 1,
-      "product_id": "tmarket-св-плешка-без-кост-нас-кг",
-      "name": "Св.плешка без кост нас.кг",
-      "category": "other",
-      "emoji": "🛒",
-      "is_food": false,
-      "is_junk": false,
-      "is_healthy": false,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "avg_price": 12.56,
-      "lowest_price": 12.56,
-      "lowest_price_date": "2026-10-22",
-      "price_history": [
-        [
-          "2026-10-22",
-          12.56,
-          null,
-          null
-        ]
-      ],
-      "price_seen_count": 1,
-      "price_signal": "buy"
     },
     {
       "store": "T-Market",
@@ -124151,93 +123808,6 @@ const OFFERS_DATA = {
       ],
       "price_seen_count": 1,
       "price_signal": "buy"
-    },
-    {
-      "store": "T-Market",
-      "address": null,
-      "new_price": 12.93,
-      "new_price_eur": 6.61,
-      "old_price": null,
-      "old_price_eur": null,
-      "discount_pct": null,
-      "valid_from": null,
-      "valid_until": null,
-      "price_per_kg": null,
-      "price_per_kg_eur": null,
-      "source_type": "assortment",
-      "available_stores": [
-        "T-Market"
-      ],
-      "store_prices": [
-        {
-          "store": "T-Market",
-          "price": 12.93,
-          "price_eur": 6.61,
-          "old_price": null,
-          "old_price_eur": null,
-          "discount_pct": null,
-          "source_type": "assortment"
-        }
-      ],
-      "best_price_store": "T-Market",
-      "best_price": 12.93,
-      "comparison_count": 1,
-      "product_id": "tmarket-св-врат-с-кост-нас-кг-пр-българия",
-      "name": "Св. врат с кост нас.кг пр.България",
-      "category": "other",
-      "emoji": "🛒",
-      "is_food": false,
-      "is_junk": false,
-      "is_healthy": false,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "avg_price": 12.26,
-      "lowest_price": 11.13,
-      "lowest_price_date": "2026-10-22",
-      "price_history": [
-        [
-          "2026-05-16",
-          12.6,
-          null,
-          null
-        ],
-        [
-          "2026-10-22",
-          11.13,
-          12.6,
-          12
-        ],
-        [
-          "2026-11-09",
-          12.6,
-          null,
-          null
-        ],
-        [
-          "2026-11-10",
-          11.72,
-          12.6,
-          7
-        ],
-        [
-          "2026-11-17",
-          12.6,
-          null,
-          null
-        ],
-        [
-          "2026-12-07",
-          12.93,
-          null,
-          null
-        ]
-      ],
-      "price_seen_count": 6,
-      "price_signal": "normal",
-      "image": "https://tmarketonline.bg/cdn/img/products/48902/sv--pusen-vrat-kolbaso-nas-kg-6304ce87cc932.jpeg?width=600&height=600&v=1777589955"
     },
     {
       "store": "Kaufland",
@@ -125813,6 +125383,291 @@ const OFFERS_DATA = {
     {
       "store": "T-Market",
       "address": null,
+      "new_price": 13.89,
+      "new_price_eur": 7.1,
+      "old_price": null,
+      "old_price_eur": null,
+      "discount_pct": null,
+      "valid_from": null,
+      "valid_until": null,
+      "price_per_kg": 18.52,
+      "price_per_kg_eur": 9.47,
+      "source_type": "assortment",
+      "available_stores": [
+        "T-Market"
+      ],
+      "store_prices": [
+        {
+          "store": "T-Market",
+          "price": 13.89,
+          "price_eur": 7.1,
+          "old_price": null,
+          "old_price_eur": null,
+          "discount_pct": null,
+          "source_type": "assortment"
+        }
+      ],
+      "best_price_store": "T-Market",
+      "best_price": 13.89,
+      "comparison_count": 1,
+      "product_id": "tmarket-вино-emine-совиньон-блан-13-5-750мл-750g",
+      "weight_grams": 750,
+      "weight_raw": "750мл",
+      "name": "Вино EMINE Совиньон блан 13.5% 750мл",
+      "image": "https://tmarketonline.bg/cdn/img/products/56220/vino-emine-sovinon-blan-13-5--750ml-6981dd72377f3.webp?width=600&height=600&v=1777590031",
+      "category": "drinks",
+      "emoji": "🍺",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "avg_price": 12.25,
+      "lowest_price": 7.8,
+      "lowest_price_date": "2026-11-09",
+      "price_history": [
+        [
+          "2026-04-20",
+          14.98,
+          null,
+          null
+        ],
+        [
+          "2026-05-16",
+          13.48,
+          null,
+          null
+        ],
+        [
+          "2026-10-22",
+          13.89,
+          null,
+          null
+        ],
+        [
+          "2026-11-09",
+          7.8,
+          13.89,
+          44
+        ],
+        [
+          "2026-11-10",
+          13.89,
+          null,
+          null
+        ],
+        [
+          "2026-12-08",
+          7.8,
+          13.89,
+          44
+        ],
+        [
+          "2026-12-15",
+          13.89,
+          null,
+          null
+        ]
+      ],
+      "price_seen_count": 7,
+      "price_signal": "wait"
+    },
+    {
+      "store": "T-Market",
+      "address": null,
+      "new_price": 13.89,
+      "new_price_eur": 7.1,
+      "old_price": null,
+      "old_price_eur": null,
+      "discount_pct": null,
+      "valid_from": null,
+      "valid_until": null,
+      "price_per_kg": 18.52,
+      "price_per_kg_eur": 9.47,
+      "source_type": "assortment",
+      "available_stores": [
+        "T-Market"
+      ],
+      "store_prices": [
+        {
+          "store": "T-Market",
+          "price": 13.89,
+          "price_eur": 7.1,
+          "old_price": null,
+          "old_price_eur": null,
+          "discount_pct": null,
+          "source_type": "assortment"
+        }
+      ],
+      "best_price_store": "T-Market",
+      "best_price": 13.89,
+      "comparison_count": 1,
+      "product_id": "tmarket-вино-emine-шардоне-резерва-13-5-750мл-750g",
+      "weight_grams": 750,
+      "weight_raw": "750мл",
+      "name": "Вино EMINE Шардоне резерва 13.5% 750мл",
+      "image": "https://tmarketonline.bg/cdn/img/products/55859/vino-emine-sardone-rezerva-13-5--750ml-68684a184bf90.png?width=600&height=600&v=1777590024",
+      "category": "drinks",
+      "emoji": "🍺",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "avg_price": 12.25,
+      "lowest_price": 7.8,
+      "lowest_price_date": "2026-11-09",
+      "price_history": [
+        [
+          "2026-04-20",
+          14.98,
+          null,
+          null
+        ],
+        [
+          "2026-05-16",
+          13.48,
+          null,
+          null
+        ],
+        [
+          "2026-10-22",
+          13.89,
+          null,
+          null
+        ],
+        [
+          "2026-11-09",
+          7.8,
+          13.89,
+          44
+        ],
+        [
+          "2026-11-10",
+          13.89,
+          null,
+          null
+        ],
+        [
+          "2026-12-08",
+          7.8,
+          13.89,
+          44
+        ],
+        [
+          "2026-12-15",
+          13.89,
+          null,
+          null
+        ]
+      ],
+      "price_seen_count": 7,
+      "price_signal": "wait"
+    },
+    {
+      "store": "T-Market",
+      "address": null,
+      "new_price": 13.89,
+      "new_price_eur": 7.1,
+      "old_price": null,
+      "old_price_eur": null,
+      "discount_pct": null,
+      "valid_from": null,
+      "valid_until": null,
+      "price_per_kg": 18.52,
+      "price_per_kg_eur": 9.47,
+      "source_type": "assortment",
+      "available_stores": [
+        "T-Market"
+      ],
+      "store_prices": [
+        {
+          "store": "T-Market",
+          "price": 13.89,
+          "price_eur": 7.1,
+          "old_price": null,
+          "old_price_eur": null,
+          "discount_pct": null,
+          "source_type": "assortment"
+        }
+      ],
+      "best_price_store": "T-Market",
+      "best_price": 13.89,
+      "comparison_count": 1,
+      "product_id": "tmarket-вино-emine-каберне-сов-мерло12-750мл-750g",
+      "weight_grams": 750,
+      "weight_raw": "750мл",
+      "name": "Вино EMINE Каберне Сов.&Мерло12%750мл",
+      "image": "https://tmarketonline.bg/cdn/img/products/56219/vino-emine-kaberne-sov-merlo12-750ml-6981dc7056b07.webp?width=600&height=600&v=1777590031",
+      "category": "drinks",
+      "emoji": "🍺",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "avg_price": 12.25,
+      "lowest_price": 7.8,
+      "lowest_price_date": "2026-11-09",
+      "price_history": [
+        [
+          "2026-04-20",
+          14.98,
+          null,
+          null
+        ],
+        [
+          "2026-05-16",
+          13.48,
+          null,
+          null
+        ],
+        [
+          "2026-10-22",
+          13.89,
+          null,
+          null
+        ],
+        [
+          "2026-11-09",
+          7.8,
+          13.89,
+          44
+        ],
+        [
+          "2026-11-10",
+          13.89,
+          null,
+          null
+        ],
+        [
+          "2026-12-08",
+          7.8,
+          13.89,
+          44
+        ],
+        [
+          "2026-12-15",
+          13.89,
+          null,
+          null
+        ]
+      ],
+      "price_seen_count": 7,
+      "price_signal": "wait"
+    },
+    {
+      "store": "T-Market",
+      "address": null,
       "new_price": 13.96,
       "new_price_eur": 7.14,
       "old_price": 17.45,
@@ -126793,6 +126648,156 @@ const OFFERS_DATA = {
         ]
       ],
       "price_seen_count": 1,
+      "price_signal": "buy"
+    },
+    {
+      "store": "T-Market",
+      "address": null,
+      "new_price": 15.04,
+      "new_price_eur": 7.69,
+      "old_price": 21.59,
+      "old_price_eur": 11.04,
+      "discount_pct": 30,
+      "valid_from": "2026-12-15",
+      "valid_until": "2026-12-21",
+      "price_per_kg": 15.04,
+      "price_per_kg_eur": 7.69,
+      "source_type": "promo",
+      "available_stores": [
+        "T-Market"
+      ],
+      "store_prices": [
+        {
+          "store": "T-Market",
+          "price": 15.04,
+          "price_eur": 7.69,
+          "old_price": 21.59,
+          "old_price_eur": 11.04,
+          "discount_pct": 30,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "T-Market",
+      "best_price": 15.04,
+      "comparison_count": 1,
+      "product_id": "tmarket-кашкавал-от-кр-мляко-рафтис-нас-кг",
+      "name": "Кашкавал от кр. мляко РАФТИС,нас.кг",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/00032993_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "dairy",
+      "emoji": "🥛",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "avg_price": 18.31,
+      "lowest_price": 15.04,
+      "lowest_price_date": "2026-11-24",
+      "price_history": [
+        [
+          "2026-05-16",
+          21.59,
+          null,
+          null
+        ],
+        [
+          "2026-11-24",
+          15.04,
+          21.59,
+          30
+        ],
+        [
+          "2026-12-07",
+          21.59,
+          null,
+          null
+        ],
+        [
+          "2026-12-15",
+          15.04,
+          21.59,
+          30
+        ]
+      ],
+      "price_seen_count": 4,
+      "price_signal": "buy"
+    },
+    {
+      "store": "T-Market",
+      "address": null,
+      "new_price": 15.04,
+      "new_price_eur": 7.69,
+      "old_price": 19.79,
+      "old_price_eur": 10.12,
+      "discount_pct": 24,
+      "valid_from": "2026-12-15",
+      "valid_until": "2026-12-21",
+      "price_per_kg": 15.04,
+      "price_per_kg_eur": 7.69,
+      "source_type": "promo",
+      "available_stores": [
+        "T-Market"
+      ],
+      "store_prices": [
+        {
+          "store": "T-Market",
+          "price": 15.04,
+          "price_eur": 7.69,
+          "old_price": 19.79,
+          "old_price_eur": 10.12,
+          "discount_pct": 24,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "T-Market",
+      "best_price": 15.04,
+      "comparison_count": 1,
+      "product_id": "tmarket-кашкавал-рафтис-вак-кг",
+      "name": "*Кашкавал РАФТИС вак.кг",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/20844827_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "dairy",
+      "emoji": "🥛",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "avg_price": 17.41,
+      "lowest_price": 15.04,
+      "lowest_price_date": "2026-11-24",
+      "price_history": [
+        [
+          "2026-05-16",
+          19.79,
+          null,
+          null
+        ],
+        [
+          "2026-11-24",
+          15.04,
+          19.79,
+          24
+        ],
+        [
+          "2026-12-07",
+          19.79,
+          null,
+          null
+        ],
+        [
+          "2026-12-15",
+          15.04,
+          19.79,
+          24
+        ]
+      ],
+      "price_seen_count": 4,
       "price_signal": "buy"
     },
     {
@@ -129389,75 +129394,6 @@ const OFFERS_DATA = {
       "price_signal": "buy"
     },
     {
-      "store": "T-Market",
-      "address": null,
-      "new_price": 19.79,
-      "new_price_eur": 10.12,
-      "old_price": null,
-      "old_price_eur": null,
-      "discount_pct": null,
-      "valid_from": null,
-      "valid_until": null,
-      "price_per_kg": 19.79,
-      "price_per_kg_eur": 10.12,
-      "source_type": "assortment",
-      "available_stores": [
-        "T-Market"
-      ],
-      "store_prices": [
-        {
-          "store": "T-Market",
-          "price": 19.79,
-          "price_eur": 10.12,
-          "old_price": null,
-          "old_price_eur": null,
-          "discount_pct": null,
-          "source_type": "assortment"
-        }
-      ],
-      "best_price_store": "T-Market",
-      "best_price": 19.79,
-      "comparison_count": 1,
-      "product_id": "tmarket-кашкавал-рафтис-вак-кг",
-      "name": "*Кашкавал РАФТИС вак.кг",
-      "image": "https://kaufland.media.schwarz/is/image/schwarz/20844827_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
-      "category": "dairy",
-      "emoji": "🥛",
-      "is_food": false,
-      "is_junk": false,
-      "is_healthy": false,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "avg_price": 18.21,
-      "lowest_price": 15.04,
-      "lowest_price_date": "2026-11-24",
-      "price_history": [
-        [
-          "2026-05-16",
-          19.79,
-          null,
-          null
-        ],
-        [
-          "2026-11-24",
-          15.04,
-          19.79,
-          24
-        ],
-        [
-          "2026-12-07",
-          19.79,
-          null,
-          null
-        ]
-      ],
-      "price_seen_count": 3,
-      "price_signal": "wait"
-    },
-    {
       "store": "Kaufland",
       "address": null,
       "new_price": 19.93,
@@ -130613,81 +130549,6 @@ const OFFERS_DATA = {
       "price_signal": "normal"
     },
     {
-      "store": "T-Market",
-      "address": null,
-      "new_price": 21.04,
-      "new_price_eur": 10.76,
-      "old_price": null,
-      "old_price_eur": null,
-      "discount_pct": null,
-      "valid_from": null,
-      "valid_until": null,
-      "price_per_kg": 21.04,
-      "price_per_kg_eur": 10.76,
-      "source_type": "assortment",
-      "available_stores": [
-        "T-Market"
-      ],
-      "store_prices": [
-        {
-          "store": "T-Market",
-          "price": 21.04,
-          "price_eur": 10.76,
-          "old_price": null,
-          "old_price_eur": null,
-          "discount_pct": null,
-          "source_type": "assortment"
-        }
-      ],
-      "best_price_store": "T-Market",
-      "best_price": 21.04,
-      "comparison_count": 1,
-      "product_id": "tmarket-шпек-фермата-гастро-нас-кг",
-      "name": "Шпек Фермата гастро нас.кг",
-      "category": "other",
-      "emoji": "🛒",
-      "is_food": false,
-      "is_junk": false,
-      "is_healthy": false,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "avg_price": 19.46,
-      "lowest_price": 15.78,
-      "lowest_price_date": "2026-11-30",
-      "price_history": [
-        [
-          "2026-05-16",
-          19.99,
-          null,
-          null
-        ],
-        [
-          "2026-10-22",
-          21.04,
-          null,
-          null
-        ],
-        [
-          "2026-11-30",
-          15.78,
-          21.04,
-          25
-        ],
-        [
-          "2026-12-01",
-          21.04,
-          null,
-          null
-        ]
-      ],
-      "price_seen_count": 4,
-      "price_signal": "wait",
-      "image": "https://kaufland.media.schwarz/is/image/schwarz/00091195_P-1?JGstbGVnYWN5LW9uc2l0ZS0yJA=="
-    },
-    {
       "store": "Kaufland",
       "address": null,
       "new_price": 21.47,
@@ -130800,75 +130661,6 @@ const OFFERS_DATA = {
       ],
       "price_seen_count": 1,
       "price_signal": "buy"
-    },
-    {
-      "store": "T-Market",
-      "address": null,
-      "new_price": 21.59,
-      "new_price_eur": 11.04,
-      "old_price": null,
-      "old_price_eur": null,
-      "discount_pct": null,
-      "valid_from": null,
-      "valid_until": null,
-      "price_per_kg": 21.59,
-      "price_per_kg_eur": 11.04,
-      "source_type": "assortment",
-      "available_stores": [
-        "T-Market"
-      ],
-      "store_prices": [
-        {
-          "store": "T-Market",
-          "price": 21.59,
-          "price_eur": 11.04,
-          "old_price": null,
-          "old_price_eur": null,
-          "discount_pct": null,
-          "source_type": "assortment"
-        }
-      ],
-      "best_price_store": "T-Market",
-      "best_price": 21.59,
-      "comparison_count": 1,
-      "product_id": "tmarket-кашкавал-от-кр-мляко-рафтис-нас-кг",
-      "name": "Кашкавал от кр. мляко РАФТИС,нас.кг",
-      "image": "https://kaufland.media.schwarz/is/image/schwarz/00032993_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
-      "category": "dairy",
-      "emoji": "🥛",
-      "is_food": false,
-      "is_junk": false,
-      "is_healthy": false,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "avg_price": 19.41,
-      "lowest_price": 15.04,
-      "lowest_price_date": "2026-11-24",
-      "price_history": [
-        [
-          "2026-05-16",
-          21.59,
-          null,
-          null
-        ],
-        [
-          "2026-11-24",
-          15.04,
-          21.59,
-          30
-        ],
-        [
-          "2026-12-07",
-          21.59,
-          null,
-          null
-        ]
-      ],
-      "price_seen_count": 3,
-      "price_signal": "wait"
     },
     {
       "store": "Kaufland",
@@ -133404,81 +133196,6 @@ const OFFERS_DATA = {
       ],
       "price_seen_count": 4,
       "price_signal": "normal"
-    },
-    {
-      "store": "T-Market",
-      "address": null,
-      "new_price": 29.34,
-      "new_price_eur": 15.0,
-      "old_price": null,
-      "old_price_eur": null,
-      "discount_pct": null,
-      "valid_from": null,
-      "valid_until": null,
-      "price_per_kg": 29.34,
-      "price_per_kg_eur": 15.0,
-      "source_type": "assortment",
-      "available_stores": [
-        "T-Market"
-      ],
-      "store_prices": [
-        {
-          "store": "T-Market",
-          "price": 29.34,
-          "price_eur": 15.0,
-          "old_price": null,
-          "old_price_eur": null,
-          "discount_pct": null,
-          "source_type": "assortment"
-        }
-      ],
-      "best_price_store": "T-Market",
-      "best_price": 29.34,
-      "comparison_count": 1,
-      "product_id": "tmarket-шпек-сандвич-перелик-нас-кг",
-      "name": "Шпек Сандвич ПЕРЕЛИК нас. кг",
-      "category": "other",
-      "emoji": "🛒",
-      "is_food": false,
-      "is_junk": false,
-      "is_healthy": false,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "avg_price": 27.17,
-      "lowest_price": 22.0,
-      "lowest_price_date": "2026-11-30",
-      "price_history": [
-        [
-          "2026-05-16",
-          27.99,
-          null,
-          null
-        ],
-        [
-          "2026-11-09",
-          29.34,
-          null,
-          null
-        ],
-        [
-          "2026-11-30",
-          22.0,
-          29.34,
-          25
-        ],
-        [
-          "2026-12-01",
-          29.34,
-          null,
-          null
-        ]
-      ],
-      "price_seen_count": 4,
-      "price_signal": "normal",
-      "image": "https://kaufland.media.schwarz/is/image/schwarz/00045136_P?JGstbGVnYWN5LW9uc2l0ZS0zJA=="
     },
     {
       "store": "Kaufland",
@@ -374650,5 +374367,5 @@ const OFFERS_DATA = {
       "image": "https://kaufland.media.schwarz/is/image/schwarz/3800032070272_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA=="
     }
   ],
-  "catalog_products": 63233
+  "catalog_products": 63238
 };
