@@ -1,6 +1,6 @@
 const ALL_PRODUCTS_DATA = {
-  "generated_at": "2026-12-15T01:19:39.834252Z",
-  "total_products": 63229,
+  "generated_at": "2026-12-15T03:15:29.425112Z",
+  "total_products": 63233,
   "products": [
     {
       "name": "Пушена риба тон",
@@ -82372,9 +82372,9 @@ const ALL_PRODUCTS_DATA = {
       "is_high_protein": false,
       "is_good_carb": false,
       "is_good_fat": false,
-      "image": "https://kaufland.media.schwarz/is/image/schwarz/09700011_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "image": "https://media.kaufland.com/images/PPIM/KMO/BG300_09700011_P.jpg",
       "product_id": "kaufland-банани",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-15",
       "first_seen": "2026-08-31",
       "price_history": [
         {
@@ -82424,11 +82424,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 0.69,
           "old_price": 1.89,
           "discount_pct": 29
+        },
+        {
+          "date": "2026-12-15",
+          "store": "Kaufland",
+          "price": 1.29,
+          "price_eur": 0.66,
+          "old_price": 1.89,
+          "discount_pct": 32
         }
       ],
       "lowest_price": 1.09,
       "lowest_price_date": "2026-10-01",
-      "avg_price": 1.2
+      "avg_price": 1.21
     },
     {
       "id": "kaufland-краставици-46c2cf",
@@ -560474,7 +560482,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/09902226M_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-роза-микс-ø10-5-см",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-15",
       "first_seen": "2026-04-25",
       "price_history": [
         {
@@ -560508,11 +560516,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 1.32,
           "old_price": null,
           "discount_pct": null
+        },
+        {
+          "date": "2026-12-15",
+          "store": "Kaufland",
+          "price": 2.49,
+          "price_eur": 1.27,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 2.49,
       "lowest_price_date": "2026-08-25",
-      "avg_price": 4.4
+      "avg_price": 4.02
     },
     {
       "name": "Nesquik Зърнени закуски 375 г",
@@ -598322,7 +598338,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/09902124_P-1?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-каланхое-ø10-5-см",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-15",
       "first_seen": "2026-04-30",
       "price_history": [
         {
@@ -598372,11 +598388,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 1.3,
           "old_price": null,
           "discount_pct": null
+        },
+        {
+          "date": "2026-12-15",
+          "store": "Kaufland",
+          "price": 2.29,
+          "price_eur": 1.17,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 1.99,
       "lowest_price_date": "2026-08-25",
-      "avg_price": 3.89
+      "avg_price": 3.66
     },
     {
       "name": "Лавандула Ø13см",
@@ -643235,9 +643259,9 @@ const ALL_PRODUCTS_DATA = {
       "is_high_protein": false,
       "is_good_carb": false,
       "is_good_fat": true,
-      "image": "https://kaufland.media.schwarz/is/image/schwarz/00018777D_P-1?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/09902123G_P-1?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-орхидея-фаленопсис-ø12-см",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-15",
       "first_seen": "2026-05-07",
       "price_history": [
         {
@@ -643303,11 +643327,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 5.11,
           "old_price": null,
           "discount_pct": null
+        },
+        {
+          "date": "2026-12-15",
+          "store": "Kaufland",
+          "price": 7.59,
+          "price_eur": 3.88,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
-      "lowest_price": 7.66,
-      "lowest_price_date": "2026-08-25",
-      "avg_price": 14.37
+      "lowest_price": 7.59,
+      "lowest_price_date": "2026-12-15",
+      "avg_price": 13.61
     },
     {
       "name": "Тиландсия в керамична кашпа Ø9 см",
@@ -708351,7 +708383,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/8716137000012_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-конифери-микс-ø9-см",
-      "last_seen": "2026-11-24",
+      "last_seen": "2026-12-15",
       "first_seen": "2026-05-11",
       "price_history": [
         {
@@ -846416,9 +846448,9 @@ const ALL_PRODUCTS_DATA = {
       "is_high_protein": false,
       "is_good_carb": false,
       "is_good_fat": false,
-      "image": "/etc.clientlibs/kaufland/clientlibs/clientlib-klsite/resources/frontend/assets/img/fallback-2afd874ba0.png",
+      "image": "https://media.kaufland.com/images/PPIM/KMO/BG300_09900352_P.jpg",
       "product_id": "kaufland-сентполия-ø10-см",
-      "last_seen": "2026-11-01",
+      "last_seen": "2026-12-15",
       "first_seen": "2026-05-26",
       "price_history": [
         {
@@ -846444,11 +846476,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 1.27,
           "old_price": 2.99,
           "discount_pct": 17
+        },
+        {
+          "date": "2026-12-15",
+          "store": "Kaufland",
+          "price": 2.69,
+          "price_eur": 1.38,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 2.49,
       "lowest_price_date": "2026-10-29",
-      "avg_price": 3.82
+      "avg_price": 3.54
     },
     {
       "name": "Мушкато Ø12 см",
@@ -883222,7 +883262,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/4025019304501_BG_P-1?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-фикус-женшен",
-      "last_seen": "2026-11-12",
+      "last_seen": "2026-12-15",
       "first_seen": "2026-06-02",
       "price_history": [
         {
@@ -2186880,7 +2186920,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20604702_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-букет-рози-и-гербери",
-      "last_seen": "2026-10-29",
+      "last_seen": "2026-12-15",
       "first_seen": "2026-07-06",
       "price_history": [
         {
@@ -2268598,7 +2268638,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/8714098118012_BG_P-1?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-антуриум-ø9-см",
-      "last_seen": "2026-08-14",
+      "last_seen": "2026-12-15",
       "first_seen": "2026-08-11",
       "price_history": [
         {
@@ -2268608,11 +2268648,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 3.92,
           "old_price": null,
           "discount_pct": null
+        },
+        {
+          "date": "2026-12-15",
+          "store": "Kaufland",
+          "price": 7.79,
+          "price_eur": 3.98,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 7.66,
       "lowest_price_date": "2026-08-11",
-      "avg_price": 7.66
+      "avg_price": 7.72
     },
     {
       "name": "Каскадна орхидея фаленопсис Ø12 см",
@@ -2495807,7 +2495855,7 @@ const ALL_PRODUCTS_DATA = {
       "is_good_fat": false,
       "image": "https://kaufland.media.schwarz/is/image/schwarz/09902193?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-коледниче-шлумбергера-в-керамика",
-      "last_seen": "2026-11-06",
+      "last_seen": "2026-12-15",
       "first_seen": "2026-11-03",
       "price_history": [
         {
@@ -2495817,11 +2495865,19 @@ const ALL_PRODUCTS_DATA = {
           "price_eur": 2.14,
           "old_price": null,
           "discount_pct": null
+        },
+        {
+          "date": "2026-12-15",
+          "store": "Kaufland",
+          "price": 3.99,
+          "price_eur": 2.04,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
-      "lowest_price": 4.19,
-      "lowest_price_date": "2026-11-03",
-      "avg_price": 4.19
+      "lowest_price": 3.99,
+      "lowest_price_date": "2026-12-15",
+      "avg_price": 4.09
     },
     {
       "name": "Букет лалета различни цветове",
@@ -2615266,6 +2615322,154 @@ const ALL_PRODUCTS_DATA = {
       "lowest_price": 102.21,
       "lowest_price_date": "2026-12-14",
       "avg_price": 102.21
+    },
+    {
+      "name": "Минзухар",
+      "store": "Kaufland",
+      "emoji": "🛒",
+      "category": "other",
+      "weight_raw": null,
+      "weight_grams": null,
+      "shelf_life": null,
+      "is_food": false,
+      "is_healthy": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "health_score": null,
+      "diet_tags": [],
+      "macros": null,
+      "is_junk": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/00037499_P-2?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "product_id": "kaufland-минзухар",
+      "last_seen": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "price_history": [
+        {
+          "date": "2026-12-15",
+          "store": "Kaufland",
+          "price": 1.49,
+          "price_eur": 0.76,
+          "old_price": null,
+          "discount_pct": null
+        }
+      ],
+      "lowest_price": 1.49,
+      "lowest_price_date": "2026-12-15",
+      "avg_price": 1.49
+    },
+    {
+      "name": "Циклама Fuji Ø12 см",
+      "store": "Kaufland",
+      "emoji": "🛒",
+      "category": "other",
+      "weight_raw": null,
+      "weight_grams": null,
+      "shelf_life": null,
+      "is_food": false,
+      "is_healthy": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "health_score": null,
+      "diet_tags": [],
+      "macros": null,
+      "is_junk": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/00087023__%281%29?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "product_id": "kaufland-циклама-fuji-ø12-см",
+      "last_seen": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "price_history": [
+        {
+          "date": "2026-12-15",
+          "store": "Kaufland",
+          "price": 3.99,
+          "price_eur": 2.04,
+          "old_price": null,
+          "discount_pct": null
+        }
+      ],
+      "lowest_price": 3.99,
+      "lowest_price_date": "2026-12-15",
+      "avg_price": 3.99
+    },
+    {
+      "name": "Коледниче с декорация",
+      "store": "Kaufland",
+      "emoji": "🛒",
+      "category": "other",
+      "weight_raw": null,
+      "weight_grams": null,
+      "shelf_life": null,
+      "is_food": false,
+      "is_healthy": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "health_score": null,
+      "diet_tags": [],
+      "macros": null,
+      "is_junk": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "image": "/etc.clientlibs/kaufland/clientlibs/clientlib-klsite/resources/frontend/assets/img/fallback-2afd874ba0.png",
+      "product_id": "kaufland-коледниче-с-декорация",
+      "last_seen": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "price_history": [
+        {
+          "date": "2026-12-15",
+          "store": "Kaufland",
+          "price": 4.19,
+          "price_eur": 2.14,
+          "old_price": null,
+          "discount_pct": null
+        }
+      ],
+      "lowest_price": 4.19,
+      "lowest_price_date": "2026-12-15",
+      "avg_price": 4.19
+    },
+    {
+      "name": "Миникаланхое",
+      "store": "Kaufland",
+      "emoji": "🛒",
+      "category": "other",
+      "weight_raw": null,
+      "weight_grams": null,
+      "shelf_life": null,
+      "is_food": false,
+      "is_healthy": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "health_score": null,
+      "diet_tags": [],
+      "macros": null,
+      "is_junk": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "image": "https://media.kaufland.com/images/PPIM/KMO/BG300_00018981_P.jpg",
+      "product_id": "kaufland-миникаланхое",
+      "last_seen": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "price_history": [
+        {
+          "date": "2026-12-15",
+          "store": "Kaufland",
+          "price": 7.99,
+          "price_eur": 4.09,
+          "old_price": null,
+          "discount_pct": null
+        }
+      ],
+      "lowest_price": 7.99,
+      "lowest_price_date": "2026-12-15",
+      "avg_price": 7.99
     }
   ]
 };
