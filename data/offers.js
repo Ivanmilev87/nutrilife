@@ -1,5 +1,5 @@
 const OFFERS_DATA = {
-  "generated_at": "2026-12-15T06:15:28.252439Z",
+  "generated_at": "2026-12-15T11:55:15.909001Z",
   "store_last_scraped": {
     "Billa": "2026-12-12",
     "Dar": "2026-12-12",
@@ -9,9 +9,9 @@ const OFFERS_DATA = {
     "T-Market": "2026-12-15"
   },
   "unavailable_stores": [],
-  "content_hash": "4575d9770e0c67d14f4cbaaf1cb70735",
-  "total_offers": 4298,
-  "promo_offers": 1625,
+  "content_hash": "7087322be27dcfa8b92eacaac329bda6",
+  "total_offers": 4304,
+  "promo_offers": 1631,
   "assortment_offers": 2673,
   "stores": [
     "Billa",
@@ -68718,10 +68718,10 @@ const OFFERS_DATA = {
       "best_price_store": "Kaufland",
       "best_price": 0.99,
       "comparison_count": 1,
-      "product_id": "kaufland-corona-бира-0-4-5-vol-330g",
+      "product_id": "kaufland-corona-бира-4-5-vol-330g",
       "weight_grams": 330,
       "weight_raw": "0,33 л",
-      "name": "Corona Бира 0% - 4,5% vol",
+      "name": "Corona Бира 4,5% vol",
       "image": "https://kaufland.media.schwarz/is/image/schwarz/3850131006337_SK_P-1?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "category": "drinks",
       "emoji": "🍺",
@@ -68733,24 +68733,36 @@ const OFFERS_DATA = {
       "is_good_fat": false,
       "is_bulk_worthy": false,
       "is_long_lasting": false,
-      "avg_price": 6.46,
+      "avg_price": 6.6,
       "lowest_price": 0.99,
-      "lowest_price_date": "2026-12-14",
+      "lowest_price_date": "2026-12-15",
       "price_history": [
         [
-          "2026-04-27",
-          11.93,
+          "2026-05-11",
+          11.97,
           20.89,
           43
         ],
         [
-          "2026-12-14",
+          "2026-07-06",
+          1.74,
+          3.48,
+          50
+        ],
+        [
+          "2026-07-20",
+          11.72,
+          20.89,
+          44
+        ],
+        [
+          "2026-12-15",
           0.99,
           1.78,
           44
         ]
       ],
-      "price_seen_count": 2,
+      "price_seen_count": 4,
       "price_signal": "buy"
     },
     {
@@ -101307,6 +101319,120 @@ const OFFERS_DATA = {
       "price_signal": "buy"
     },
     {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 5.99,
+      "new_price_eur": 3.06,
+      "old_price": 8.69,
+      "old_price_eur": 4.44,
+      "discount_pct": 31,
+      "valid_from": "2026-11-23",
+      "valid_until": "2026-12-20",
+      "price_per_kg": null,
+      "price_per_kg_eur": null,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 5.99,
+          "price_eur": 3.06,
+          "old_price": 8.69,
+          "old_price_eur": 4.44,
+          "discount_pct": 31,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 5.99,
+      "comparison_count": 1,
+      "product_id": "kaufland-castillo-del-moro-розе-tempranillo",
+      "name": "Castillo del Moro Розе Tempranillo",
+      "image": "https://media.kaufland.com/images/PPIM/KMO/BG300_20738452_P.jpg",
+      "category": "drinks",
+      "emoji": "🍺",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "avg_price": 5.99,
+      "lowest_price": 5.99,
+      "lowest_price_date": "2026-12-15",
+      "price_history": [
+        [
+          "2026-12-15",
+          5.99,
+          8.69,
+          31
+        ]
+      ],
+      "price_seen_count": 1,
+      "price_signal": "buy"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 5.99,
+      "new_price_eur": 3.06,
+      "old_price": 8.69,
+      "old_price_eur": 4.44,
+      "discount_pct": 31,
+      "valid_from": "2026-11-23",
+      "valid_until": "2026-12-20",
+      "price_per_kg": null,
+      "price_per_kg_eur": null,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 5.99,
+          "price_eur": 3.06,
+          "old_price": 8.69,
+          "old_price_eur": 4.44,
+          "discount_pct": 31,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 5.99,
+      "comparison_count": 1,
+      "product_id": "kaufland-castillo-del-moro-бяло-вино-совиньон-airen",
+      "name": "Castillo Del Moro Бяло вино Совиньон Airen",
+      "image": "https://media.kaufland.com/images/PPIM/KMO/BG300_20738595_P.jpg",
+      "category": "drinks",
+      "emoji": "🍺",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "avg_price": 5.99,
+      "lowest_price": 5.99,
+      "lowest_price_date": "2026-12-15",
+      "price_history": [
+        [
+          "2026-12-15",
+          5.99,
+          8.69,
+          31
+        ]
+      ],
+      "price_seen_count": 1,
+      "price_signal": "buy"
+    },
+    {
       "store": "T-Market",
       "address": null,
       "new_price": 6.0,
@@ -103608,6 +103734,65 @@ const OFFERS_DATA = {
         ]
       ],
       "price_seen_count": 4,
+      "price_signal": "buy"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 6.59,
+      "new_price_eur": 3.37,
+      "old_price": 8.69,
+      "old_price_eur": 4.44,
+      "discount_pct": 24,
+      "valid_from": "2026-11-23",
+      "valid_until": "2026-12-20",
+      "price_per_kg": 8.79,
+      "price_per_kg_eur": 4.49,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 6.59,
+          "price_eur": 3.37,
+          "old_price": 8.69,
+          "old_price_eur": 4.44,
+          "discount_pct": 24,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 6.59,
+      "comparison_count": 1,
+      "product_id": "kaufland-lost-vines-бяло-вино-750g",
+      "weight_grams": 750,
+      "weight_raw": "0,75 л",
+      "name": "Lost Vines Бяло вино",
+      "image": "https://media.kaufland.com/images/PPIM/KMO/BG300_20947708_P.jpg",
+      "category": "drinks",
+      "emoji": "🍺",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "avg_price": 6.59,
+      "lowest_price": 6.59,
+      "lowest_price_date": "2026-12-15",
+      "price_history": [
+        [
+          "2026-12-15",
+          6.59,
+          8.69,
+          24
+        ]
+      ],
+      "price_seen_count": 1,
       "price_signal": "buy"
     },
     {
@@ -120779,6 +120964,177 @@ const OFFERS_DATA = {
       "price_signal": "buy"
     },
     {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 10.99,
+      "new_price_eur": 5.62,
+      "old_price": 15.45,
+      "old_price_eur": 7.9,
+      "discount_pct": 29,
+      "valid_from": "2026-11-23",
+      "valid_until": "2026-12-20",
+      "price_per_kg": null,
+      "price_per_kg_eur": null,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 10.99,
+          "price_eur": 5.62,
+          "old_price": 15.45,
+          "old_price_eur": 7.9,
+          "discount_pct": 29,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 10.99,
+      "comparison_count": 1,
+      "product_id": "kaufland-gerard-bertrand-бяло-вино-шардоне-cote-des-roses",
+      "name": "Gerard Bertrand Бяло вино Шардоне Cote Des Roses",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/20140848_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+      "category": "drinks",
+      "emoji": "🍺",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "avg_price": 10.99,
+      "lowest_price": 10.99,
+      "lowest_price_date": "2026-12-15",
+      "price_history": [
+        [
+          "2026-12-15",
+          10.99,
+          15.45,
+          29
+        ]
+      ],
+      "price_seen_count": 1,
+      "price_signal": "buy"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 10.99,
+      "new_price_eur": 5.62,
+      "old_price": 15.45,
+      "old_price_eur": 7.9,
+      "discount_pct": 29,
+      "valid_from": "2026-11-23",
+      "valid_until": "2026-12-20",
+      "price_per_kg": null,
+      "price_per_kg_eur": null,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 10.99,
+          "price_eur": 5.62,
+          "old_price": 15.45,
+          "old_price_eur": 7.9,
+          "discount_pct": 29,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 10.99,
+      "comparison_count": 1,
+      "product_id": "kaufland-gerard-bertrand-червено-вино-пино-ноар-cote-des-roses",
+      "name": "Gerard Bertrand Червено вино Пино Ноар Cote des Roses",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/20140849_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+      "category": "drinks",
+      "emoji": "🍺",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "avg_price": 10.99,
+      "lowest_price": 10.99,
+      "lowest_price_date": "2026-12-15",
+      "price_history": [
+        [
+          "2026-12-15",
+          10.99,
+          15.45,
+          29
+        ]
+      ],
+      "price_seen_count": 1,
+      "price_signal": "buy"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 10.99,
+      "new_price_eur": 5.62,
+      "old_price": 15.45,
+      "old_price_eur": 7.9,
+      "discount_pct": 29,
+      "valid_from": "2026-11-23",
+      "valid_until": "2026-12-20",
+      "price_per_kg": null,
+      "price_per_kg_eur": null,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 10.99,
+          "price_eur": 5.62,
+          "old_price": 15.45,
+          "old_price_eur": 7.9,
+          "discount_pct": 29,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 10.99,
+      "comparison_count": 1,
+      "product_id": "kaufland-gerard-bertrand-розе-cote-des-roses",
+      "name": "Gerard Bertrand Розе Cote Des Roses",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/20140850_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+      "category": "drinks",
+      "emoji": "🍺",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "avg_price": 10.99,
+      "lowest_price": 10.99,
+      "lowest_price_date": "2026-12-15",
+      "price_history": [
+        [
+          "2026-12-15",
+          10.99,
+          15.45,
+          29
+        ]
+      ],
+      "price_seen_count": 1,
+      "price_signal": "buy"
+    },
+    {
       "store": "T-Market",
       "address": null,
       "new_price": 10.99,
@@ -124691,8 +125047,8 @@ const OFFERS_DATA = {
       "best_price_store": "Kaufland",
       "best_price": 13.29,
       "comparison_count": 1,
-      "product_id": "kaufland-pufies-пелени-различни-размери-60-бр-100-бр",
-      "name": "Pufies пелени различни размери 60 бр. - 100 бр.",
+      "product_id": "kaufland-pufies-пелени-sensitive",
+      "name": "PUFIES Пелени Sensitive",
       "image": "https://media.kaufland.com/images/PPIM/KMO/BG300_20744916_P.jpg",
       "category": "other",
       "emoji": "🛒",
@@ -124706,10 +125062,10 @@ const OFFERS_DATA = {
       "is_long_lasting": false,
       "avg_price": 13.29,
       "lowest_price": 13.29,
-      "lowest_price_date": "2026-12-14",
+      "lowest_price_date": "2026-12-15",
       "price_history": [
         [
-          "2026-12-14",
+          "2026-12-15",
           13.29,
           null,
           null
@@ -374367,5 +374723,5 @@ const OFFERS_DATA = {
       "image": "https://kaufland.media.schwarz/is/image/schwarz/3800032070272_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA=="
     }
   ],
-  "catalog_products": 63238
+  "catalog_products": 63245
 };
