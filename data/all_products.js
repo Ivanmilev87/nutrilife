@@ -1,6 +1,6 @@
 const ALL_PRODUCTS_DATA = {
-  "generated_at": "2026-12-16T03:17:18.837726Z",
-  "total_products": 63266,
+  "generated_at": "2026-12-16T04:40:55.122837Z",
+  "total_products": 63270,
   "products": [
     {
       "name": "Пушена риба тон",
@@ -704012,7 +704012,7 @@ const ALL_PRODUCTS_DATA = {
       "is_high_protein": false,
       "is_good_carb": false,
       "is_good_fat": false,
-      "image": "https://kaufland.media.schwarz/is/image/schwarz/BB_Libress-2?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/5900516300418_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-bella-nova-дамски-превръзки-10-бр",
       "last_seen": "2026-12-16",
       "first_seen": "2026-05-11",
@@ -2608182,7 +2608182,7 @@ const ALL_PRODUCTS_DATA = {
       "is_high_protein": false,
       "is_good_carb": false,
       "is_good_fat": true,
-      "image": "https://media.kaufland.com/images/PPIM/KMO/BG300_20674240_P.jpg",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/20674240?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "product_id": "kaufland-ббп-патладжан-печен-белен-540g",
       "last_seen": "2026-12-16",
       "first_seen": "2026-12-14",
@@ -2618574,6 +2618574,159 @@ const ALL_PRODUCTS_DATA = {
       "lowest_price": 7.15,
       "lowest_price_date": "2026-12-16",
       "avg_price": 7.15
+    },
+    {
+      "name": "K-Classic Грах",
+      "store": "Kaufland",
+      "emoji": "🫘",
+      "category": "legume",
+      "weight_raw": null,
+      "weight_grams": null,
+      "shelf_life": "1-2г",
+      "is_food": true,
+      "is_healthy": true,
+      "is_bulk_worthy": true,
+      "is_long_lasting": true,
+      "health_score": 6,
+      "diet_tags": [],
+      "macros": {
+        "kcal": 81,
+        "p": 5.4,
+        "f": 0.4,
+        "c": 14
+      },
+      "is_junk": false,
+      "is_high_protein": false,
+      "is_good_carb": true,
+      "is_good_fat": false,
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/4337185810701_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "product_id": "kaufland-k-classic-грах",
+      "last_seen": "2026-12-16",
+      "first_seen": "2026-12-16",
+      "price_history": [
+        {
+          "date": "2026-12-16",
+          "store": "Kaufland",
+          "price": 0.81,
+          "price_eur": 0.41,
+          "old_price": 1.02,
+          "discount_pct": 21
+        }
+      ],
+      "lowest_price": 0.81,
+      "lowest_price_date": "2026-12-16",
+      "avg_price": 0.81
+    },
+    {
+      "name": "K-Classic WC Ароматизатор",
+      "store": "Kaufland",
+      "emoji": "🍺",
+      "category": "drinks",
+      "weight_raw": null,
+      "weight_grams": null,
+      "shelf_life": "малотраен",
+      "is_food": false,
+      "is_healthy": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "health_score": null,
+      "diet_tags": [],
+      "macros": null,
+      "is_junk": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/5410721883588_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "product_id": "kaufland-k-classic-wc-ароматизатор",
+      "last_seen": "2026-12-16",
+      "first_seen": "2026-12-16",
+      "price_history": [
+        {
+          "date": "2026-12-16",
+          "store": "Kaufland",
+          "price": 1.14,
+          "price_eur": 0.58,
+          "old_price": 1.53,
+          "discount_pct": 25
+        }
+      ],
+      "lowest_price": 1.14,
+      "lowest_price_date": "2026-12-16",
+      "avg_price": 1.14
+    },
+    {
+      "name": "CHIO Печен чипс",
+      "store": "Kaufland",
+      "emoji": "🛒",
+      "category": "other",
+      "weight_raw": null,
+      "weight_grams": null,
+      "shelf_life": null,
+      "is_food": false,
+      "is_healthy": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "health_score": null,
+      "diet_tags": [],
+      "macros": null,
+      "is_junk": true,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/5996253002326_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "product_id": "kaufland-chio-печен-чипс",
+      "last_seen": "2026-12-16",
+      "first_seen": "2026-12-16",
+      "price_history": [
+        {
+          "date": "2026-12-16",
+          "store": "Kaufland",
+          "price": 1.29,
+          "price_eur": 0.66,
+          "old_price": 2.04,
+          "discount_pct": 37
+        }
+      ],
+      "lowest_price": 1.29,
+      "lowest_price_date": "2026-12-16",
+      "avg_price": 1.29
+    },
+    {
+      "name": "BRIO Тиган Red Hot Ø28 см",
+      "store": "Kaufland",
+      "emoji": "🛒",
+      "category": "other",
+      "weight_raw": null,
+      "weight_grams": null,
+      "shelf_life": null,
+      "is_food": false,
+      "is_healthy": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "health_score": null,
+      "diet_tags": [],
+      "macros": null,
+      "is_junk": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/20912347_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "product_id": "kaufland-brio-тиган-red-hot-ø28-см",
+      "last_seen": "2026-12-16",
+      "first_seen": "2026-12-16",
+      "price_history": [
+        {
+          "date": "2026-12-16",
+          "store": "Kaufland",
+          "price": 9.99,
+          "price_eur": 5.11,
+          "old_price": 20.99,
+          "discount_pct": 52
+        }
+      ],
+      "lowest_price": 9.99,
+      "lowest_price_date": "2026-12-16",
+      "avg_price": 9.99
     }
   ]
 };
