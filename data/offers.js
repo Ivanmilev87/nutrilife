@@ -1,5 +1,5 @@
 const OFFERS_DATA = {
-  "generated_at": "2026-12-16T00:10:02.810299Z",
+  "generated_at": "2026-12-16T02:11:40.276259Z",
   "store_last_scraped": {
     "Billa": "2026-12-16",
     "Dar": "2026-12-16",
@@ -9,10 +9,10 @@ const OFFERS_DATA = {
     "T-Market": "2026-12-16"
   },
   "unavailable_stores": [],
-  "content_hash": "52c57560181901f5a1e2b5bac60198e3",
-  "total_offers": 4247,
-  "promo_offers": 1614,
-  "assortment_offers": 2633,
+  "content_hash": "6d36f437d80883498abccb58c04bda76",
+  "total_offers": 4343,
+  "promo_offers": 1708,
+  "assortment_offers": 2635,
   "stores": [
     "Billa",
     "Dar",
@@ -5593,6 +5593,94 @@ const OFFERS_DATA = {
       "price_signal": "normal"
     },
     {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 0.95,
+      "new_price_eur": 0.49,
+      "old_price": 1.27,
+      "old_price_eur": 0.65,
+      "discount_pct": 25,
+      "valid_from": "2026-11-23",
+      "valid_until": "2026-12-20",
+      "price_per_kg": 2.38,
+      "price_per_kg_eur": 1.22,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 0.95,
+          "price_eur": 0.49,
+          "old_price": 1.27,
+          "old_price_eur": 0.65,
+          "discount_pct": 25,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 0.95,
+      "comparison_count": 1,
+      "product_id": "kaufland-classic-max-салата-боб-с-лютеница-400g",
+      "weight_grams": 400,
+      "weight_raw": "400 г",
+      "name": "Classic Max Салата Боб с лютеница",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/3800058537643_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "legume",
+      "emoji": "🫘",
+      "health_score": 9,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": true,
+      "is_high_protein": false,
+      "is_good_carb": true,
+      "is_good_fat": false,
+      "is_bulk_worthy": true,
+      "is_long_lasting": true,
+      "diet_tags": [
+        "vegetarian",
+        "budget"
+      ],
+      "macros": {
+        "kcal": 15,
+        "p": 1.4,
+        "f": 0.2,
+        "c": 2.9
+      },
+      "avg_price": 1.19,
+      "lowest_price": 0.88,
+      "lowest_price_date": "2026-11-26",
+      "price_history": [
+        [
+          "2026-04-27",
+          1.98,
+          2.48,
+          20
+        ],
+        [
+          "2026-09-24",
+          0.95,
+          1.27,
+          25
+        ],
+        [
+          "2026-11-26",
+          0.88,
+          1.27,
+          31
+        ],
+        [
+          "2026-12-16",
+          0.95,
+          1.27,
+          25
+        ]
+      ],
+      "price_seen_count": 4,
+      "price_signal": "good"
+    },
+    {
       "store": "Fantastico",
       "address": null,
       "new_price": 0.97,
@@ -9136,6 +9224,74 @@ const OFFERS_DATA = {
       ],
       "price_seen_count": 7,
       "price_signal": "wait"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 1.49,
+      "new_price_eur": 0.76,
+      "old_price": 2.25,
+      "old_price_eur": 1.15,
+      "discount_pct": 34,
+      "valid_from": "2026-11-23",
+      "valid_until": "2026-12-20",
+      "price_per_kg": null,
+      "price_per_kg_eur": null,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 1.49,
+          "price_eur": 0.76,
+          "old_price": 2.25,
+          "old_price_eur": 1.15,
+          "discount_pct": 34,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 1.49,
+      "comparison_count": 1,
+      "product_id": "kaufland-хоризонт-яица-размер-s",
+      "name": "ХОРИЗОНТ Яйца размер S",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/20684181__P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "protein",
+      "emoji": "🍗",
+      "health_score": 9,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": true,
+      "is_high_protein": true,
+      "is_good_carb": true,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "diet_tags": [
+        "high_protein",
+        "vegetarian"
+      ],
+      "macros": {
+        "kcal": 130,
+        "p": 2.7,
+        "f": 0.3,
+        "c": 28
+      },
+      "avg_price": 1.49,
+      "lowest_price": 1.49,
+      "lowest_price_date": "2026-12-16",
+      "price_history": [
+        [
+          "2026-12-16",
+          1.49,
+          2.25,
+          34
+        ]
+      ],
+      "price_seen_count": 1,
+      "price_signal": "buy"
     },
     {
       "store": "Fantastico",
@@ -14265,6 +14421,182 @@ const OFFERS_DATA = {
     {
       "store": "Kaufland",
       "address": null,
+      "new_price": 2.16,
+      "new_price_eur": 1.1,
+      "old_price": 2.89,
+      "old_price_eur": 1.48,
+      "discount_pct": 25,
+      "valid_from": "2026-11-23",
+      "valid_until": "2026-12-20",
+      "price_per_kg": 5.4,
+      "price_per_kg_eur": 2.76,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 2.16,
+          "price_eur": 1.1,
+          "old_price": 2.89,
+          "old_price_eur": 1.48,
+          "discount_pct": 25,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 2.16,
+      "comparison_count": 1,
+      "product_id": "kaufland-веселина-боб-по-манастирски-без-консерванти-400g",
+      "weight_grams": 400,
+      "weight_raw": "400 г",
+      "name": "Веселина Боб по манастирски без консерванти",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/20791833_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "canned",
+      "emoji": "🥫",
+      "health_score": 9,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": true,
+      "is_high_protein": false,
+      "is_good_carb": true,
+      "is_good_fat": false,
+      "is_bulk_worthy": true,
+      "is_long_lasting": true,
+      "diet_tags": [
+        "vegetarian",
+        "budget"
+      ],
+      "macros": {
+        "kcal": 100,
+        "p": 15,
+        "f": 3,
+        "c": 2
+      },
+      "avg_price": 2.13,
+      "lowest_price": 2.02,
+      "lowest_price_date": "2026-11-26",
+      "price_history": [
+        [
+          "2026-09-24",
+          2.1,
+          2.81,
+          25
+        ],
+        [
+          "2026-10-22",
+          2.16,
+          2.89,
+          25
+        ],
+        [
+          "2026-11-26",
+          2.02,
+          2.89,
+          30
+        ],
+        [
+          "2026-11-30",
+          2.19,
+          2.89,
+          24
+        ],
+        [
+          "2026-12-16",
+          2.16,
+          2.89,
+          25
+        ]
+      ],
+      "price_seen_count": 5,
+      "price_signal": "normal"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 2.18,
+      "new_price_eur": 1.11,
+      "old_price": 2.91,
+      "old_price_eur": 1.49,
+      "discount_pct": 25,
+      "valid_from": "2026-11-23",
+      "valid_until": "2026-12-20",
+      "price_per_kg": 5.45,
+      "price_per_kg_eur": 2.79,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 2.18,
+          "price_eur": 1.11,
+          "old_price": 2.91,
+          "old_price_eur": 1.49,
+          "discount_pct": 25,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 2.18,
+      "comparison_count": 1,
+      "product_id": "kaufland-кенар-салата-зеле-моркови-и-маионеза-400g",
+      "weight_grams": 400,
+      "weight_raw": "400 г",
+      "name": "Кенар Салата зеле, моркови и майонеза",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/20278366_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "vegetable",
+      "emoji": "🥦",
+      "health_score": 9,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": true,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "diet_tags": [
+        "mediterranean",
+        "budget"
+      ],
+      "macros": {
+        "kcal": 41,
+        "p": 0.9,
+        "f": 0.2,
+        "c": 10
+      },
+      "avg_price": 2.13,
+      "lowest_price": 2.03,
+      "lowest_price_date": "2026-11-26",
+      "price_history": [
+        [
+          "2026-09-24",
+          2.18,
+          2.91,
+          25
+        ],
+        [
+          "2026-11-26",
+          2.03,
+          2.91,
+          30
+        ],
+        [
+          "2026-12-16",
+          2.18,
+          2.91,
+          25
+        ]
+      ],
+      "price_seen_count": 3,
+      "price_signal": "normal"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
       "new_price": 2.19,
       "new_price_eur": 1.12,
       "old_price": 2.69,
@@ -15106,6 +15438,162 @@ const OFFERS_DATA = {
         ]
       ],
       "price_seen_count": 2,
+      "price_signal": "normal"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 2.29,
+      "new_price_eur": 1.17,
+      "old_price": 3.06,
+      "old_price_eur": 1.56,
+      "discount_pct": 25,
+      "valid_from": "2026-11-23",
+      "valid_until": "2026-12-20",
+      "price_per_kg": 11.45,
+      "price_per_kg_eur": 5.85,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 2.29,
+          "price_eur": 1.17,
+          "old_price": 3.06,
+          "old_price_eur": 1.56,
+          "discount_pct": 25,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 2.29,
+      "comparison_count": 1,
+      "product_id": "kaufland-кенар-разядка-тиро-200g",
+      "weight_grams": 200,
+      "weight_raw": "200 г",
+      "name": "Кенар Разядка Тиро",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/3800058538022_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "vegetable",
+      "emoji": "🥦",
+      "health_score": 9,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": true,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "macros": {
+        "kcal": 83,
+        "p": 1.7,
+        "f": 1.2,
+        "c": 19
+      },
+      "avg_price": 2.24,
+      "lowest_price": 2.14,
+      "lowest_price_date": "2026-11-26",
+      "price_history": [
+        [
+          "2026-10-22",
+          2.29,
+          3.06,
+          25
+        ],
+        [
+          "2026-11-26",
+          2.14,
+          3.06,
+          30
+        ],
+        [
+          "2026-12-16",
+          2.29,
+          3.06,
+          25
+        ]
+      ],
+      "price_seen_count": 3,
+      "price_signal": "normal"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 2.29,
+      "new_price_eur": 1.17,
+      "old_price": 3.06,
+      "old_price_eur": 1.56,
+      "discount_pct": 25,
+      "valid_from": "2026-11-23",
+      "valid_until": "2026-12-20",
+      "price_per_kg": 11.45,
+      "price_per_kg_eur": 5.85,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 2.29,
+          "price_eur": 1.17,
+          "old_price": 3.06,
+          "old_price_eur": 1.56,
+          "discount_pct": 25,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 2.29,
+      "comparison_count": 1,
+      "product_id": "kaufland-кенар-разядка-различни-видове-200g",
+      "weight_grams": 200,
+      "weight_raw": "200 г",
+      "name": "Кенар Разядка различни видове",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/3800058538008_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "vegetable",
+      "emoji": "🥦",
+      "health_score": 9,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": true,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "macros": {
+        "kcal": 83,
+        "p": 1.7,
+        "f": 1.2,
+        "c": 19
+      },
+      "avg_price": 2.24,
+      "lowest_price": 2.14,
+      "lowest_price_date": "2026-11-26",
+      "price_history": [
+        [
+          "2026-09-24",
+          2.29,
+          3.06,
+          25
+        ],
+        [
+          "2026-11-26",
+          2.14,
+          3.06,
+          30
+        ],
+        [
+          "2026-12-16",
+          2.29,
+          3.06,
+          25
+        ]
+      ],
+      "price_seen_count": 3,
       "price_signal": "normal"
     },
     {
@@ -19161,6 +19649,108 @@ const OFFERS_DATA = {
       ],
       "price_seen_count": 13,
       "price_signal": "good"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 3.25,
+      "new_price_eur": 1.66,
+      "old_price": 4.34,
+      "old_price_eur": 2.22,
+      "discount_pct": 25,
+      "valid_from": "2026-11-23",
+      "valid_until": "2026-12-20",
+      "price_per_kg": 8.12,
+      "price_per_kg_eur": 4.15,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 3.25,
+          "price_eur": 1.66,
+          "old_price": 4.34,
+          "old_price_eur": 2.22,
+          "discount_pct": 25,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 3.25,
+      "comparison_count": 1,
+      "product_id": "kaufland-кенар-салата-снежанка-400g",
+      "weight_grams": 400,
+      "weight_raw": "400 г",
+      "name": "Кенар Салата Снежанка",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/3800058500180_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "vegetable",
+      "emoji": "🥦",
+      "health_score": 9,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": true,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "macros": {
+        "kcal": 15,
+        "p": 1.4,
+        "f": 0.2,
+        "c": 2.9
+      },
+      "avg_price": 3.04,
+      "lowest_price": 2.15,
+      "lowest_price_date": "2026-09-07",
+      "price_history": [
+        [
+          "2026-05-18",
+          4.21,
+          8.49,
+          50
+        ],
+        [
+          "2026-09-07",
+          2.15,
+          4.34,
+          50
+        ],
+        [
+          "2026-09-24",
+          3.25,
+          4.34,
+          25
+        ],
+        [
+          "2026-09-28",
+          2.15,
+          4.34,
+          50
+        ],
+        [
+          "2026-10-22",
+          3.25,
+          4.34,
+          25
+        ],
+        [
+          "2026-11-26",
+          3.03,
+          4.34,
+          30
+        ],
+        [
+          "2026-12-16",
+          3.25,
+          4.34,
+          25
+        ]
+      ],
+      "price_seen_count": 7,
+      "price_signal": "normal"
     },
     {
       "store": "Fantastico",
@@ -27835,6 +28425,81 @@ const OFFERS_DATA = {
       "price_signal": "wait"
     },
     {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 0.99,
+      "new_price_eur": 0.51,
+      "old_price": 2.39,
+      "old_price_eur": 1.22,
+      "discount_pct": 59,
+      "valid_from": "2026-11-23",
+      "valid_until": "2026-12-20",
+      "price_per_kg": 1.98,
+      "price_per_kg_eur": 1.01,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 0.99,
+          "price_eur": 0.51,
+          "old_price": 2.39,
+          "old_price_eur": 1.22,
+          "discount_pct": 59,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 0.99,
+      "comparison_count": 1,
+      "product_id": "kaufland-киви-голд-клас-i-500g",
+      "weight_grams": 500,
+      "weight_raw": "500 г",
+      "name": "Киви Голд Клас: I",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/00041174_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "vegetable",
+      "emoji": "🥦",
+      "health_score": 8,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": true,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "diet_tags": [
+        "budget"
+      ],
+      "macros": {
+        "kcal": 61,
+        "p": 1.1,
+        "f": 0.5,
+        "c": 15
+      },
+      "avg_price": 1.49,
+      "lowest_price": 0.99,
+      "lowest_price_date": "2026-12-16",
+      "price_history": [
+        [
+          "2026-11-30",
+          1.99,
+          2.39,
+          17
+        ],
+        [
+          "2026-12-16",
+          0.99,
+          2.39,
+          59
+        ]
+      ],
+      "price_seen_count": 2,
+      "price_signal": "buy"
+    },
+    {
       "store": "Dar",
       "address": null,
       "new_price": 0.99,
@@ -28194,6 +28859,99 @@ const OFFERS_DATA = {
       ],
       "price_seen_count": 2,
       "price_signal": "buy"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 1.14,
+      "new_price_eur": 0.58,
+      "old_price": 1.53,
+      "old_price_eur": 0.78,
+      "discount_pct": 25,
+      "valid_from": "2026-11-23",
+      "valid_until": "2026-12-20",
+      "price_per_kg": 2.85,
+      "price_per_kg_eur": 1.46,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 1.14,
+          "price_eur": 0.58,
+          "old_price": 1.53,
+          "old_price_eur": 0.78,
+          "discount_pct": 25,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 1.14,
+      "comparison_count": 1,
+      "product_id": "kaufland-бреи-салата-тиквички-с-млечен-сос-400g",
+      "weight_grams": 400,
+      "weight_raw": "400 г",
+      "name": "Брей! Салата Тиквички с млечен сос",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/257_00089018_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "vegetable",
+      "emoji": "🥦",
+      "health_score": 8,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": true,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "diet_tags": [
+        "budget"
+      ],
+      "macros": {
+        "kcal": 17,
+        "p": 1.2,
+        "f": 0.3,
+        "c": 3.1
+      },
+      "avg_price": 1.64,
+      "lowest_price": 1.07,
+      "lowest_price_date": "2026-11-26",
+      "price_history": [
+        [
+          "2026-06-15",
+          2.52,
+          2.99,
+          16
+        ],
+        [
+          "2026-08-03",
+          2.33,
+          2.99,
+          22
+        ],
+        [
+          "2026-09-24",
+          1.14,
+          1.53,
+          25
+        ],
+        [
+          "2026-11-26",
+          1.07,
+          1.53,
+          30
+        ],
+        [
+          "2026-12-16",
+          1.14,
+          1.53,
+          25
+        ]
+      ],
+      "price_seen_count": 5,
+      "price_signal": "good"
     },
     {
       "store": "Fantastico",
@@ -29736,6 +30494,93 @@ const OFFERS_DATA = {
         ]
       ],
       "price_seen_count": 11,
+      "price_signal": "normal"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 1.61,
+      "new_price_eur": 0.82,
+      "old_price": 2.15,
+      "old_price_eur": 1.1,
+      "discount_pct": 25,
+      "valid_from": "2026-11-23",
+      "valid_until": "2026-12-20",
+      "price_per_kg": 6.44,
+      "price_per_kg_eur": 3.29,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 1.61,
+          "price_eur": 0.82,
+          "old_price": 2.15,
+          "old_price_eur": 1.1,
+          "discount_pct": 25,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 1.61,
+      "comparison_count": 1,
+      "product_id": "kaufland-веселина-тиквички-с-млечен-сос-250g",
+      "weight_grams": 250,
+      "weight_raw": "250 г",
+      "name": "Веселина Тиквички с млечен сос",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/20791850_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "vegetable",
+      "emoji": "🥦",
+      "health_score": 8,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": true,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "diet_tags": [
+        "budget"
+      ],
+      "macros": {
+        "kcal": 17,
+        "p": 1.2,
+        "f": 0.3,
+        "c": 3.1
+      },
+      "avg_price": 1.56,
+      "lowest_price": 1.5,
+      "lowest_price_date": "2026-11-26",
+      "price_history": [
+        [
+          "2026-09-24",
+          1.53,
+          2.04,
+          25
+        ],
+        [
+          "2026-10-22",
+          1.61,
+          2.15,
+          25
+        ],
+        [
+          "2026-11-26",
+          1.5,
+          2.15,
+          30
+        ],
+        [
+          "2026-12-16",
+          1.61,
+          2.15,
+          25
+        ]
+      ],
+      "price_seen_count": 4,
       "price_signal": "normal"
     },
     {
@@ -31418,6 +32263,198 @@ const OFFERS_DATA = {
       "discount_pct": 25,
       "valid_from": "2026-11-23",
       "valid_until": "2026-12-20",
+      "price_per_kg": 5.72,
+      "price_per_kg_eur": 2.92,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 2.29,
+          "price_eur": 1.17,
+          "old_price": 3.06,
+          "old_price_eur": 1.56,
+          "discount_pct": 25,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 2.29,
+      "comparison_count": 1,
+      "product_id": "kaufland-бреи-катък-с-печени-чушки-400g",
+      "weight_grams": 400,
+      "weight_raw": "400 г",
+      "name": "Брей! Катък с печени чушки",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/4049726011217_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "vegetable",
+      "emoji": "🥦",
+      "health_score": 8,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": true,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "diet_tags": [
+        "budget"
+      ],
+      "macros": {
+        "kcal": 31,
+        "p": 1,
+        "f": 0.3,
+        "c": 6
+      },
+      "avg_price": 3.29,
+      "lowest_price": 2.14,
+      "lowest_price_date": "2026-11-26",
+      "price_history": [
+        [
+          "2026-08-03",
+          4.48,
+          5.98,
+          25
+        ],
+        [
+          "2026-08-31",
+          2.45,
+          3.06,
+          20
+        ],
+        [
+          "2026-09-20",
+          6.12,
+          9.18,
+          33
+        ],
+        [
+          "2026-10-22",
+          2.29,
+          3.06,
+          25
+        ],
+        [
+          "2026-11-26",
+          2.14,
+          3.06,
+          30
+        ],
+        [
+          "2026-12-16",
+          2.29,
+          3.06,
+          25
+        ]
+      ],
+      "price_seen_count": 6,
+      "price_signal": "good"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 2.29,
+      "new_price_eur": 1.17,
+      "old_price": 3.06,
+      "old_price_eur": 1.56,
+      "discount_pct": 25,
+      "valid_from": "2026-11-23",
+      "valid_until": "2026-12-20",
+      "price_per_kg": 5.72,
+      "price_per_kg_eur": 2.92,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 2.29,
+          "price_eur": 1.17,
+          "old_price": 3.06,
+          "old_price_eur": 1.56,
+          "discount_pct": 25,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 2.29,
+      "comparison_count": 1,
+      "product_id": "kaufland-бреи-салата-чушки-с-чесън-400g",
+      "weight_grams": 400,
+      "weight_raw": "400 г",
+      "name": "Брей! Салата чушки с чесън",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/257_00089021_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "vegetable",
+      "emoji": "🥦",
+      "health_score": 8,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": true,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "diet_tags": [
+        "budget"
+      ],
+      "macros": {
+        "kcal": 15,
+        "p": 1.4,
+        "f": 0.2,
+        "c": 2.9
+      },
+      "avg_price": 2.31,
+      "lowest_price": 2.14,
+      "lowest_price_date": "2026-11-26",
+      "price_history": [
+        [
+          "2026-09-24",
+          2.29,
+          3.06,
+          25
+        ],
+        [
+          "2026-10-19",
+          2.55,
+          3.06,
+          17
+        ],
+        [
+          "2026-11-09",
+          2.29,
+          3.06,
+          25
+        ],
+        [
+          "2026-11-26",
+          2.14,
+          3.06,
+          30
+        ],
+        [
+          "2026-12-16",
+          2.29,
+          3.06,
+          25
+        ]
+      ],
+      "price_seen_count": 5,
+      "price_signal": "normal"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 2.29,
+      "new_price_eur": 1.17,
+      "old_price": 3.06,
+      "old_price_eur": 1.56,
+      "discount_pct": 25,
+      "valid_from": "2026-11-23",
+      "valid_until": "2026-12-20",
       "price_per_kg": 4.58,
       "price_per_kg_eur": 2.34,
       "source_type": "promo",
@@ -32715,6 +33752,87 @@ const OFFERS_DATA = {
     {
       "store": "Kaufland",
       "address": null,
+      "new_price": 2.9,
+      "new_price_eur": 1.48,
+      "old_price": 3.87,
+      "old_price_eur": 1.98,
+      "discount_pct": 25,
+      "valid_from": "2026-11-23",
+      "valid_until": "2026-12-20",
+      "price_per_kg": 4.14,
+      "price_per_kg_eur": 2.12,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 2.9,
+          "price_eur": 1.48,
+          "old_price": 3.87,
+          "old_price_eur": 1.98,
+          "discount_pct": 25,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 2.9,
+      "comparison_count": 1,
+      "product_id": "kaufland-класик-салата-катък-с-печени-чушки-700g",
+      "weight_grams": 700,
+      "weight_raw": "700 г",
+      "name": "Класик Салата Катък с печени чушки",
+      "image": "https://media.kaufland.com/images/PPIM/KMO/BG300_20280185_P.jpg",
+      "category": "vegetable",
+      "emoji": "🥦",
+      "health_score": 8,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": true,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "diet_tags": [
+        "budget"
+      ],
+      "macros": {
+        "kcal": 15,
+        "p": 1.4,
+        "f": 0.2,
+        "c": 2.9
+      },
+      "avg_price": 2.82,
+      "lowest_price": 2.68,
+      "lowest_price_date": "2026-11-26",
+      "price_history": [
+        [
+          "2026-09-24",
+          2.87,
+          3.83,
+          25
+        ],
+        [
+          "2026-11-26",
+          2.68,
+          3.83,
+          30
+        ],
+        [
+          "2026-12-16",
+          2.9,
+          3.87,
+          25
+        ]
+      ],
+      "price_seen_count": 3,
+      "price_signal": "normal"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
       "new_price": 2.91,
       "new_price_eur": 1.49,
       "old_price": 3.89,
@@ -32896,6 +34014,82 @@ const OFFERS_DATA = {
       "price_signal": "wait"
     },
     {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 2.99,
+      "new_price_eur": 1.53,
+      "old_price": 3.99,
+      "old_price_eur": 2.04,
+      "discount_pct": 25,
+      "valid_from": "2026-11-23",
+      "valid_until": "2026-12-20",
+      "price_per_kg": null,
+      "price_per_kg_eur": null,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 2.99,
+          "price_eur": 1.53,
+          "old_price": 3.99,
+          "old_price_eur": 2.04,
+          "discount_pct": 25,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 2.99,
+      "comparison_count": 1,
+      "product_id": "kaufland-вернада-чушки-с-чесън-и-магданоз",
+      "name": "Вернада Чушки с чесън и магданоз",
+      "image": "https://media.kaufland.com/images/PPIM/KMO/BG300_20966938_P.jpg",
+      "category": "vegetable",
+      "emoji": "🥦",
+      "health_score": 8,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": true,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "macros": {
+        "kcal": 31,
+        "p": 1,
+        "f": 0.3,
+        "c": 6
+      },
+      "avg_price": 2.92,
+      "lowest_price": 2.79,
+      "lowest_price_date": "2026-11-26",
+      "price_history": [
+        [
+          "2026-11-09",
+          2.99,
+          3.99,
+          25
+        ],
+        [
+          "2026-11-26",
+          2.79,
+          3.99,
+          30
+        ],
+        [
+          "2026-12-16",
+          2.99,
+          3.99,
+          25
+        ]
+      ],
+      "price_seen_count": 3,
+      "price_signal": "normal"
+    },
+    {
       "store": "Fantastico",
       "address": null,
       "new_price": 2.99,
@@ -32969,6 +34163,87 @@ const OFFERS_DATA = {
       ],
       "price_seen_count": 2,
       "price_signal": "buy"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 3.06,
+      "new_price_eur": 1.56,
+      "old_price": 4.09,
+      "old_price_eur": 2.09,
+      "discount_pct": 25,
+      "valid_from": "2026-11-23",
+      "valid_until": "2026-12-20",
+      "price_per_kg": 7.65,
+      "price_per_kg_eur": 3.91,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 3.06,
+          "price_eur": 1.56,
+          "old_price": 4.09,
+          "old_price_eur": 2.09,
+          "discount_pct": 25,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 3.06,
+      "comparison_count": 1,
+      "product_id": "kaufland-meggle-разядка-с-чушки-различни-видове-400g",
+      "weight_grams": 400,
+      "weight_raw": "400 г",
+      "name": "MEGGLE Разядка с чушки различни видове",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/20759100_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "vegetable",
+      "emoji": "🥦",
+      "health_score": 8,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": true,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "diet_tags": [
+        "budget"
+      ],
+      "macros": {
+        "kcal": 31,
+        "p": 1,
+        "f": 0.3,
+        "c": 6
+      },
+      "avg_price": 2.99,
+      "lowest_price": 2.86,
+      "lowest_price_date": "2026-11-26",
+      "price_history": [
+        [
+          "2026-09-24",
+          3.06,
+          4.09,
+          25
+        ],
+        [
+          "2026-11-26",
+          2.86,
+          4.09,
+          30
+        ],
+        [
+          "2026-12-16",
+          3.06,
+          4.09,
+          25
+        ]
+      ],
+      "price_seen_count": 3,
+      "price_signal": "normal"
     },
     {
       "store": "Fantastico",
@@ -38378,6 +39653,113 @@ const OFFERS_DATA = {
       "price_signal": "buy"
     },
     {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 0.77,
+      "new_price_eur": 0.39,
+      "old_price": 0.97,
+      "old_price_eur": 0.5,
+      "discount_pct": 21,
+      "valid_from": "2026-11-23",
+      "valid_until": "2026-12-20",
+      "price_per_kg": 1.54,
+      "price_per_kg_eur": 0.79,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 0.77,
+          "price_eur": 0.39,
+          "old_price": 0.97,
+          "old_price_eur": 0.5,
+          "discount_pct": 21,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 0.77,
+      "comparison_count": 1,
+      "product_id": "kaufland-домлян-кисело-мляко-500g",
+      "weight_grams": 500,
+      "weight_raw": "500 г",
+      "name": "Домлян Кисело мляко",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/00069516_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+      "category": "dairy",
+      "emoji": "🥛",
+      "health_score": 7,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": true,
+      "is_high_protein": true,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "diet_tags": [
+        "high_protein",
+        "vegetarian",
+        "budget"
+      ],
+      "macros": {
+        "kcal": 61,
+        "p": 3.5,
+        "f": 3.3,
+        "c": 4.7
+      },
+      "avg_price": 0.95,
+      "lowest_price": 0.65,
+      "lowest_price_date": "2026-11-12",
+      "price_history": [
+        [
+          "2026-06-01",
+          1.55,
+          1.99,
+          22
+        ],
+        [
+          "2026-07-02",
+          1.27,
+          1.9,
+          33
+        ],
+        [
+          "2026-09-14",
+          0.85,
+          1.02,
+          17
+        ],
+        [
+          "2026-10-19",
+          0.79,
+          1.02,
+          23
+        ],
+        [
+          "2026-11-12",
+          0.65,
+          0.92,
+          29
+        ],
+        [
+          "2026-11-23",
+          0.79,
+          0.97,
+          19
+        ],
+        [
+          "2026-12-16",
+          0.77,
+          0.97,
+          21
+        ]
+      ],
+      "price_seen_count": 7,
+      "price_signal": "good"
+    },
+    {
       "store": "Fantastico",
       "address": null,
       "new_price": 0.78,
@@ -39790,6 +41172,93 @@ const OFFERS_DATA = {
         ]
       ],
       "price_seen_count": 15,
+      "price_signal": "buy"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 0.99,
+      "new_price_eur": 0.51,
+      "old_price": 1.37,
+      "old_price_eur": 0.7,
+      "discount_pct": 28,
+      "valid_from": "2026-11-23",
+      "valid_until": "2026-12-20",
+      "price_per_kg": 1.24,
+      "price_per_kg_eur": 0.63,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 0.99,
+          "price_eur": 0.51,
+          "old_price": 1.37,
+          "old_price_eur": 0.7,
+          "discount_pct": 28,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 0.99,
+      "comparison_count": 1,
+      "product_id": "kaufland-k-classic-белени-домати-цели-800g",
+      "weight_grams": 800,
+      "weight_raw": "800 г",
+      "name": "K-Classic Белени домати цели",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/4300175630092_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "vegetable",
+      "emoji": "🥦",
+      "health_score": 7,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": true,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": true,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "diet_tags": [
+        "budget"
+      ],
+      "macros": {
+        "kcal": 18,
+        "p": 0.9,
+        "f": 0.2,
+        "c": 3.9
+      },
+      "avg_price": 1.28,
+      "lowest_price": 0.99,
+      "lowest_price_date": "2026-10-05",
+      "price_history": [
+        [
+          "2026-05-07",
+          1.99,
+          2.68,
+          26
+        ],
+        [
+          "2026-10-05",
+          0.99,
+          1.37,
+          28
+        ],
+        [
+          "2026-11-02",
+          1.15,
+          1.37,
+          16
+        ],
+        [
+          "2026-12-16",
+          0.99,
+          1.37,
+          28
+        ]
+      ],
+      "price_seen_count": 4,
       "price_signal": "buy"
     },
     {
@@ -52407,6 +53876,112 @@ const OFFERS_DATA = {
       "price_signal": "buy"
     },
     {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 1.99,
+      "new_price_eur": 1.02,
+      "old_price": 3.79,
+      "old_price_eur": 1.94,
+      "discount_pct": 47,
+      "valid_from": "2026-11-23",
+      "valid_until": "2026-12-20",
+      "price_per_kg": null,
+      "price_per_kg_eur": null,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 1.99,
+          "price_eur": 1.02,
+          "old_price": 3.79,
+          "old_price_eur": 1.94,
+          "discount_pct": 47,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 1.99,
+      "comparison_count": 1,
+      "product_id": "kaufland-розови-домати",
+      "name": "Розови домати",
+      "image": "https://media.kaufland.com/images/PPIM/KMO/BG300_09700378_P.jpg",
+      "category": "vegetable",
+      "emoji": "🥦",
+      "health_score": 7,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": true,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "macros": {
+        "kcal": 18,
+        "p": 0.9,
+        "f": 0.2,
+        "c": 3.9
+      },
+      "avg_price": 2.72,
+      "lowest_price": 1.29,
+      "lowest_price_date": "2026-09-07",
+      "price_history": [
+        [
+          "2026-07-20",
+          2.33,
+          null,
+          null
+        ],
+        [
+          "2026-08-03",
+          2.52,
+          5.85,
+          57
+        ],
+        [
+          "2026-09-07",
+          1.29,
+          1.99,
+          35
+        ],
+        [
+          "2026-09-28",
+          1.39,
+          2.39,
+          42
+        ],
+        [
+          "2026-10-19",
+          1.63,
+          3.05,
+          47
+        ],
+        [
+          "2026-11-09",
+          1.89,
+          1.99,
+          5
+        ],
+        [
+          "2026-11-19",
+          1.95,
+          3.05,
+          36
+        ],
+        [
+          "2026-12-16",
+          1.99,
+          3.79,
+          47
+        ]
+      ],
+      "price_seen_count": 12,
+      "price_signal": "good"
+    },
+    {
       "store": "Fantastico",
       "address": null,
       "new_price": 1.99,
@@ -54769,6 +56344,76 @@ const OFFERS_DATA = {
       ],
       "price_seen_count": 3,
       "price_signal": "normal"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 2.46,
+      "new_price_eur": 1.26,
+      "old_price": 3.29,
+      "old_price_eur": 1.68,
+      "discount_pct": 25,
+      "valid_from": "2026-11-23",
+      "valid_until": "2026-12-20",
+      "price_per_kg": 2.46,
+      "price_per_kg_eur": 1.26,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 2.46,
+          "price_eur": 1.26,
+          "old_price": 3.29,
+          "old_price_eur": 1.68,
+          "discount_pct": 25,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 2.46,
+      "comparison_count": 1,
+      "product_id": "kaufland-k-classic-картофена-салата-1000g",
+      "weight_grams": 1000,
+      "weight_raw": "1 кг",
+      "name": "K-CLASSIC Картофена салата",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/256-20924974_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "vegetable",
+      "emoji": "🥦",
+      "health_score": 7,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": true,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "diet_tags": [
+        "vegetarian",
+        "budget"
+      ],
+      "macros": {
+        "kcal": 77,
+        "p": 2,
+        "f": 0.1,
+        "c": 17
+      },
+      "avg_price": 2.46,
+      "lowest_price": 2.46,
+      "lowest_price_date": "2026-12-16",
+      "price_history": [
+        [
+          "2026-12-16",
+          2.46,
+          3.29,
+          25
+        ]
+      ],
+      "price_seen_count": 1,
+      "price_signal": "buy"
     },
     {
       "store": "Kaufland",
@@ -57197,6 +58842,76 @@ const OFFERS_DATA = {
           2.91,
           3.99,
           27
+        ]
+      ],
+      "price_seen_count": 1,
+      "price_signal": "buy"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 2.95,
+      "new_price_eur": 1.51,
+      "old_price": 4.79,
+      "old_price_eur": 2.45,
+      "discount_pct": 38,
+      "valid_from": "2026-11-23",
+      "valid_until": "2026-12-20",
+      "price_per_kg": 0.59,
+      "price_per_kg_eur": 0.3,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 2.95,
+          "price_eur": 1.51,
+          "old_price": 4.79,
+          "old_price_eur": 2.45,
+          "discount_pct": 38,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 2.95,
+      "comparison_count": 1,
+      "product_id": "kaufland-картофи-мити-5-кг-в-мрежа-5000g",
+      "weight_grams": 5000,
+      "weight_raw": "5 кг",
+      "name": "Картофи мити 5 кг в мрежа",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/09702390C_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "vegetable",
+      "emoji": "🥦",
+      "health_score": 7,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": true,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "diet_tags": [
+        "vegetarian",
+        "budget"
+      ],
+      "macros": {
+        "kcal": 77,
+        "p": 2,
+        "f": 0.1,
+        "c": 17
+      },
+      "avg_price": 2.95,
+      "lowest_price": 2.95,
+      "lowest_price_date": "2026-12-16",
+      "price_history": [
+        [
+          "2026-12-16",
+          2.95,
+          4.79,
+          38
         ]
       ],
       "price_seen_count": 1,
@@ -87022,6 +88737,87 @@ const OFFERS_DATA = {
       "price_signal": "buy"
     },
     {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 3.89,
+      "new_price_eur": 1.99,
+      "old_price": null,
+      "old_price_eur": null,
+      "discount_pct": null,
+      "valid_from": "2026-11-23",
+      "valid_until": "2026-12-20",
+      "price_per_kg": 3.89,
+      "price_per_kg_eur": 1.99,
+      "source_type": "assortment",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 3.89,
+          "price_eur": 1.99,
+          "old_price": null,
+          "old_price_eur": null,
+          "discount_pct": null,
+          "source_type": "assortment"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 3.89,
+      "comparison_count": 1,
+      "product_id": "kaufland-свински-гърди-от-свежата-витрина",
+      "name": "Свински гърди от свежата витрина",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/00113005_P-1?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "protein",
+      "emoji": "🍗",
+      "health_score": 6,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": true,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "diet_tags": [
+        "high_protein",
+        "keto",
+        "budget"
+      ],
+      "macros": {
+        "kcal": 242,
+        "p": 27,
+        "f": 14,
+        "c": 0
+      },
+      "avg_price": 4.62,
+      "lowest_price": 3.89,
+      "lowest_price_date": "2026-12-16",
+      "price_history": [
+        [
+          "2026-10-29",
+          5.99,
+          7.41,
+          19
+        ],
+        [
+          "2026-11-23",
+          3.99,
+          null,
+          null
+        ],
+        [
+          "2026-12-16",
+          3.89,
+          null,
+          null
+        ]
+      ],
+      "price_seen_count": 3,
+      "price_signal": "buy"
+    },
+    {
       "store": "Lidl",
       "address": null,
       "new_price": 3.98,
@@ -102432,6 +104228,93 @@ const OFFERS_DATA = {
       "address": null,
       "new_price": 0.95,
       "new_price_eur": 0.49,
+      "old_price": 1.27,
+      "old_price_eur": 0.65,
+      "discount_pct": 25,
+      "valid_from": "2026-11-23",
+      "valid_until": "2026-12-20",
+      "price_per_kg": 2.38,
+      "price_per_kg_eur": 1.22,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 0.95,
+          "price_eur": 0.49,
+          "old_price": 1.27,
+          "old_price_eur": 0.65,
+          "discount_pct": 25,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 0.95,
+      "comparison_count": 1,
+      "product_id": "kaufland-хапни-руска-салата-400g",
+      "weight_grams": 400,
+      "weight_raw": "400 г",
+      "name": "Хапни Руска салата",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/01200311_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "vegetable",
+      "emoji": "🥦",
+      "health_score": 5,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": true,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "diet_tags": [
+        "budget"
+      ],
+      "macros": {
+        "kcal": 15,
+        "p": 1.4,
+        "f": 0.2,
+        "c": 2.9
+      },
+      "avg_price": 1.94,
+      "lowest_price": 0.88,
+      "lowest_price_date": "2026-11-26",
+      "price_history": [
+        [
+          "2026-05-07",
+          4.99,
+          null,
+          null
+        ],
+        [
+          "2026-11-09",
+          0.95,
+          1.27,
+          25
+        ],
+        [
+          "2026-11-26",
+          0.88,
+          1.27,
+          31
+        ],
+        [
+          "2026-12-16",
+          0.95,
+          1.27,
+          25
+        ]
+      ],
+      "price_seen_count": 4,
+      "price_signal": "good"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 0.95,
+      "new_price_eur": 0.49,
       "old_price": 1.19,
       "old_price_eur": 0.61,
       "discount_pct": 20,
@@ -106280,6 +108163,117 @@ const OFFERS_DATA = {
       "image": "https://cdn.metro-group.com/bg/bg_pim_341796001001_01?format=jpg&quality=80&dpi=72"
     },
     {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 1.06,
+      "new_price_eur": 0.54,
+      "old_price": 1.42,
+      "old_price_eur": 0.73,
+      "discount_pct": 25,
+      "valid_from": "2026-11-23",
+      "valid_until": "2026-12-20",
+      "price_per_kg": 4.24,
+      "price_per_kg_eur": 2.17,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 1.06,
+          "price_eur": 0.54,
+          "old_price": 1.42,
+          "old_price_eur": 0.73,
+          "discount_pct": 25,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 1.06,
+      "comparison_count": 1,
+      "product_id": "kaufland-classic-max-салата-дзадзики-250g",
+      "weight_grams": 250,
+      "weight_raw": "250 г",
+      "name": "Classic Max Салата Дзадзики",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/00051273_P-1?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "vegetable",
+      "emoji": "🥦",
+      "health_score": 5,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": true,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "diet_tags": [
+        "budget"
+      ],
+      "macros": {
+        "kcal": 15,
+        "p": 1.4,
+        "f": 0.2,
+        "c": 2.9
+      },
+      "avg_price": 1.54,
+      "lowest_price": 0.99,
+      "lowest_price_date": "2026-11-26",
+      "price_history": [
+        [
+          "2026-04-27",
+          2.21,
+          2.78,
+          21
+        ],
+        [
+          "2026-05-18",
+          2.25,
+          2.78,
+          19
+        ],
+        [
+          "2026-07-20",
+          2.44,
+          2.78,
+          12
+        ],
+        [
+          "2026-08-17",
+          1.19,
+          1.42,
+          16
+        ],
+        [
+          "2026-09-07",
+          1.15,
+          1.42,
+          19
+        ],
+        [
+          "2026-09-24",
+          1.06,
+          1.42,
+          25
+        ],
+        [
+          "2026-11-26",
+          0.99,
+          1.42,
+          30
+        ],
+        [
+          "2026-12-16",
+          1.06,
+          1.42,
+          25
+        ]
+      ],
+      "price_seen_count": 8,
+      "price_signal": "good"
+    },
+    {
       "store": "Fantastico",
       "address": null,
       "new_price": 1.06,
@@ -107876,6 +109870,87 @@ const OFFERS_DATA = {
       "price_seen_count": 9,
       "price_signal": "normal",
       "image": "https://api.bulmag.org/thumbnails/9da40d906c8bf003965071262cdff1ed.jpeg"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 1.14,
+      "new_price_eur": 0.58,
+      "old_price": 1.53,
+      "old_price_eur": 0.78,
+      "discount_pct": 25,
+      "valid_from": "2026-11-23",
+      "valid_until": "2026-12-20",
+      "price_per_kg": 2.85,
+      "price_per_kg_eur": 1.46,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 1.14,
+          "price_eur": 0.58,
+          "old_price": 1.53,
+          "old_price_eur": 0.78,
+          "discount_pct": 25,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 1.14,
+      "comparison_count": 1,
+      "product_id": "kaufland-хапни-салата-снежанка-400g",
+      "weight_grams": 400,
+      "weight_raw": "400 г",
+      "name": "Хапни Салата Снежанка",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/3800799043847_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "vegetable",
+      "emoji": "🥦",
+      "health_score": 5,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": true,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "diet_tags": [
+        "budget"
+      ],
+      "macros": {
+        "kcal": 15,
+        "p": 1.4,
+        "f": 0.2,
+        "c": 2.9
+      },
+      "avg_price": 1.12,
+      "lowest_price": 1.07,
+      "lowest_price_date": "2026-11-26",
+      "price_history": [
+        [
+          "2026-09-24",
+          1.14,
+          1.53,
+          25
+        ],
+        [
+          "2026-11-26",
+          1.07,
+          1.53,
+          30
+        ],
+        [
+          "2026-12-16",
+          1.14,
+          1.53,
+          25
+        ]
+      ],
+      "price_seen_count": 3,
+      "price_signal": "normal"
     },
     {
       "store": "Fantastico",
@@ -114245,6 +116320,163 @@ const OFFERS_DATA = {
       "address": null,
       "new_price": 1.49,
       "new_price_eur": 0.76,
+      "old_price": 1.99,
+      "old_price_eur": 1.02,
+      "discount_pct": 25,
+      "valid_from": "2026-11-23",
+      "valid_until": "2026-12-20",
+      "price_per_kg": null,
+      "price_per_kg_eur": null,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 1.49,
+          "price_eur": 0.76,
+          "old_price": 1.99,
+          "old_price_eur": 1.02,
+          "discount_pct": 25,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 1.49,
+      "comparison_count": 1,
+      "product_id": "kaufland-paltsidis-дзадзики-млечна-салата",
+      "name": "Paltsidis Дзадзики млечна салата",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/5202073000115_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "vegetable",
+      "emoji": "🥦",
+      "health_score": 5,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": true,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "macros": {
+        "kcal": 15,
+        "p": 1.4,
+        "f": 0.2,
+        "c": 2.9
+      },
+      "avg_price": 1.46,
+      "lowest_price": 1.39,
+      "lowest_price_date": "2026-11-26",
+      "price_history": [
+        [
+          "2026-11-09",
+          1.49,
+          1.99,
+          25
+        ],
+        [
+          "2026-11-26",
+          1.39,
+          1.99,
+          30
+        ],
+        [
+          "2026-12-16",
+          1.49,
+          1.99,
+          25
+        ]
+      ],
+      "price_seen_count": 3,
+      "price_signal": "normal"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 1.49,
+      "new_price_eur": 0.76,
+      "old_price": 1.99,
+      "old_price_eur": 1.02,
+      "discount_pct": 25,
+      "valid_from": "2026-11-23",
+      "valid_until": "2026-12-20",
+      "price_per_kg": 2.13,
+      "price_per_kg_eur": 1.09,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 1.49,
+          "price_eur": 0.76,
+          "old_price": 1.99,
+          "old_price_eur": 1.02,
+          "discount_pct": 25,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 1.49,
+      "comparison_count": 1,
+      "product_id": "kaufland-руска-салата-700g",
+      "weight_grams": 700,
+      "weight_raw": "700 г",
+      "name": "Руска салата",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/20281433_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "vegetable",
+      "emoji": "🥦",
+      "health_score": 5,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": true,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "diet_tags": [
+        "budget"
+      ],
+      "macros": {
+        "kcal": 15,
+        "p": 1.4,
+        "f": 0.2,
+        "c": 2.9
+      },
+      "avg_price": 1.46,
+      "lowest_price": 1.39,
+      "lowest_price_date": "2026-11-26",
+      "price_history": [
+        [
+          "2026-09-24",
+          1.49,
+          1.99,
+          25
+        ],
+        [
+          "2026-11-26",
+          1.39,
+          1.99,
+          30
+        ],
+        [
+          "2026-12-16",
+          1.49,
+          1.99,
+          25
+        ]
+      ],
+      "price_seen_count": 3,
+      "price_signal": "normal"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 1.49,
+      "new_price_eur": 0.76,
       "old_price": 1.78,
       "old_price_eur": 0.91,
       "discount_pct": 16,
@@ -116101,6 +118333,93 @@ const OFFERS_DATA = {
       "price_signal": "good"
     },
     {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 1.56,
+      "new_price_eur": 0.8,
+      "old_price": 2.09,
+      "old_price_eur": 1.07,
+      "discount_pct": 25,
+      "valid_from": "2026-11-23",
+      "valid_until": "2026-12-20",
+      "price_per_kg": 6.24,
+      "price_per_kg_eur": 3.19,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 1.56,
+          "price_eur": 0.8,
+          "old_price": 2.09,
+          "old_price_eur": 1.07,
+          "discount_pct": 25,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 1.56,
+      "comparison_count": 1,
+      "product_id": "kaufland-веселина-европеиска-салата-250g",
+      "weight_grams": 250,
+      "weight_raw": "250 г",
+      "name": "Веселина Европейска салата",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/20791836_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "vegetable",
+      "emoji": "🥦",
+      "health_score": 5,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": true,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "diet_tags": [
+        "budget"
+      ],
+      "macros": {
+        "kcal": 15,
+        "p": 1.4,
+        "f": 0.2,
+        "c": 2.9
+      },
+      "avg_price": 1.53,
+      "lowest_price": 1.46,
+      "lowest_price_date": "2026-11-26",
+      "price_history": [
+        [
+          "2026-09-24",
+          1.53,
+          2.04,
+          25
+        ],
+        [
+          "2026-10-22",
+          1.56,
+          2.09,
+          25
+        ],
+        [
+          "2026-11-26",
+          1.46,
+          2.09,
+          30
+        ],
+        [
+          "2026-12-16",
+          1.56,
+          2.09,
+          25
+        ]
+      ],
+      "price_seen_count": 4,
+      "price_signal": "normal"
+    },
+    {
       "store": "Fantastico",
       "address": null,
       "new_price": 1.58,
@@ -117193,6 +119512,168 @@ const OFFERS_DATA = {
         ]
       ],
       "price_seen_count": 2,
+      "price_signal": "buy"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 1.59,
+      "new_price_eur": 0.81,
+      "old_price": 2.19,
+      "old_price_eur": 1.12,
+      "discount_pct": 27,
+      "valid_from": "2026-11-23",
+      "valid_until": "2026-12-20",
+      "price_per_kg": 18.71,
+      "price_per_kg_eur": 9.57,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 1.59,
+          "price_eur": 0.81,
+          "old_price": 2.19,
+          "old_price_eur": 1.12,
+          "discount_pct": 27,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 1.59,
+      "comparison_count": 1,
+      "product_id": "kaufland-fit-spo-протеиново-барче-различни-видове-85g",
+      "weight_grams": 85,
+      "weight_raw": "85 г",
+      "name": "FIT SPO Протеиново барче различни видове",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/3800224890367_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "other",
+      "emoji": "🛒",
+      "health_score": 5,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": true,
+      "is_high_protein": true,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "avg_price": 1.56,
+      "lowest_price": 1.53,
+      "lowest_price_date": "2026-11-02",
+      "price_history": [
+        [
+          "2026-11-02",
+          1.53,
+          2.19,
+          30
+        ],
+        [
+          "2026-11-09",
+          1.55,
+          2.19,
+          29
+        ],
+        [
+          "2026-12-16",
+          1.59,
+          2.19,
+          27
+        ]
+      ],
+      "price_seen_count": 3,
+      "price_signal": "normal"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 1.59,
+      "new_price_eur": 0.81,
+      "old_price": 2.24,
+      "old_price_eur": 1.15,
+      "discount_pct": 29,
+      "valid_from": "2026-11-23",
+      "valid_until": "2026-12-20",
+      "price_per_kg": 18.71,
+      "price_per_kg_eur": 9.57,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 1.59,
+          "price_eur": 0.81,
+          "old_price": 2.24,
+          "old_price_eur": 1.15,
+          "discount_pct": 29,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 1.59,
+      "comparison_count": 1,
+      "product_id": "kaufland-fit-spo-протеиново-барче-salted-carame-85g",
+      "weight_grams": 85,
+      "weight_raw": "85 г",
+      "name": "Fit Spo Протеиново барче Salted Carame",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/20342556_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "other",
+      "emoji": "🛒",
+      "health_score": 5,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": true,
+      "is_high_protein": true,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "avg_price": 2.35,
+      "lowest_price": 1.55,
+      "lowest_price_date": "2026-11-09",
+      "price_history": [
+        [
+          "2026-05-16",
+          3.05,
+          4.38,
+          30
+        ],
+        [
+          "2026-06-01",
+          3.29,
+          4.38,
+          25
+        ],
+        [
+          "2026-07-06",
+          3.05,
+          4.38,
+          30
+        ],
+        [
+          "2026-08-13",
+          1.56,
+          2.24,
+          30
+        ],
+        [
+          "2026-11-09",
+          1.55,
+          2.24,
+          31
+        ],
+        [
+          "2026-12-16",
+          1.59,
+          2.24,
+          29
+        ]
+      ],
+      "price_seen_count": 6,
       "price_signal": "buy"
     },
     {
@@ -119247,6 +121728,93 @@ const OFFERS_DATA = {
       "price_signal": "wait"
     },
     {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 1.76,
+      "new_price_eur": 0.9,
+      "old_price": 2.35,
+      "old_price_eur": 1.2,
+      "discount_pct": 25,
+      "valid_from": "2026-11-23",
+      "valid_until": "2026-12-20",
+      "price_per_kg": 4.63,
+      "price_per_kg_eur": 2.37,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 1.76,
+          "price_eur": 0.9,
+          "old_price": 2.35,
+          "old_price_eur": 1.2,
+          "discount_pct": 25,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 1.76,
+      "comparison_count": 1,
+      "product_id": "kaufland-k-classic-салата-с-патладжан-380g",
+      "weight_grams": 380,
+      "weight_raw": "380 г",
+      "name": "K-CLASSIC Салата с патладжан",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/20922121B_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "vegetable",
+      "emoji": "🥦",
+      "health_score": 5,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": true,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "diet_tags": [
+        "budget"
+      ],
+      "macros": {
+        "kcal": 25,
+        "p": 1,
+        "f": 0.2,
+        "c": 6
+      },
+      "avg_price": 1.79,
+      "lowest_price": 1.64,
+      "lowest_price_date": "2026-11-26",
+      "price_history": [
+        [
+          "2026-11-09",
+          1.76,
+          2.35,
+          25
+        ],
+        [
+          "2026-11-26",
+          1.64,
+          2.35,
+          30
+        ],
+        [
+          "2026-11-30",
+          1.99,
+          2.35,
+          15
+        ],
+        [
+          "2026-12-16",
+          1.76,
+          2.35,
+          25
+        ]
+      ],
+      "price_seen_count": 4,
+      "price_signal": "normal"
+    },
+    {
       "store": "Fantastico",
       "address": null,
       "new_price": 1.77,
@@ -119450,6 +122018,93 @@ const OFFERS_DATA = {
       ],
       "price_seen_count": 9,
       "price_signal": "wait"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 1.79,
+      "new_price_eur": 0.92,
+      "old_price": 2.39,
+      "old_price_eur": 1.22,
+      "discount_pct": 25,
+      "valid_from": "2026-11-23",
+      "valid_until": "2026-12-20",
+      "price_per_kg": 4.71,
+      "price_per_kg_eur": 2.41,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 1.79,
+          "price_eur": 0.92,
+          "old_price": 2.39,
+          "old_price_eur": 1.22,
+          "discount_pct": 25,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 1.79,
+      "comparison_count": 1,
+      "product_id": "kaufland-k-classic-салата-с-цедено-мляко-и-червено-цвекло-380g",
+      "weight_grams": 380,
+      "weight_raw": "380 г",
+      "name": "K-CLASSIC Салата с цедено мляко и червено цвекло",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/20922120B_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "dairy",
+      "emoji": "🥛",
+      "health_score": 5,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": true,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "diet_tags": [
+        "budget"
+      ],
+      "macros": {
+        "kcal": 43,
+        "p": 1.6,
+        "f": 0.2,
+        "c": 10
+      },
+      "avg_price": 1.81,
+      "lowest_price": 1.67,
+      "lowest_price_date": "2026-11-26",
+      "price_history": [
+        [
+          "2026-11-09",
+          1.79,
+          2.39,
+          25
+        ],
+        [
+          "2026-11-26",
+          1.67,
+          2.39,
+          30
+        ],
+        [
+          "2026-11-30",
+          1.99,
+          2.39,
+          17
+        ],
+        [
+          "2026-12-16",
+          1.79,
+          2.39,
+          25
+        ]
+      ],
+      "price_seen_count": 4,
+      "price_signal": "normal"
     },
     {
       "store": "Billa",
@@ -121311,6 +123966,285 @@ const OFFERS_DATA = {
       "price_signal": "wait"
     },
     {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 1.91,
+      "new_price_eur": 0.98,
+      "old_price": 2.55,
+      "old_price_eur": 1.3,
+      "discount_pct": 25,
+      "valid_from": "2026-11-23",
+      "valid_until": "2026-12-20",
+      "price_per_kg": 2.73,
+      "price_per_kg_eur": 1.4,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 1.91,
+          "price_eur": 0.98,
+          "old_price": 2.55,
+          "old_price_eur": 1.3,
+          "discount_pct": 25,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 1.91,
+      "comparison_count": 1,
+      "product_id": "kaufland-салата-снежанка-700g",
+      "weight_grams": 700,
+      "weight_raw": "700 г",
+      "name": "Салата Снежанка",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/20281386_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "vegetable",
+      "emoji": "🥦",
+      "health_score": 5,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": true,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "diet_tags": [
+        "budget"
+      ],
+      "macros": {
+        "kcal": 15,
+        "p": 1.4,
+        "f": 0.2,
+        "c": 2.9
+      },
+      "avg_price": 3.75,
+      "lowest_price": 1.78,
+      "lowest_price_date": "2026-11-26",
+      "price_history": [
+        [
+          "2026-09-14",
+          2.39,
+          2.89,
+          17
+        ],
+        [
+          "2026-09-24",
+          1.91,
+          2.55,
+          25
+        ],
+        [
+          "2026-10-11",
+          2.89,
+          3.37,
+          14
+        ],
+        [
+          "2026-10-22",
+          1.91,
+          2.55,
+          25
+        ],
+        [
+          "2026-11-02",
+          2.89,
+          3.37,
+          14
+        ],
+        [
+          "2026-11-09",
+          1.91,
+          2.55,
+          25
+        ],
+        [
+          "2026-11-26",
+          1.78,
+          2.55,
+          30
+        ],
+        [
+          "2026-12-16",
+          1.91,
+          2.55,
+          25
+        ]
+      ],
+      "price_seen_count": 20,
+      "price_signal": "good"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 1.91,
+      "new_price_eur": 0.98,
+      "old_price": 2.55,
+      "old_price_eur": 1.3,
+      "discount_pct": 25,
+      "valid_from": "2026-11-23",
+      "valid_until": "2026-12-20",
+      "price_per_kg": 2.73,
+      "price_per_kg_eur": 1.4,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 1.91,
+          "price_eur": 0.98,
+          "old_price": 2.55,
+          "old_price_eur": 1.3,
+          "discount_pct": 25,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 1.91,
+      "comparison_count": 1,
+      "product_id": "kaufland-класик-салата-снежанка-700g",
+      "weight_grams": 700,
+      "weight_raw": "700 г",
+      "name": "Класик Салата Снежанка",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/3800058533645_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "vegetable",
+      "emoji": "🥦",
+      "health_score": 5,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": true,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "diet_tags": [
+        "budget"
+      ],
+      "macros": {
+        "kcal": 15,
+        "p": 1.4,
+        "f": 0.2,
+        "c": 2.9
+      },
+      "avg_price": 1.87,
+      "lowest_price": 1.78,
+      "lowest_price_date": "2026-11-26",
+      "price_history": [
+        [
+          "2026-09-24",
+          1.91,
+          2.55,
+          25
+        ],
+        [
+          "2026-11-26",
+          1.78,
+          2.55,
+          30
+        ],
+        [
+          "2026-12-16",
+          1.91,
+          2.55,
+          25
+        ]
+      ],
+      "price_seen_count": 3,
+      "price_signal": "normal"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 1.91,
+      "new_price_eur": 0.98,
+      "old_price": 2.55,
+      "old_price_eur": 1.3,
+      "discount_pct": 25,
+      "valid_from": "2026-11-23",
+      "valid_until": "2026-12-20",
+      "price_per_kg": 4.77,
+      "price_per_kg_eur": 2.44,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 1.91,
+          "price_eur": 0.98,
+          "old_price": 2.55,
+          "old_price_eur": 1.3,
+          "discount_pct": 25,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 1.91,
+      "comparison_count": 1,
+      "product_id": "kaufland-k-classic-деликатесна-салата-400g",
+      "weight_grams": 400,
+      "weight_raw": "400 г",
+      "name": "K-CLASSIC Деликатесна салата",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/DE01132312-P-4008900122903?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "vegetable",
+      "emoji": "🥦",
+      "health_score": 5,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": true,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "diet_tags": [
+        "budget"
+      ],
+      "macros": {
+        "kcal": 15,
+        "p": 1.4,
+        "f": 0.2,
+        "c": 2.9
+      },
+      "avg_price": 2.33,
+      "lowest_price": 1.78,
+      "lowest_price_date": "2026-11-26",
+      "price_history": [
+        [
+          "2026-07-20",
+          3.7,
+          4.99,
+          26
+        ],
+        [
+          "2026-09-24",
+          1.91,
+          2.55,
+          25
+        ],
+        [
+          "2026-11-26",
+          1.78,
+          2.55,
+          30
+        ],
+        [
+          "2026-12-16",
+          1.91,
+          2.55,
+          25
+        ]
+      ],
+      "price_seen_count": 4,
+      "price_signal": "good"
+    },
+    {
       "store": "Fantastico",
       "address": null,
       "new_price": 1.92,
@@ -122642,6 +125576,99 @@ const OFFERS_DATA = {
       "price_seen_count": 4,
       "price_signal": "normal",
       "image": "https://tmarketonline.bg/cdn/img/products/39825/caj-bioset-menta-20h1-5-g-image_5ea2d3acc825e.png?width=600&height=600&v=1777589883"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 1.98,
+      "new_price_eur": 1.01,
+      "old_price": 2.65,
+      "old_price_eur": 1.35,
+      "discount_pct": 25,
+      "valid_from": "2026-11-23",
+      "valid_until": "2026-12-20",
+      "price_per_kg": 7.92,
+      "price_per_kg_eur": 4.05,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 1.98,
+          "price_eur": 1.01,
+          "old_price": 2.65,
+          "old_price_eur": 1.35,
+          "discount_pct": 25,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 1.98,
+      "comparison_count": 1,
+      "product_id": "kaufland-денито-турска-разядка-с-патладжан-250g",
+      "weight_grams": 250,
+      "weight_raw": "250 г",
+      "name": "ДЕНИТО Турска разядка с патладжан",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/3800040204966_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "vegetable",
+      "emoji": "🥦",
+      "health_score": 5,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": true,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "diet_tags": [
+        "budget"
+      ],
+      "macros": {
+        "kcal": 25,
+        "p": 1,
+        "f": 0.2,
+        "c": 6
+      },
+      "avg_price": 2.69,
+      "lowest_price": 1.39,
+      "lowest_price_date": "2026-11-26",
+      "price_history": [
+        [
+          "2026-04-20",
+          3.89,
+          4.99,
+          22
+        ],
+        [
+          "2026-07-20",
+          4.28,
+          4.99,
+          14
+        ],
+        [
+          "2026-09-24",
+          1.91,
+          2.55,
+          25
+        ],
+        [
+          "2026-11-26",
+          1.39,
+          1.99,
+          30
+        ],
+        [
+          "2026-12-16",
+          1.98,
+          2.65,
+          25
+        ]
+      ],
+      "price_seen_count": 5,
+      "price_signal": "good"
     },
     {
       "store": "Kaufland",
@@ -124604,6 +127631,117 @@ const OFFERS_DATA = {
       "price_signal": "normal"
     },
     {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 2.07,
+      "new_price_eur": 1.06,
+      "old_price": 2.76,
+      "old_price_eur": 1.41,
+      "discount_pct": 25,
+      "valid_from": "2026-11-23",
+      "valid_until": "2026-12-20",
+      "price_per_kg": 5.17,
+      "price_per_kg_eur": 2.64,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 2.07,
+          "price_eur": 1.06,
+          "old_price": 2.76,
+          "old_price_eur": 1.41,
+          "discount_pct": 25,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 2.07,
+      "comparison_count": 1,
+      "product_id": "kaufland-бреи-салата-кьопоолу-400g",
+      "weight_grams": 400,
+      "weight_raw": "400 г",
+      "name": "Брей! Салата Кьопоолу",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/257_00089022?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "vegetable",
+      "emoji": "🥦",
+      "health_score": 5,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": true,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "diet_tags": [
+        "budget"
+      ],
+      "macros": {
+        "kcal": 15,
+        "p": 1.4,
+        "f": 0.2,
+        "c": 2.9
+      },
+      "avg_price": 2.27,
+      "lowest_price": 1.84,
+      "lowest_price_date": "2026-10-19",
+      "price_history": [
+        [
+          "2026-05-07",
+          3.99,
+          5.4,
+          26
+        ],
+        [
+          "2026-08-31",
+          1.99,
+          2.76,
+          28
+        ],
+        [
+          "2026-09-24",
+          2.07,
+          2.76,
+          25
+        ],
+        [
+          "2026-10-19",
+          1.84,
+          2.76,
+          33
+        ],
+        [
+          "2026-11-09",
+          2.07,
+          2.76,
+          25
+        ],
+        [
+          "2026-11-26",
+          1.93,
+          2.76,
+          30
+        ],
+        [
+          "2026-11-30",
+          2.19,
+          2.76,
+          21
+        ],
+        [
+          "2026-12-16",
+          2.07,
+          2.76,
+          25
+        ]
+      ],
+      "price_seen_count": 8,
+      "price_signal": "good"
+    },
+    {
       "store": "T-Market",
       "address": null,
       "new_price": 2.15,
@@ -125621,6 +128759,108 @@ const OFFERS_DATA = {
       "image": "https://tmarketonline.bg/cdn/img/products/39471/caj-bioprograma-alpinist-20x1-5-g-image_5ea2cd125fc47.png?width=600&height=600&v=1777589876"
     },
     {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 2.24,
+      "new_price_eur": 1.15,
+      "old_price": 2.99,
+      "old_price_eur": 1.53,
+      "discount_pct": 25,
+      "valid_from": "2026-11-23",
+      "valid_until": "2026-12-20",
+      "price_per_kg": 8.96,
+      "price_per_kg_eur": 4.58,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 2.24,
+          "price_eur": 1.15,
+          "old_price": 2.99,
+          "old_price_eur": 1.53,
+          "discount_pct": 25,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 2.24,
+      "comparison_count": 1,
+      "product_id": "kaufland-денито-гирос-салата-250g",
+      "weight_grams": 250,
+      "weight_raw": "250 г",
+      "name": "ДЕНИТО Гирос салата",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/3800040205024_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "vegetable",
+      "emoji": "🥦",
+      "health_score": 5,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": true,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "macros": {
+        "kcal": 15,
+        "p": 1.4,
+        "f": 0.2,
+        "c": 2.9
+      },
+      "avg_price": 2.91,
+      "lowest_price": 2.09,
+      "lowest_price_date": "2026-11-26",
+      "price_history": [
+        [
+          "2026-05-18",
+          4.48,
+          5.85,
+          23
+        ],
+        [
+          "2026-07-20",
+          4.67,
+          5.85,
+          20
+        ],
+        [
+          "2026-08-17",
+          2.29,
+          2.99,
+          23
+        ],
+        [
+          "2026-09-24",
+          2.24,
+          2.99,
+          25
+        ],
+        [
+          "2026-11-26",
+          2.09,
+          2.99,
+          30
+        ],
+        [
+          "2026-11-30",
+          2.39,
+          2.99,
+          20
+        ],
+        [
+          "2026-12-16",
+          2.24,
+          2.99,
+          25
+        ]
+      ],
+      "price_seen_count": 7,
+      "price_signal": "good"
+    },
+    {
       "store": "Fantastico",
       "address": null,
       "new_price": 2.24,
@@ -125855,6 +129095,258 @@ const OFFERS_DATA = {
       ],
       "price_seen_count": 15,
       "price_signal": "wait"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 2.28,
+      "new_price_eur": 1.17,
+      "old_price": 3.05,
+      "old_price_eur": 1.56,
+      "discount_pct": 25,
+      "valid_from": "2026-11-23",
+      "valid_until": "2026-12-20",
+      "price_per_kg": 5.7,
+      "price_per_kg_eur": 2.91,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 2.28,
+          "price_eur": 1.17,
+          "old_price": 3.05,
+          "old_price_eur": 1.56,
+          "discount_pct": 25,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 2.28,
+      "comparison_count": 1,
+      "product_id": "kaufland-веселина-руска-салата-без-консерванти-400g",
+      "weight_grams": 400,
+      "weight_raw": "400 г",
+      "name": "Веселина Руска салата без консерванти",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/20791845_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "canned",
+      "emoji": "🥫",
+      "health_score": 5,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": true,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": true,
+      "is_long_lasting": true,
+      "diet_tags": [
+        "budget"
+      ],
+      "macros": {
+        "kcal": 100,
+        "p": 15,
+        "f": 3,
+        "c": 2
+      },
+      "avg_price": 2.22,
+      "lowest_price": 2.13,
+      "lowest_price_date": "2026-11-26",
+      "price_history": [
+        [
+          "2026-09-24",
+          2.18,
+          2.91,
+          25
+        ],
+        [
+          "2026-10-22",
+          2.28,
+          3.05,
+          25
+        ],
+        [
+          "2026-11-26",
+          2.13,
+          3.05,
+          30
+        ],
+        [
+          "2026-12-16",
+          2.28,
+          3.05,
+          25
+        ]
+      ],
+      "price_seen_count": 4,
+      "price_signal": "normal"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 2.28,
+      "new_price_eur": 1.17,
+      "old_price": 3.05,
+      "old_price_eur": 1.56,
+      "discount_pct": 25,
+      "valid_from": "2026-11-23",
+      "valid_until": "2026-12-20",
+      "price_per_kg": 9.12,
+      "price_per_kg_eur": 4.66,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 2.28,
+          "price_eur": 1.17,
+          "old_price": 3.05,
+          "old_price_eur": 1.56,
+          "discount_pct": 25,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 2.28,
+      "comparison_count": 1,
+      "product_id": "kaufland-денито-салата-пикантна-250g",
+      "weight_grams": 250,
+      "weight_raw": "250 г",
+      "name": "Денито Салата Пикантна",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/325_01201543B_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "vegetable",
+      "emoji": "🥦",
+      "health_score": 5,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": true,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "macros": {
+        "kcal": 15,
+        "p": 1.4,
+        "f": 0.2,
+        "c": 2.9
+      },
+      "avg_price": 2.2,
+      "lowest_price": 2.13,
+      "lowest_price_date": "2026-11-26",
+      "price_history": [
+        [
+          "2026-09-24",
+          2.2,
+          2.94,
+          25
+        ],
+        [
+          "2026-11-26",
+          2.13,
+          3.05,
+          30
+        ],
+        [
+          "2026-12-16",
+          2.28,
+          3.05,
+          25
+        ]
+      ],
+      "price_seen_count": 3,
+      "price_signal": "normal"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 2.29,
+      "new_price_eur": 1.17,
+      "old_price": 3.06,
+      "old_price_eur": 1.56,
+      "discount_pct": 25,
+      "valid_from": "2026-11-23",
+      "valid_until": "2026-12-20",
+      "price_per_kg": 2.29,
+      "price_per_kg_eur": 1.17,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 2.29,
+          "price_eur": 1.17,
+          "old_price": 3.06,
+          "old_price_eur": 1.56,
+          "discount_pct": 25,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 2.29,
+      "comparison_count": 1,
+      "product_id": "kaufland-classic-max-руска-салата-1000g",
+      "weight_grams": 1000,
+      "weight_raw": "1 кг",
+      "name": "Classic Max Руска салата",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/3800058537452_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "vegetable",
+      "emoji": "🥦",
+      "health_score": 5,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": true,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "diet_tags": [
+        "budget"
+      ],
+      "macros": {
+        "kcal": 15,
+        "p": 1.4,
+        "f": 0.2,
+        "c": 2.9
+      },
+      "avg_price": 2.87,
+      "lowest_price": 2.14,
+      "lowest_price_date": "2026-11-26",
+      "price_history": [
+        [
+          "2026-04-27",
+          4.77,
+          5.98,
+          20
+        ],
+        [
+          "2026-09-24",
+          2.29,
+          3.06,
+          25
+        ],
+        [
+          "2026-11-26",
+          2.14,
+          3.06,
+          30
+        ],
+        [
+          "2026-12-16",
+          2.29,
+          3.06,
+          25
+        ]
+      ],
+      "price_seen_count": 4,
+      "price_signal": "good"
     },
     {
       "store": "T-Market",
@@ -126305,6 +129797,84 @@ const OFFERS_DATA = {
       "price_signal": "buy"
     },
     {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 2.37,
+      "new_price_eur": 1.21,
+      "old_price": 3.16,
+      "old_price_eur": 1.62,
+      "discount_pct": 25,
+      "valid_from": "2026-11-23",
+      "valid_until": "2026-12-20",
+      "price_per_kg": 9.48,
+      "price_per_kg_eur": 4.85,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 2.37,
+          "price_eur": 1.21,
+          "old_price": 3.16,
+          "old_price_eur": 1.62,
+          "discount_pct": 25,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 2.37,
+      "comparison_count": 1,
+      "product_id": "kaufland-хапни-веган-салата-различни-видове-250g",
+      "weight_grams": 250,
+      "weight_raw": "250 г",
+      "name": "Хапни Веган салата различни видове",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/257_20686771_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "vegetable",
+      "emoji": "🥦",
+      "health_score": 5,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": true,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "macros": {
+        "kcal": 15,
+        "p": 1.4,
+        "f": 0.2,
+        "c": 2.9
+      },
+      "avg_price": 2.32,
+      "lowest_price": 2.21,
+      "lowest_price_date": "2026-11-26",
+      "price_history": [
+        [
+          "2026-09-24",
+          2.37,
+          3.16,
+          25
+        ],
+        [
+          "2026-11-26",
+          2.21,
+          3.16,
+          30
+        ],
+        [
+          "2026-12-16",
+          2.37,
+          3.16,
+          25
+        ]
+      ],
+      "price_seen_count": 3,
+      "price_signal": "normal"
+    },
+    {
       "store": "Fantastico",
       "address": null,
       "new_price": 2.37,
@@ -126489,6 +130059,93 @@ const OFFERS_DATA = {
       ],
       "price_seen_count": 8,
       "price_signal": "wait"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 2.39,
+      "new_price_eur": 1.22,
+      "old_price": 3.19,
+      "old_price_eur": 1.63,
+      "discount_pct": 25,
+      "valid_from": "2026-11-23",
+      "valid_until": "2026-12-20",
+      "price_per_kg": 5.98,
+      "price_per_kg_eur": 3.06,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 2.39,
+          "price_eur": 1.22,
+          "old_price": 3.19,
+          "old_price_eur": 1.63,
+          "discount_pct": 25,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 2.39,
+      "comparison_count": 1,
+      "product_id": "kaufland-веселина-кьопоолу-без-консерванти-400g",
+      "weight_grams": 400,
+      "weight_raw": "400 г",
+      "name": "Веселина Кьопоолу без консерванти",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/20791847_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "canned",
+      "emoji": "🥫",
+      "health_score": 5,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": true,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": true,
+      "is_long_lasting": true,
+      "diet_tags": [
+        "budget"
+      ],
+      "macros": {
+        "kcal": 100,
+        "p": 15,
+        "f": 3,
+        "c": 2
+      },
+      "avg_price": 2.33,
+      "lowest_price": 2.23,
+      "lowest_price_date": "2026-11-26",
+      "price_history": [
+        [
+          "2026-09-24",
+          2.29,
+          3.06,
+          25
+        ],
+        [
+          "2026-10-22",
+          2.39,
+          3.19,
+          25
+        ],
+        [
+          "2026-11-26",
+          2.23,
+          3.19,
+          30
+        ],
+        [
+          "2026-12-16",
+          2.39,
+          3.19,
+          25
+        ]
+      ],
+      "price_seen_count": 4,
+      "price_signal": "normal"
     },
     {
       "store": "Kaufland",
@@ -127072,6 +130729,171 @@ const OFFERS_DATA = {
       "price_signal": "normal"
     },
     {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 2.46,
+      "new_price_eur": 1.26,
+      "old_price": 3.29,
+      "old_price_eur": 1.68,
+      "discount_pct": 25,
+      "valid_from": "2026-11-23",
+      "valid_until": "2026-12-20",
+      "price_per_kg": 9.84,
+      "price_per_kg_eur": 5.03,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 2.46,
+          "price_eur": 1.26,
+          "old_price": 3.29,
+          "old_price_eur": 1.68,
+          "discount_pct": 25,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 2.46,
+      "comparison_count": 1,
+      "product_id": "kaufland-денито-бургер-салата-250g",
+      "weight_grams": 250,
+      "weight_raw": "250 г",
+      "name": "Денито Бургер салата",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/20990000_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "vegetable",
+      "emoji": "🥦",
+      "health_score": 5,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": true,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "macros": {
+        "kcal": 15,
+        "p": 1.4,
+        "f": 0.2,
+        "c": 2.9
+      },
+      "avg_price": 2.43,
+      "lowest_price": 2.3,
+      "lowest_price_date": "2026-11-26",
+      "price_history": [
+        [
+          "2026-11-09",
+          2.46,
+          3.29,
+          25
+        ],
+        [
+          "2026-11-26",
+          2.3,
+          3.29,
+          30
+        ],
+        [
+          "2026-11-30",
+          2.49,
+          3.29,
+          24
+        ],
+        [
+          "2026-12-16",
+          2.46,
+          3.29,
+          25
+        ]
+      ],
+      "price_seen_count": 4,
+      "price_signal": "normal"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 2.46,
+      "new_price_eur": 1.26,
+      "old_price": 3.29,
+      "old_price_eur": 1.68,
+      "discount_pct": 25,
+      "valid_from": "2026-11-23",
+      "valid_until": "2026-12-20",
+      "price_per_kg": 3.51,
+      "price_per_kg_eur": 1.79,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 2.46,
+          "price_eur": 1.26,
+          "old_price": 3.29,
+          "old_price_eur": 1.68,
+          "discount_pct": 25,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 2.46,
+      "comparison_count": 1,
+      "product_id": "kaufland-класик-европеиска-салата-700g",
+      "weight_grams": 700,
+      "weight_raw": "700 г",
+      "name": "Класик Европейска салата",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/3800058544641_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "vegetable",
+      "emoji": "🥦",
+      "health_score": 5,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": true,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "diet_tags": [
+        "budget"
+      ],
+      "macros": {
+        "kcal": 15,
+        "p": 1.4,
+        "f": 0.2,
+        "c": 2.9
+      },
+      "avg_price": 2.3,
+      "lowest_price": 2.14,
+      "lowest_price_date": "2026-11-26",
+      "price_history": [
+        [
+          "2026-09-24",
+          2.29,
+          3.06,
+          25
+        ],
+        [
+          "2026-11-26",
+          2.14,
+          3.06,
+          30
+        ],
+        [
+          "2026-12-16",
+          2.46,
+          3.29,
+          25
+        ]
+      ],
+      "price_seen_count": 3,
+      "price_signal": "normal"
+    },
+    {
       "store": "T-Market",
       "address": null,
       "new_price": 2.48,
@@ -127285,6 +131107,93 @@ const OFFERS_DATA = {
       "price_signal": "buy"
     },
     {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 2.51,
+      "new_price_eur": 1.28,
+      "old_price": 3.35,
+      "old_price_eur": 1.71,
+      "discount_pct": 25,
+      "valid_from": "2026-11-23",
+      "valid_until": "2026-12-20",
+      "price_per_kg": 6.27,
+      "price_per_kg_eur": 3.21,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 2.51,
+          "price_eur": 1.28,
+          "old_price": 3.35,
+          "old_price_eur": 1.71,
+          "discount_pct": 25,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 2.51,
+      "comparison_count": 1,
+      "product_id": "kaufland-веселина-снежанка-без-консерванти-400g",
+      "weight_grams": 400,
+      "weight_raw": "400 г",
+      "name": "Веселина Снежанка без консерванти",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/20791844_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "canned",
+      "emoji": "🥫",
+      "health_score": 5,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": true,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": true,
+      "is_long_lasting": true,
+      "diet_tags": [
+        "budget"
+      ],
+      "macros": {
+        "kcal": 100,
+        "p": 15,
+        "f": 3,
+        "c": 2
+      },
+      "avg_price": 2.44,
+      "lowest_price": 2.34,
+      "lowest_price_date": "2026-11-26",
+      "price_history": [
+        [
+          "2026-09-24",
+          2.41,
+          3.22,
+          25
+        ],
+        [
+          "2026-10-22",
+          2.51,
+          3.35,
+          25
+        ],
+        [
+          "2026-11-26",
+          2.34,
+          3.35,
+          30
+        ],
+        [
+          "2026-12-16",
+          2.51,
+          3.35,
+          25
+        ]
+      ],
+      "price_seen_count": 4,
+      "price_signal": "normal"
+    },
+    {
       "store": "T-Market",
       "address": null,
       "new_price": 2.52,
@@ -127370,6 +131279,117 @@ const OFFERS_DATA = {
       ],
       "price_seen_count": 4,
       "price_signal": "buy"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 2.53,
+      "new_price_eur": 1.29,
+      "old_price": 3.38,
+      "old_price_eur": 1.73,
+      "discount_pct": 25,
+      "valid_from": "2026-11-23",
+      "valid_until": "2026-12-20",
+      "price_per_kg": 6.66,
+      "price_per_kg_eur": 3.41,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 2.53,
+          "price_eur": 1.29,
+          "old_price": 3.38,
+          "old_price_eur": 1.73,
+          "discount_pct": 25,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 2.53,
+      "comparison_count": 1,
+      "product_id": "kaufland-денито-салата-различни-видове-380g",
+      "weight_grams": 380,
+      "weight_raw": "380 г",
+      "name": "Денито Салата различни видове",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/20704997__P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "vegetable",
+      "emoji": "🥦",
+      "health_score": 5,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": true,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "diet_tags": [
+        "budget"
+      ],
+      "macros": {
+        "kcal": 15,
+        "p": 1.4,
+        "f": 0.2,
+        "c": 2.9
+      },
+      "avg_price": 2.69,
+      "lowest_price": 1.91,
+      "lowest_price_date": "2026-09-24",
+      "price_history": [
+        [
+          "2026-10-05",
+          2.55,
+          3.16,
+          19
+        ],
+        [
+          "2026-10-22",
+          2.37,
+          3.16,
+          25
+        ],
+        [
+          "2026-10-26",
+          2.55,
+          3.16,
+          19
+        ],
+        [
+          "2026-11-09",
+          2.37,
+          3.16,
+          25
+        ],
+        [
+          "2026-11-16",
+          2.59,
+          3.16,
+          18
+        ],
+        [
+          "2026-11-26",
+          2.36,
+          3.38,
+          30
+        ],
+        [
+          "2026-12-07",
+          2.79,
+          3.38,
+          17
+        ],
+        [
+          "2026-12-16",
+          2.53,
+          3.38,
+          25
+        ]
+      ],
+      "price_seen_count": 11,
+      "price_signal": "normal"
     },
     {
       "store": "T-Market",
@@ -128506,6 +132526,99 @@ const OFFERS_DATA = {
       ],
       "price_seen_count": 2,
       "price_signal": "buy"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 2.69,
+      "new_price_eur": 1.38,
+      "old_price": 3.59,
+      "old_price_eur": 1.84,
+      "discount_pct": 25,
+      "valid_from": "2026-11-23",
+      "valid_until": "2026-12-20",
+      "price_per_kg": 2.69,
+      "price_per_kg_eur": 1.38,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 2.69,
+          "price_eur": 1.38,
+          "old_price": 3.59,
+          "old_price_eur": 1.84,
+          "discount_pct": 25,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 2.69,
+      "comparison_count": 1,
+      "product_id": "kaufland-classic-max-салата-снежанка-1000g",
+      "weight_grams": 1000,
+      "weight_raw": "1 кг",
+      "name": "Classic Max Салата Снежанка",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/3800058537469_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "vegetable",
+      "emoji": "🥦",
+      "health_score": 5,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": true,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "diet_tags": [
+        "budget"
+      ],
+      "macros": {
+        "kcal": 15,
+        "p": 1.4,
+        "f": 0.2,
+        "c": 2.9
+      },
+      "avg_price": 2.67,
+      "lowest_price": 2.35,
+      "lowest_price_date": "2026-11-26",
+      "price_history": [
+        [
+          "2026-11-05",
+          2.89,
+          3.37,
+          14
+        ],
+        [
+          "2026-11-09",
+          2.52,
+          3.37,
+          25
+        ],
+        [
+          "2026-11-26",
+          2.35,
+          3.37,
+          30
+        ],
+        [
+          "2026-11-30",
+          2.89,
+          3.37,
+          14
+        ],
+        [
+          "2026-12-16",
+          2.69,
+          3.59,
+          25
+        ]
+      ],
+      "price_seen_count": 5,
+      "price_signal": "normal"
     },
     {
       "store": "Kaufland",
@@ -153838,6 +157951,105 @@ const OFFERS_DATA = {
       "price_signal": "buy"
     },
     {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 6.99,
+      "new_price_eur": 3.57,
+      "old_price": 11.75,
+      "old_price_eur": 6.01,
+      "discount_pct": 41,
+      "valid_from": "2026-11-23",
+      "valid_until": "2026-12-20",
+      "price_per_kg": 6.99,
+      "price_per_kg_eur": 3.57,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 6.99,
+          "price_eur": 3.57,
+          "old_price": 11.75,
+          "old_price_eur": 6.01,
+          "discount_pct": 41,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 6.99,
+      "comparison_count": 1,
+      "product_id": "kaufland-costa-d-oro-le-colline-маслиново-масло-1000g",
+      "weight_grams": 1000,
+      "weight_raw": "1 л",
+      "name": "COSTA D'ORO LE COLLINE Маслиново масло",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/00067258_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "fat",
+      "emoji": "🫒",
+      "health_score": 5,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": true,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": true,
+      "is_long_lasting": true,
+      "diet_tags": [
+        "budget"
+      ],
+      "macros": {
+        "kcal": 115,
+        "p": 0.8,
+        "f": 11,
+        "c": 6
+      },
+      "avg_price": 11.25,
+      "lowest_price": 6.99,
+      "lowest_price_date": "2026-12-16",
+      "price_history": [
+        [
+          "2026-04-27",
+          15.78,
+          22.98,
+          31
+        ],
+        [
+          "2026-06-08",
+          14.98,
+          22.98,
+          35
+        ],
+        [
+          "2026-07-13",
+          14.45,
+          22.98,
+          37
+        ],
+        [
+          "2026-09-28",
+          7.29,
+          11.75,
+          38
+        ],
+        [
+          "2026-11-09",
+          7.99,
+          11.75,
+          32
+        ],
+        [
+          "2026-12-16",
+          6.99,
+          11.75,
+          41
+        ]
+      ],
+      "price_seen_count": 6,
+      "price_signal": "buy"
+    },
+    {
       "store": "Fantastico",
       "address": null,
       "new_price": 6.99,
@@ -163485,6 +167697,117 @@ const OFFERS_DATA = {
       "price_signal": "buy"
     },
     {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 9.99,
+      "new_price_eur": 5.11,
+      "old_price": null,
+      "old_price_eur": null,
+      "discount_pct": null,
+      "valid_from": "2026-11-23",
+      "valid_until": "2026-12-20",
+      "price_per_kg": 6.66,
+      "price_per_kg_eur": 3.41,
+      "source_type": "assortment",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 9.99,
+          "price_eur": 5.11,
+          "old_price": null,
+          "old_price_eur": null,
+          "discount_pct": null,
+          "source_type": "assortment"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 9.99,
+      "comparison_count": 1,
+      "product_id": "kaufland-полинна-кашкавал-от-краве-мляко-1500g",
+      "weight_grams": 1500,
+      "weight_raw": "1,5 кг",
+      "name": "ПОЛИННА Кашкавал от краве мляко",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/20929448_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "dairy",
+      "emoji": "🥛",
+      "health_score": 5,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": true,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "diet_tags": [
+        "budget"
+      ],
+      "macros": {
+        "kcal": 350,
+        "p": 25,
+        "f": 27,
+        "c": 1
+      },
+      "avg_price": 10.38,
+      "lowest_price": 4.99,
+      "lowest_price_date": "2026-08-21",
+      "price_history": [
+        [
+          "2026-07-23",
+          19.15,
+          null,
+          null
+        ],
+        [
+          "2026-08-21",
+          4.99,
+          null,
+          null
+        ],
+        [
+          "2026-09-07",
+          9.99,
+          null,
+          null
+        ],
+        [
+          "2026-10-15",
+          9.89,
+          null,
+          null
+        ],
+        [
+          "2026-10-26",
+          5.11,
+          null,
+          null
+        ],
+        [
+          "2026-11-16",
+          9.99,
+          null,
+          null
+        ],
+        [
+          "2026-11-26",
+          5.11,
+          null,
+          null
+        ],
+        [
+          "2026-12-16",
+          9.99,
+          null,
+          null
+        ]
+      ],
+      "price_seen_count": 10,
+      "price_signal": "normal"
+    },
+    {
       "store": "Fantastico",
       "address": null,
       "new_price": 9.99,
@@ -172505,6 +176828,84 @@ const OFFERS_DATA = {
       ],
       "price_seen_count": 3,
       "price_signal": "wait"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 14.59,
+      "new_price_eur": 7.46,
+      "old_price": 21.47,
+      "old_price_eur": 10.98,
+      "discount_pct": 32,
+      "valid_from": "2026-11-23",
+      "valid_until": "2026-12-20",
+      "price_per_kg": 14.59,
+      "price_per_kg_eur": 7.46,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 14.59,
+          "price_eur": 7.46,
+          "old_price": 21.47,
+          "old_price_eur": 10.98,
+          "discount_pct": 32,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 14.59,
+      "comparison_count": 1,
+      "product_id": "kaufland-lavazza-кафе-на-зърна-suerte-1000g",
+      "weight_grams": 1000,
+      "weight_raw": "1 кг",
+      "name": "Lavazza Кафе на зърна Suerte",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/8000070021747_BG_P-1?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "drinks",
+      "emoji": "🍺",
+      "health_score": 5,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": true,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "avg_price": 22.08,
+      "lowest_price": 14.59,
+      "lowest_price_date": "2026-10-15",
+      "price_history": [
+        [
+          "2026-04-20",
+          29.71,
+          41.99,
+          29
+        ],
+        [
+          "2026-06-04",
+          29.32,
+          41.99,
+          30
+        ],
+        [
+          "2026-09-10",
+          14.69,
+          21.47,
+          32
+        ],
+        [
+          "2026-10-15",
+          14.59,
+          21.47,
+          32
+        ]
+      ],
+      "price_seen_count": 4,
+      "price_signal": "buy"
     },
     {
       "store": "Fantastico",
@@ -184168,6 +188569,108 @@ const OFFERS_DATA = {
       "price_signal": "wait"
     },
     {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 1.91,
+      "new_price_eur": 0.98,
+      "old_price": 2.55,
+      "old_price_eur": 1.3,
+      "discount_pct": 25,
+      "valid_from": "2026-11-23",
+      "valid_until": "2026-12-20",
+      "price_per_kg": 1.91,
+      "price_per_kg_eur": 0.98,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 1.91,
+          "price_eur": 0.98,
+          "old_price": 2.55,
+          "old_price_eur": 1.3,
+          "discount_pct": 25,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 1.91,
+      "comparison_count": 1,
+      "product_id": "kaufland-хапни-руска-салата-с-шунка-1000g",
+      "weight_grams": 1000,
+      "weight_raw": "1 кг",
+      "name": "ХАПНИ Руска салата с шунка",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/257_01200911_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "protein",
+      "emoji": "🍗",
+      "health_score": 3,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "avg_price": 2.36,
+      "lowest_price": 1.78,
+      "lowest_price_date": "2026-11-26",
+      "price_history": [
+        [
+          "2026-09-07",
+          2.05,
+          2.55,
+          20
+        ],
+        [
+          "2026-09-24",
+          1.91,
+          2.55,
+          25
+        ],
+        [
+          "2026-09-28",
+          2.05,
+          2.55,
+          20
+        ],
+        [
+          "2026-10-22",
+          1.91,
+          2.55,
+          25
+        ],
+        [
+          "2026-11-02",
+          2.05,
+          2.55,
+          20
+        ],
+        [
+          "2026-11-09",
+          1.91,
+          2.55,
+          25
+        ],
+        [
+          "2026-11-26",
+          1.78,
+          2.55,
+          30
+        ],
+        [
+          "2026-12-16",
+          1.91,
+          2.55,
+          25
+        ]
+      ],
+      "price_seen_count": 10,
+      "price_signal": "good"
+    },
+    {
       "store": "T-Market",
       "address": null,
       "new_price": 1.99,
@@ -184546,6 +189049,102 @@ const OFFERS_DATA = {
       ],
       "price_seen_count": 4,
       "price_signal": "buy"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 2.45,
+      "new_price_eur": 1.25,
+      "old_price": 3.27,
+      "old_price_eur": 1.67,
+      "discount_pct": 25,
+      "valid_from": "2026-11-23",
+      "valid_until": "2026-12-20",
+      "price_per_kg": 6.12,
+      "price_per_kg_eur": 3.13,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 2.45,
+          "price_eur": 1.25,
+          "old_price": 3.27,
+          "old_price_eur": 1.67,
+          "discount_pct": 25,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 2.45,
+      "comparison_count": 1,
+      "product_id": "kaufland-кенар-руска-салата-с-шунка-400g",
+      "weight_grams": 400,
+      "weight_raw": "400 г",
+      "name": "Кенар Руска салата с шунка",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/3800058521444_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "protein",
+      "emoji": "🍗",
+      "health_score": 3,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "avg_price": 2.73,
+      "lowest_price": 1.99,
+      "lowest_price_date": "2026-08-17",
+      "price_history": [
+        [
+          "2026-05-07",
+          4.09,
+          6.4,
+          36
+        ],
+        [
+          "2026-06-29",
+          3.89,
+          6.4,
+          39
+        ],
+        [
+          "2026-08-17",
+          1.99,
+          3.27,
+          39
+        ],
+        [
+          "2026-09-24",
+          2.45,
+          3.27,
+          25
+        ],
+        [
+          "2026-11-26",
+          2.28,
+          3.27,
+          30
+        ],
+        [
+          "2026-11-30",
+          1.99,
+          3.27,
+          39
+        ],
+        [
+          "2026-12-16",
+          2.45,
+          3.27,
+          25
+        ]
+      ],
+      "price_seen_count": 7,
+      "price_signal": "good"
     },
     {
       "store": "Kaufland",
@@ -186954,6 +191553,90 @@ const OFFERS_DATA = {
       ],
       "price_seen_count": 4,
       "price_signal": "buy"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 3.99,
+      "new_price_eur": 2.04,
+      "old_price": 5.79,
+      "old_price_eur": 2.96,
+      "discount_pct": 31,
+      "valid_from": "2026-11-23",
+      "valid_until": "2026-12-20",
+      "price_per_kg": 23.47,
+      "price_per_kg_eur": 12.0,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 3.99,
+          "price_eur": 2.04,
+          "old_price": 5.79,
+          "old_price_eur": 2.96,
+          "discount_pct": 31,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 3.99,
+      "comparison_count": 1,
+      "product_id": "kaufland-молерите-луканка-чиста-храна-различни-видове-170g",
+      "weight_grams": 170,
+      "weight_raw": "170 г",
+      "name": "Молерите Луканка Чиста храна различни видове",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/00089898_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "protein",
+      "emoji": "🍗",
+      "health_score": 3,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "avg_price": 5.47,
+      "lowest_price": 3.79,
+      "lowest_price_date": "2026-10-01",
+      "price_history": [
+        [
+          "2026-05-25",
+          7.78,
+          10.99,
+          29
+        ],
+        [
+          "2026-06-29",
+          7.8,
+          10.99,
+          29
+        ],
+        [
+          "2026-08-24",
+          3.99,
+          5.62,
+          29
+        ],
+        [
+          "2026-10-01",
+          3.79,
+          5.62,
+          33
+        ],
+        [
+          "2026-11-02",
+          3.99,
+          5.79,
+          31
+        ]
+      ],
+      "price_seen_count": 5,
+      "price_signal": "good"
     },
     {
       "store": "Lidl",
@@ -198384,6 +203067,66 @@ const OFFERS_DATA = {
       "price_signal": "buy"
     },
     {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 1.78,
+      "new_price_eur": 0.91,
+      "old_price": 2.55,
+      "old_price_eur": 1.3,
+      "discount_pct": 30,
+      "valid_from": "2026-11-23",
+      "valid_until": "2026-12-20",
+      "price_per_kg": 5.93,
+      "price_per_kg_eur": 3.03,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 1.78,
+          "price_eur": 0.91,
+          "old_price": 2.55,
+          "old_price_eur": 1.3,
+          "discount_pct": 30,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 1.78,
+      "comparison_count": 1,
+      "product_id": "kaufland-tasty-торта-долче-вишна-300g",
+      "weight_grams": 300,
+      "weight_raw": "300 г",
+      "name": "Tasty Торта Долче вишна",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/20801500_P-1?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "grain",
+      "emoji": "🌾",
+      "health_score": 2,
+      "is_food": true,
+      "is_junk": true,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": true,
+      "avg_price": 1.78,
+      "lowest_price": 1.78,
+      "lowest_price_date": "2026-12-16",
+      "price_history": [
+        [
+          "2026-12-16",
+          1.78,
+          2.55,
+          30
+        ]
+      ],
+      "price_seen_count": 1,
+      "price_signal": "buy"
+    },
+    {
       "store": "Lidl",
       "address": null,
       "new_price": 1.99,
@@ -198484,6 +203227,84 @@ const OFFERS_DATA = {
       ],
       "price_seen_count": 20,
       "price_signal": "normal"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 2.16,
+      "new_price_eur": 1.1,
+      "old_price": 3.09,
+      "old_price_eur": 1.58,
+      "discount_pct": 30,
+      "valid_from": "2026-11-23",
+      "valid_until": "2026-12-20",
+      "price_per_kg": 21.6,
+      "price_per_kg_eur": 11.04,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 2.16,
+          "price_eur": 1.1,
+          "old_price": 3.09,
+          "old_price_eur": 1.58,
+          "discount_pct": 30,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 2.16,
+      "comparison_count": 1,
+      "product_id": "kaufland-marlenka-медена-торта-различни-видове-100g",
+      "weight_grams": 100,
+      "weight_raw": "100 г",
+      "name": "MARLENKA Медена торта различни видове",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/8594071653132_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "grain",
+      "emoji": "🌾",
+      "health_score": 2,
+      "is_food": true,
+      "is_junk": true,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": true,
+      "avg_price": 3.59,
+      "lowest_price": 2.16,
+      "lowest_price_date": "2026-12-16",
+      "price_history": [
+        [
+          "2026-04-20",
+          4.85,
+          6.04,
+          20
+        ],
+        [
+          "2026-06-22",
+          4.87,
+          6.04,
+          19
+        ],
+        [
+          "2026-08-17",
+          2.49,
+          3.09,
+          19
+        ],
+        [
+          "2026-12-16",
+          2.16,
+          3.09,
+          30
+        ]
+      ],
+      "price_seen_count": 4,
+      "price_signal": "buy"
     },
     {
       "store": "Fantastico",
@@ -199486,6 +204307,504 @@ const OFFERS_DATA = {
       "price_signal": "buy"
     },
     {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 6.29,
+      "new_price_eur": 3.22,
+      "old_price": 8.99,
+      "old_price_eur": 4.6,
+      "discount_pct": 30,
+      "valid_from": "2026-11-23",
+      "valid_until": "2026-12-20",
+      "price_per_kg": 8.99,
+      "price_per_kg_eur": 4.6,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 6.29,
+          "price_eur": 3.22,
+          "old_price": 8.99,
+          "old_price_eur": 4.6,
+          "discount_pct": 30,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 6.29,
+      "comparison_count": 1,
+      "product_id": "kaufland-ида-торта-кафе-700g",
+      "weight_grams": 700,
+      "weight_raw": "700 г",
+      "name": "Ида Торта Кафе",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/236_00085299B_P-1?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "grain",
+      "emoji": "🌾",
+      "health_score": 2,
+      "is_food": true,
+      "is_junk": true,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": true,
+      "avg_price": 6.29,
+      "lowest_price": 6.29,
+      "lowest_price_date": "2026-12-16",
+      "price_history": [
+        [
+          "2026-12-16",
+          6.29,
+          8.99,
+          30
+        ]
+      ],
+      "price_seen_count": 1,
+      "price_signal": "buy"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 6.44,
+      "new_price_eur": 3.29,
+      "old_price": 9.2,
+      "old_price_eur": 4.7,
+      "discount_pct": 30,
+      "valid_from": "2026-11-23",
+      "valid_until": "2026-12-20",
+      "price_per_kg": 7.16,
+      "price_per_kg_eur": 3.66,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 6.44,
+          "price_eur": 3.29,
+          "old_price": 9.2,
+          "old_price_eur": 4.7,
+          "discount_pct": 30,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 6.44,
+      "comparison_count": 1,
+      "product_id": "kaufland-ида-торта-еклерова-с-боровинки-900g",
+      "weight_grams": 900,
+      "weight_raw": "900 г",
+      "name": "Ида Торта еклерова с боровинки",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/20653298_P-1?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "grain",
+      "emoji": "🌾",
+      "health_score": 2,
+      "is_food": true,
+      "is_junk": true,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": true,
+      "avg_price": 6.44,
+      "lowest_price": 6.44,
+      "lowest_price_date": "2026-12-16",
+      "price_history": [
+        [
+          "2026-12-16",
+          6.44,
+          9.2,
+          30
+        ]
+      ],
+      "price_seen_count": 1,
+      "price_signal": "buy"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 6.44,
+      "new_price_eur": 3.29,
+      "old_price": 9.2,
+      "old_price_eur": 4.7,
+      "discount_pct": 30,
+      "valid_from": "2026-11-23",
+      "valid_until": "2026-12-20",
+      "price_per_kg": 6.44,
+      "price_per_kg_eur": 3.29,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 6.44,
+          "price_eur": 3.29,
+          "old_price": 9.2,
+          "old_price_eur": 4.7,
+          "discount_pct": 30,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 6.44,
+      "comparison_count": 1,
+      "product_id": "kaufland-ида-торта-рафаело-с-череши-1000g",
+      "weight_grams": 1000,
+      "weight_raw": "1 кг",
+      "name": "Ида Торта Рафаело с череши",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/326_00105883C_P-1?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "grain",
+      "emoji": "🌾",
+      "health_score": 2,
+      "is_food": true,
+      "is_junk": true,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": true,
+      "avg_price": 6.44,
+      "lowest_price": 6.44,
+      "lowest_price_date": "2026-12-16",
+      "price_history": [
+        [
+          "2026-12-16",
+          6.44,
+          9.2,
+          30
+        ]
+      ],
+      "price_seen_count": 1,
+      "price_signal": "buy"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 6.79,
+      "new_price_eur": 3.47,
+      "old_price": 9.71,
+      "old_price_eur": 4.96,
+      "discount_pct": 30,
+      "valid_from": "2026-11-23",
+      "valid_until": "2026-12-20",
+      "price_per_kg": 9.7,
+      "price_per_kg_eur": 4.96,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 6.79,
+          "price_eur": 3.47,
+          "old_price": 9.71,
+          "old_price_eur": 4.96,
+          "discount_pct": 30,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 6.79,
+      "comparison_count": 1,
+      "product_id": "kaufland-торта-зелена-матча-700g",
+      "weight_grams": 700,
+      "weight_raw": "700 г",
+      "name": "Торта Зелена Матча",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/326_20279471B_P-1?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "grain",
+      "emoji": "🌾",
+      "health_score": 2,
+      "is_food": true,
+      "is_junk": true,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": true,
+      "is_bulk_worthy": false,
+      "is_long_lasting": true,
+      "avg_price": 6.79,
+      "lowest_price": 6.79,
+      "lowest_price_date": "2026-12-16",
+      "price_history": [
+        [
+          "2026-12-16",
+          6.79,
+          9.71,
+          30
+        ]
+      ],
+      "price_seen_count": 1,
+      "price_signal": "buy"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 6.98,
+      "new_price_eur": 3.57,
+      "old_price": 9.98,
+      "old_price_eur": 5.1,
+      "discount_pct": 30,
+      "valid_from": "2026-11-23",
+      "valid_until": "2026-12-20",
+      "price_per_kg": 6.98,
+      "price_per_kg_eur": 3.57,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 6.98,
+          "price_eur": 3.57,
+          "old_price": 9.98,
+          "old_price_eur": 5.1,
+          "discount_pct": 30,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 6.98,
+      "comparison_count": 1,
+      "product_id": "kaufland-baci-dolci-торта-ягодова-с-бишкоти-1000g",
+      "weight_grams": 1000,
+      "weight_raw": "1 кг",
+      "name": "BACI DOLCI Торта ягодова с бишкоти",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/326_00098688C_P-1?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "grain",
+      "emoji": "🌾",
+      "health_score": 2,
+      "is_food": true,
+      "is_junk": true,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": true,
+      "avg_price": 10.91,
+      "lowest_price": 6.98,
+      "lowest_price_date": "2026-12-16",
+      "price_history": [
+        [
+          "2026-05-18",
+          14.84,
+          18.8,
+          21
+        ],
+        [
+          "2026-12-16",
+          6.98,
+          9.98,
+          30
+        ]
+      ],
+      "price_seen_count": 2,
+      "price_signal": "buy"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 6.99,
+      "new_price_eur": 3.57,
+      "old_price": 9.99,
+      "old_price_eur": 5.11,
+      "discount_pct": 30,
+      "valid_from": "2026-11-23",
+      "valid_until": "2026-12-20",
+      "price_per_kg": 8.22,
+      "price_per_kg_eur": 4.2,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 6.99,
+          "price_eur": 3.57,
+          "old_price": 9.99,
+          "old_price_eur": 5.11,
+          "discount_pct": 30,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 6.99,
+      "comparison_count": 1,
+      "product_id": "kaufland-ида-торта-матча-лате-с-малини-850g",
+      "weight_grams": 850,
+      "weight_raw": "850 г",
+      "name": "ИДА Торта Матча-лате с малини",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/20985438_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "grain",
+      "emoji": "🌾",
+      "health_score": 2,
+      "is_food": true,
+      "is_junk": true,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": true,
+      "avg_price": 7.24,
+      "lowest_price": 6.99,
+      "lowest_price_date": "2026-12-16",
+      "price_history": [
+        [
+          "2026-10-11",
+          7.49,
+          9.99,
+          25
+        ],
+        [
+          "2026-12-16",
+          6.99,
+          9.99,
+          30
+        ]
+      ],
+      "price_seen_count": 2,
+      "price_signal": "buy"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 7.15,
+      "new_price_eur": 3.66,
+      "old_price": 10.22,
+      "old_price_eur": 5.23,
+      "discount_pct": 30,
+      "valid_from": "2026-11-23",
+      "valid_until": "2026-12-20",
+      "price_per_kg": 13.0,
+      "price_per_kg_eur": 6.65,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 7.15,
+          "price_eur": 3.66,
+          "old_price": 10.22,
+          "old_price_eur": 5.23,
+          "discount_pct": 30,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 7.15,
+      "comparison_count": 1,
+      "product_id": "kaufland-романтика-dess-торта-манго-и-маскрапоне-550g",
+      "weight_grams": 550,
+      "weight_raw": "550 г",
+      "name": "Романтика DESS торта манго и маскрапоне",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/3800230501271_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "grain",
+      "emoji": "🌾",
+      "health_score": 2,
+      "is_food": true,
+      "is_junk": true,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": true,
+      "avg_price": 7.15,
+      "lowest_price": 7.15,
+      "lowest_price_date": "2026-12-16",
+      "price_history": [
+        [
+          "2026-12-16",
+          7.15,
+          10.22,
+          30
+        ]
+      ],
+      "price_seen_count": 1,
+      "price_signal": "buy"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 7.15,
+      "new_price_eur": 3.66,
+      "old_price": 10.22,
+      "old_price_eur": 5.23,
+      "discount_pct": 30,
+      "valid_from": "2026-11-23",
+      "valid_until": "2026-12-20",
+      "price_per_kg": 7.15,
+      "price_per_kg_eur": 3.66,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 7.15,
+          "price_eur": 3.66,
+          "old_price": 10.22,
+          "old_price_eur": 5.23,
+          "discount_pct": 30,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 7.15,
+      "comparison_count": 1,
+      "product_id": "kaufland-ида-торта-лешник-1000g",
+      "weight_grams": 1000,
+      "weight_raw": "1000 г",
+      "name": "Ида Торта Лешник",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/3800085558918_BG_P-1?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "grain",
+      "emoji": "🌾",
+      "health_score": 2,
+      "is_food": true,
+      "is_junk": true,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": true,
+      "is_bulk_worthy": false,
+      "is_long_lasting": true,
+      "avg_price": 11.09,
+      "lowest_price": 7.15,
+      "lowest_price_date": "2026-12-16",
+      "price_history": [
+        [
+          "2026-06-22",
+          15.04,
+          19.99,
+          25
+        ],
+        [
+          "2026-12-16",
+          7.15,
+          10.22,
+          30
+        ]
+      ],
+      "price_seen_count": 2,
+      "price_signal": "buy"
+    },
+    {
       "store": "Fantastico",
       "address": null,
       "new_price": 10.07,
@@ -199648,6 +204967,107 @@ const OFFERS_DATA = {
         ]
       ],
       "price_seen_count": 1,
+      "price_signal": "buy"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 0.2,
+      "new_price_eur": 0.1,
+      "old_price": 0.26,
+      "old_price_eur": 0.13,
+      "discount_pct": 23,
+      "valid_from": "2026-11-23",
+      "valid_until": "2026-12-20",
+      "price_per_kg": 3.64,
+      "price_per_kg_eur": 1.86,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 0.2,
+          "price_eur": 0.1,
+          "old_price": 0.26,
+          "old_price_eur": 0.13,
+          "discount_pct": 23,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 0.2,
+      "comparison_count": 1,
+      "product_id": "kaufland-кроасан-различни-видове-55g",
+      "weight_grams": 55,
+      "weight_raw": "55 г",
+      "name": "Кроасан различни видове",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/00099492_P-1?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "grain",
+      "emoji": "🌾",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": true,
+      "avg_price": 0.27,
+      "lowest_price": 0.2,
+      "lowest_price_date": "2026-08-13",
+      "price_history": [
+        [
+          "2026-07-02",
+          0.41,
+          0.51,
+          20
+        ],
+        [
+          "2026-08-13",
+          0.2,
+          0.26,
+          23
+        ],
+        [
+          "2026-08-24",
+          0.22,
+          0.26,
+          15
+        ],
+        [
+          "2026-09-14",
+          0.21,
+          0.26,
+          19
+        ],
+        [
+          "2026-10-22",
+          0.2,
+          0.26,
+          23
+        ],
+        [
+          "2026-11-09",
+          0.23,
+          0.26,
+          12
+        ],
+        [
+          "2026-11-30",
+          0.22,
+          0.26,
+          15
+        ],
+        [
+          "2026-12-16",
+          0.2,
+          0.26,
+          23
+        ]
+      ],
+      "price_seen_count": 10,
       "price_signal": "buy"
     },
     {
@@ -215693,69 +221113,6 @@ const OFFERS_DATA = {
       "address": null,
       "new_price": 1.09,
       "new_price_eur": 0.56,
-      "old_price": 2.29,
-      "old_price_eur": 1.17,
-      "discount_pct": 52,
-      "valid_from": "2026-11-23",
-      "valid_until": "2026-12-20",
-      "price_per_kg": null,
-      "price_per_kg_eur": null,
-      "source_type": "promo",
-      "available_stores": [
-        "Kaufland"
-      ],
-      "store_prices": [
-        {
-          "store": "Kaufland",
-          "price": 1.09,
-          "price_eur": 0.56,
-          "old_price": 2.29,
-          "old_price_eur": 1.17,
-          "discount_pct": 52,
-          "source_type": "promo"
-        }
-      ],
-      "best_price_store": "Kaufland",
-      "best_price": 1.09,
-      "comparison_count": 1,
-      "product_id": "kaufland-areon-ароматизатор-fresco-tower",
-      "name": "AREON Ароматизатор Fresco Tower",
-      "image": "https://kaufland.media.schwarz/is/image/schwarz/20194548?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
-      "category": "drinks",
-      "emoji": "🍺",
-      "is_food": false,
-      "is_junk": false,
-      "is_healthy": false,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "avg_price": 1.19,
-      "lowest_price": 1.09,
-      "lowest_price_date": "2026-12-14",
-      "price_history": [
-        [
-          "2026-08-17",
-          1.29,
-          2.29,
-          44
-        ],
-        [
-          "2026-12-14",
-          1.09,
-          2.29,
-          52
-        ]
-      ],
-      "price_seen_count": 2,
-      "price_signal": "buy"
-    },
-    {
-      "store": "Kaufland",
-      "address": null,
-      "new_price": 1.09,
-      "new_price_eur": 0.56,
       "old_price": 1.65,
       "old_price_eur": 0.84,
       "discount_pct": 34,
@@ -215928,6 +221285,69 @@ const OFFERS_DATA = {
       ],
       "price_seen_count": 7,
       "price_signal": "good"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 1.09,
+      "new_price_eur": 0.56,
+      "old_price": 2.29,
+      "old_price_eur": 1.17,
+      "discount_pct": 52,
+      "valid_from": "2026-11-23",
+      "valid_until": "2026-12-20",
+      "price_per_kg": null,
+      "price_per_kg_eur": null,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 1.09,
+          "price_eur": 0.56,
+          "old_price": 2.29,
+          "old_price_eur": 1.17,
+          "discount_pct": 52,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 1.09,
+      "comparison_count": 1,
+      "product_id": "kaufland-areon-ароматизатор-fresco-tower",
+      "name": "AREON Ароматизатор Fresco Tower",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/20194548?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "drinks",
+      "emoji": "🍺",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "avg_price": 1.19,
+      "lowest_price": 1.09,
+      "lowest_price_date": "2026-12-14",
+      "price_history": [
+        [
+          "2026-08-17",
+          1.29,
+          2.29,
+          44
+        ],
+        [
+          "2026-12-14",
+          1.09,
+          2.29,
+          52
+        ]
+      ],
+      "price_seen_count": 2,
+      "price_signal": "buy"
     },
     {
       "store": "Fantastico",
@@ -223364,6 +228784,136 @@ const OFFERS_DATA = {
       "address": null,
       "new_price": 1.39,
       "new_price_eur": 0.71,
+      "old_price": 1.99,
+      "old_price_eur": 1.02,
+      "discount_pct": 30,
+      "valid_from": "2026-11-23",
+      "valid_until": "2026-12-20",
+      "price_per_kg": 23.17,
+      "price_per_kg_eur": 11.85,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 1.39,
+          "price_eur": 0.71,
+          "old_price": 1.99,
+          "old_price_eur": 1.02,
+          "discount_pct": 30,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 1.39,
+      "comparison_count": 1,
+      "product_id": "kaufland-baci-dolci-тирамису-класик-60g",
+      "weight_grams": 60,
+      "weight_raw": "60 г",
+      "name": "BACI DOLCI Тирамису класик",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/20966002_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "other",
+      "emoji": "🛒",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "avg_price": 1.54,
+      "lowest_price": 1.39,
+      "lowest_price_date": "2026-12-16",
+      "price_history": [
+        [
+          "2026-09-28",
+          1.69,
+          1.99,
+          15
+        ],
+        [
+          "2026-12-16",
+          1.39,
+          1.99,
+          30
+        ]
+      ],
+      "price_seen_count": 2,
+      "price_signal": "buy"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 1.39,
+      "new_price_eur": 0.71,
+      "old_price": 1.99,
+      "old_price_eur": 1.02,
+      "discount_pct": 30,
+      "valid_from": "2026-11-23",
+      "valid_until": "2026-12-20",
+      "price_per_kg": 5.56,
+      "price_per_kg_eur": 2.84,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 1.39,
+          "price_eur": 0.71,
+          "old_price": 1.99,
+          "old_price_eur": 1.02,
+          "discount_pct": 30,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 1.39,
+      "comparison_count": 1,
+      "product_id": "kaufland-tasty-торта-ванилова-наслада-250g",
+      "weight_grams": 250,
+      "weight_raw": "250 г",
+      "name": "Tasty Торта Ванилова наслада",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/20801499_P-1?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "grain",
+      "emoji": "🌾",
+      "is_food": false,
+      "is_junk": true,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": true,
+      "avg_price": 2.25,
+      "lowest_price": 1.39,
+      "lowest_price_date": "2026-12-16",
+      "price_history": [
+        [
+          "2026-06-22",
+          3.11,
+          3.89,
+          20
+        ],
+        [
+          "2026-12-16",
+          1.39,
+          1.99,
+          30
+        ]
+      ],
+      "price_seen_count": 2,
+      "price_signal": "buy"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 1.39,
+      "new_price_eur": 0.71,
       "old_price": 2.52,
       "old_price_eur": 1.29,
       "discount_pct": 45,
@@ -224164,6 +229714,65 @@ const OFFERS_DATA = {
           1.41,
           1.89,
           25
+        ]
+      ],
+      "price_seen_count": 1,
+      "price_signal": "buy"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 1.42,
+      "new_price_eur": 0.73,
+      "old_price": 2.04,
+      "old_price_eur": 1.04,
+      "discount_pct": 30,
+      "valid_from": "2026-11-23",
+      "valid_until": "2026-12-20",
+      "price_per_kg": 4.73,
+      "price_per_kg_eur": 2.42,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 1.42,
+          "price_eur": 0.73,
+          "old_price": 2.04,
+          "old_price_eur": 1.04,
+          "discount_pct": 30,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 1.42,
+      "comparison_count": 1,
+      "product_id": "kaufland-tasty-торта-различни-видове-300g",
+      "weight_grams": 300,
+      "weight_raw": "300 г",
+      "name": "Tasty Торта различни видове",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/00112898_P-2?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "grain",
+      "emoji": "🌾",
+      "is_food": false,
+      "is_junk": true,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": true,
+      "avg_price": 1.42,
+      "lowest_price": 1.42,
+      "lowest_price_date": "2026-12-16",
+      "price_history": [
+        [
+          "2026-12-16",
+          1.42,
+          2.04,
+          30
         ]
       ],
       "price_seen_count": 1,
@@ -227732,6 +233341,83 @@ const OFFERS_DATA = {
       "price_signal": "buy"
     },
     {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 1.59,
+      "new_price_eur": 0.81,
+      "old_price": 2.19,
+      "old_price_eur": 1.12,
+      "discount_pct": 27,
+      "valid_from": "2026-11-23",
+      "valid_until": "2026-12-20",
+      "price_per_kg": 21.2,
+      "price_per_kg_eur": 10.84,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 1.59,
+          "price_eur": 0.81,
+          "old_price": 2.19,
+          "old_price_eur": 1.12,
+          "discount_pct": 27,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 1.59,
+      "comparison_count": 1,
+      "product_id": "kaufland-fit-spo-maxx-бисквита-с-крем-cookies-cream-75g",
+      "weight_grams": 75,
+      "weight_raw": "75 г",
+      "name": "FIT SPO MAXX Бисквита с крем Cookies&Cream",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/3800224890114_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "grain",
+      "emoji": "🌾",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": true,
+      "avg_price": 1.92,
+      "lowest_price": 1.53,
+      "lowest_price_date": "2026-08-13",
+      "price_history": [
+        [
+          "2026-05-16",
+          2.99,
+          4.28,
+          30
+        ],
+        [
+          "2026-08-13",
+          1.53,
+          2.19,
+          30
+        ],
+        [
+          "2026-11-09",
+          1.55,
+          2.19,
+          29
+        ],
+        [
+          "2026-12-16",
+          1.59,
+          2.19,
+          27
+        ]
+      ],
+      "price_seen_count": 4,
+      "price_signal": "good"
+    },
+    {
       "store": "Billa",
       "address": null,
       "new_price": 1.59,
@@ -228089,6 +233775,71 @@ const OFFERS_DATA = {
         ]
       ],
       "price_seen_count": 8,
+      "price_signal": "buy"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 1.6,
+      "new_price_eur": 0.82,
+      "old_price": 2.29,
+      "old_price_eur": 1.17,
+      "discount_pct": 30,
+      "valid_from": "2026-11-23",
+      "valid_until": "2026-12-20",
+      "price_per_kg": 26.67,
+      "price_per_kg_eur": 13.64,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 1.6,
+          "price_eur": 0.82,
+          "old_price": 2.29,
+          "old_price_eur": 1.17,
+          "discount_pct": 30,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 1.6,
+      "comparison_count": 1,
+      "product_id": "kaufland-baci-dolci-тирамису-с-шоколад-60g",
+      "weight_grams": 60,
+      "weight_raw": "60 г",
+      "name": "Baci Dolci Тирамису с шоколад",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/3800219013030_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "grain",
+      "emoji": "🌾",
+      "is_food": false,
+      "is_junk": true,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": true,
+      "avg_price": 1.7,
+      "lowest_price": 1.6,
+      "lowest_price_date": "2026-12-16",
+      "price_history": [
+        [
+          "2026-09-07",
+          1.79,
+          2.29,
+          22
+        ],
+        [
+          "2026-12-16",
+          1.6,
+          2.29,
+          30
+        ]
+      ],
+      "price_seen_count": 2,
       "price_signal": "buy"
     },
     {
@@ -229586,6 +235337,136 @@ const OFFERS_DATA = {
       "price_seen_count": 3,
       "price_signal": "normal",
       "image": "https://kaufland.media.schwarz/is/image/schwarz/01001500_P_%282%29?JGstbGVnYWN5LW9uc2l0ZS0zJA=="
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 1.71,
+      "new_price_eur": 0.87,
+      "old_price": 2.45,
+      "old_price_eur": 1.25,
+      "discount_pct": 30,
+      "valid_from": "2026-11-23",
+      "valid_until": "2026-12-20",
+      "price_per_kg": 8.55,
+      "price_per_kg_eur": 4.37,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 1.71,
+          "price_eur": 0.87,
+          "old_price": 2.45,
+          "old_price_eur": 1.25,
+          "discount_pct": 30,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 1.71,
+      "comparison_count": 1,
+      "product_id": "kaufland-ида-торта-в-чаша-шоколад-200g",
+      "weight_grams": 200,
+      "weight_raw": "200 г",
+      "name": "Ида Торта в чаша шоколад",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/3800085559076_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "grain",
+      "emoji": "🌾",
+      "is_food": false,
+      "is_junk": true,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": true,
+      "avg_price": 1.71,
+      "lowest_price": 1.71,
+      "lowest_price_date": "2026-12-16",
+      "price_history": [
+        [
+          "2026-12-16",
+          1.71,
+          2.45,
+          30
+        ]
+      ],
+      "price_seen_count": 1,
+      "price_signal": "buy"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 1.71,
+      "new_price_eur": 0.87,
+      "old_price": 2.45,
+      "old_price_eur": 1.25,
+      "discount_pct": 30,
+      "valid_from": "2026-11-23",
+      "valid_until": "2026-12-20",
+      "price_per_kg": 10.06,
+      "price_per_kg_eur": 5.14,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 1.71,
+          "price_eur": 0.87,
+          "old_price": 2.45,
+          "old_price_eur": 1.25,
+          "discount_pct": 30,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 1.71,
+      "comparison_count": 1,
+      "product_id": "kaufland-ида-торта-парче-различни-видове-170g",
+      "weight_grams": 170,
+      "weight_raw": "170 г",
+      "name": "ИДА Торта парче различни видове",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/3800085559502_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "grain",
+      "emoji": "🌾",
+      "is_food": false,
+      "is_junk": true,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": true,
+      "avg_price": 2.63,
+      "lowest_price": 1.71,
+      "lowest_price_date": "2026-12-16",
+      "price_history": [
+        [
+          "2026-07-06",
+          4.09,
+          4.79,
+          15
+        ],
+        [
+          "2026-08-10",
+          2.09,
+          2.45,
+          15
+        ],
+        [
+          "2026-12-16",
+          1.71,
+          2.45,
+          30
+        ]
+      ],
+      "price_seen_count": 3,
+      "price_signal": "buy"
     },
     {
       "store": "Fantastico",
@@ -234694,6 +240575,107 @@ const OFFERS_DATA = {
       "price_signal": "buy"
     },
     {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 1.99,
+      "new_price_eur": 1.02,
+      "old_price": 3.22,
+      "old_price_eur": 1.65,
+      "discount_pct": 38,
+      "valid_from": "2026-11-23",
+      "valid_until": "2026-12-20",
+      "price_per_kg": 11.57,
+      "price_per_kg_eur": 5.92,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 1.99,
+          "price_eur": 1.02,
+          "old_price": 3.22,
+          "old_price_eur": 1.65,
+          "discount_pct": 38,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 1.99,
+      "comparison_count": 1,
+      "product_id": "kaufland-победа-бонбони-черноморец-172g",
+      "weight_grams": 172,
+      "weight_raw": "172 г",
+      "name": "Победа Бонбони Черноморец",
+      "image": "https://media.kaufland.com/images/PPIM/KMO/BG300_20615541_P.jpg",
+      "category": "grain",
+      "emoji": "🌾",
+      "is_food": false,
+      "is_junk": true,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": true,
+      "avg_price": 2.69,
+      "lowest_price": 1.95,
+      "lowest_price_date": "2026-08-13",
+      "price_history": [
+        [
+          "2026-05-14",
+          3.81,
+          6.3,
+          40
+        ],
+        [
+          "2026-05-25",
+          3.99,
+          6.3,
+          37
+        ],
+        [
+          "2026-07-16",
+          3.7,
+          6.3,
+          41
+        ],
+        [
+          "2026-08-13",
+          1.95,
+          3.22,
+          39
+        ],
+        [
+          "2026-09-07",
+          2.04,
+          3.22,
+          37
+        ],
+        [
+          "2026-10-08",
+          1.99,
+          3.22,
+          38
+        ],
+        [
+          "2026-11-23",
+          2.09,
+          3.22,
+          35
+        ],
+        [
+          "2026-12-16",
+          1.99,
+          3.22,
+          38
+        ]
+      ],
+      "price_seen_count": 8,
+      "price_signal": "buy"
+    },
+    {
       "store": "Lidl",
       "address": null,
       "new_price": 1.99,
@@ -237798,6 +243780,65 @@ const OFFERS_DATA = {
       "price_signal": "normal"
     },
     {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 2.14,
+      "new_price_eur": 1.09,
+      "old_price": 3.06,
+      "old_price_eur": 1.56,
+      "discount_pct": 30,
+      "valid_from": "2026-11-23",
+      "valid_until": "2026-12-20",
+      "price_per_kg": 4.76,
+      "price_per_kg_eur": 2.43,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 2.14,
+          "price_eur": 1.09,
+          "old_price": 3.06,
+          "old_price_eur": 1.56,
+          "discount_pct": 30,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 2.14,
+      "comparison_count": 1,
+      "product_id": "kaufland-tasty-паста-несиропирана-450g",
+      "weight_grams": 450,
+      "weight_raw": "450 г",
+      "name": "Tasty Паста несиропирана",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/3800102990523_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "other",
+      "emoji": "🛒",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": true,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "avg_price": 2.14,
+      "lowest_price": 2.14,
+      "lowest_price_date": "2026-12-16",
+      "price_history": [
+        [
+          "2026-12-16",
+          2.14,
+          3.06,
+          30
+        ]
+      ],
+      "price_seen_count": 1,
+      "price_signal": "buy"
+    },
+    {
       "store": "Fantastico",
       "address": null,
       "new_price": 2.15,
@@ -239632,6 +245673,77 @@ const OFFERS_DATA = {
         ]
       ],
       "price_seen_count": 1,
+      "price_signal": "buy"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 2.26,
+      "new_price_eur": 1.16,
+      "old_price": 3.24,
+      "old_price_eur": 1.66,
+      "discount_pct": 30,
+      "valid_from": "2026-11-23",
+      "valid_until": "2026-12-20",
+      "price_per_kg": 3.77,
+      "price_per_kg_eur": 1.93,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 2.26,
+          "price_eur": 1.16,
+          "old_price": 3.24,
+          "old_price_eur": 1.66,
+          "discount_pct": 30,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 2.26,
+      "comparison_count": 1,
+      "product_id": "kaufland-елеи-баварски-сладкиш-с-шоколад-600g",
+      "weight_grams": 600,
+      "weight_raw": "600 г",
+      "name": "Елей Баварски сладкиш с шоколад",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/3800215961533_BG_P-1?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "grain",
+      "emoji": "🌾",
+      "is_food": false,
+      "is_junk": true,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": true,
+      "avg_price": 4.3,
+      "lowest_price": 2.26,
+      "lowest_price_date": "2026-12-16",
+      "price_history": [
+        [
+          "2026-05-18",
+          5.38,
+          6.34,
+          15
+        ],
+        [
+          "2026-06-22",
+          5.26,
+          6.34,
+          17
+        ],
+        [
+          "2026-12-16",
+          2.26,
+          3.24,
+          30
+        ]
+      ],
+      "price_seen_count": 3,
       "price_signal": "buy"
     },
     {
@@ -252612,6 +258724,65 @@ const OFFERS_DATA = {
       "address": null,
       "new_price": 2.79,
       "new_price_eur": 1.43,
+      "old_price": 3.99,
+      "old_price_eur": 2.04,
+      "discount_pct": 30,
+      "valid_from": "2026-11-23",
+      "valid_until": "2026-12-20",
+      "price_per_kg": 17.44,
+      "price_per_kg_eur": 8.92,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 2.79,
+          "price_eur": 1.43,
+          "old_price": 3.99,
+          "old_price_eur": 2.04,
+          "discount_pct": 30,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 2.79,
+      "comparison_count": 1,
+      "product_id": "kaufland-compartido-торти-различни-видове-160g",
+      "weight_grams": 160,
+      "weight_raw": "160 г",
+      "name": "Compartido Торти различни видове",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/21000262_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "grain",
+      "emoji": "🌾",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": true,
+      "avg_price": 2.79,
+      "lowest_price": 2.79,
+      "lowest_price_date": "2026-12-16",
+      "price_history": [
+        [
+          "2026-12-16",
+          2.79,
+          3.99,
+          30
+        ]
+      ],
+      "price_seen_count": 1,
+      "price_signal": "buy"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 2.79,
+      "new_price_eur": 1.43,
       "old_price": 3.78,
       "old_price_eur": 1.93,
       "discount_pct": 26,
@@ -262063,6 +268234,65 @@ const OFFERS_DATA = {
       "price_signal": "buy"
     },
     {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 3.21,
+      "new_price_eur": 1.64,
+      "old_price": 4.59,
+      "old_price_eur": 2.35,
+      "discount_pct": 30,
+      "valid_from": "2026-11-23",
+      "valid_until": "2026-12-20",
+      "price_per_kg": 12.84,
+      "price_per_kg_eur": 6.56,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 3.21,
+          "price_eur": 1.64,
+          "old_price": 4.59,
+          "old_price_eur": 2.35,
+          "discount_pct": 30,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 3.21,
+      "comparison_count": 1,
+      "product_id": "kaufland-taste-it-орта-различни-видове-250g",
+      "weight_grams": 250,
+      "weight_raw": "250 г",
+      "name": "Taste It! орта различни видове",
+      "image": "https://media.kaufland.com/images/PPIM/KMO/BG300_21007554_P.jpg",
+      "category": "other",
+      "emoji": "🛒",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "avg_price": 3.21,
+      "lowest_price": 3.21,
+      "lowest_price_date": "2026-12-16",
+      "price_history": [
+        [
+          "2026-12-16",
+          3.21,
+          4.59,
+          30
+        ]
+      ],
+      "price_seen_count": 1,
+      "price_signal": "buy"
+    },
+    {
       "store": "T-Market",
       "address": null,
       "new_price": 3.23,
@@ -271417,6 +277647,83 @@ const OFFERS_DATA = {
         ]
       ],
       "price_seen_count": 2,
+      "price_signal": "buy"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 3.7,
+      "new_price_eur": 1.89,
+      "old_price": 5.29,
+      "old_price_eur": 2.7,
+      "discount_pct": 30,
+      "valid_from": "2026-11-23",
+      "valid_until": "2026-12-20",
+      "price_per_kg": 6.17,
+      "price_per_kg_eur": 3.15,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 3.7,
+          "price_eur": 1.89,
+          "old_price": 5.29,
+          "old_price_eur": 2.7,
+          "discount_pct": 30,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 3.7,
+      "comparison_count": 1,
+      "product_id": "kaufland-tasty-торта-шоколина-600g",
+      "weight_grams": 600,
+      "weight_raw": "600 г",
+      "name": "TASTY Торта Шоколина",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/20975071_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "grain",
+      "emoji": "🌾",
+      "is_food": false,
+      "is_junk": true,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": true,
+      "avg_price": 3.84,
+      "lowest_price": 3.7,
+      "lowest_price_date": "2026-10-08",
+      "price_history": [
+        [
+          "2026-08-24",
+          3.99,
+          5.29,
+          25
+        ],
+        [
+          "2026-10-08",
+          3.7,
+          5.29,
+          30
+        ],
+        [
+          "2026-11-16",
+          3.99,
+          5.29,
+          25
+        ],
+        [
+          "2026-12-16",
+          3.7,
+          5.29,
+          30
+        ]
+      ],
+      "price_seen_count": 4,
       "price_signal": "buy"
     },
     {
@@ -291468,6 +297775,95 @@ const OFFERS_DATA = {
       "image": "https://tmarketonline.bg/cdn/img/products/43294/lutenica-selce-tradicionna-580gr-image_5f48a6858cd02.png?width=600&height=600&v=1777589905"
     },
     {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 4.58,
+      "new_price_eur": 2.34,
+      "old_price": 6.55,
+      "old_price_eur": 3.35,
+      "discount_pct": 30,
+      "valid_from": "2026-11-23",
+      "valid_until": "2026-12-20",
+      "price_per_kg": 7.63,
+      "price_per_kg_eur": 3.9,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 4.58,
+          "price_eur": 2.34,
+          "old_price": 6.55,
+          "old_price_eur": 3.35,
+          "discount_pct": 30,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 4.58,
+      "comparison_count": 1,
+      "product_id": "kaufland-кринос-торта-френска-селска-600g",
+      "weight_grams": 600,
+      "weight_raw": "600 г",
+      "name": "КРИНОС Торта Френска селска",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/326_00045226C_P-1?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "grain",
+      "emoji": "🌾",
+      "is_food": false,
+      "is_junk": true,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": true,
+      "avg_price": 5.95,
+      "lowest_price": 4.58,
+      "lowest_price_date": "2026-10-08",
+      "price_history": [
+        [
+          "2026-05-07",
+          8.0,
+          11.99,
+          33
+        ],
+        [
+          "2026-07-13",
+          9.17,
+          12.81,
+          28
+        ],
+        [
+          "2026-08-17",
+          4.69,
+          6.55,
+          28
+        ],
+        [
+          "2026-10-08",
+          4.58,
+          6.55,
+          30
+        ],
+        [
+          "2026-11-09",
+          4.69,
+          6.55,
+          28
+        ],
+        [
+          "2026-12-16",
+          4.58,
+          6.55,
+          30
+        ]
+      ],
+      "price_seen_count": 6,
+      "price_signal": "buy"
+    },
+    {
       "store": "Fantastico",
       "address": null,
       "new_price": 4.58,
@@ -301661,6 +308057,95 @@ const OFFERS_DATA = {
       "price_signal": "good"
     },
     {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 5.31,
+      "new_price_eur": 2.71,
+      "old_price": 7.59,
+      "old_price_eur": 3.88,
+      "discount_pct": 30,
+      "valid_from": "2026-11-23",
+      "valid_until": "2026-12-20",
+      "price_per_kg": 4.42,
+      "price_per_kg_eur": 2.26,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 5.31,
+          "price_eur": 2.71,
+          "old_price": 7.59,
+          "old_price_eur": 3.88,
+          "discount_pct": 30,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 5.31,
+      "comparison_count": 1,
+      "product_id": "kaufland-кринос-торта-шоколадова-1200g",
+      "weight_grams": 1200,
+      "weight_raw": "1200 г",
+      "name": "Кринос Торта шоколадова",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/3800211785034_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "grain",
+      "emoji": "🌾",
+      "is_food": false,
+      "is_junk": true,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": true,
+      "avg_price": 9.39,
+      "lowest_price": 5.31,
+      "lowest_price_date": "2026-12-16",
+      "price_history": [
+        [
+          "2026-04-20",
+          11.13,
+          13.98,
+          20
+        ],
+        [
+          "2026-05-18",
+          10.93,
+          13.98,
+          22
+        ],
+        [
+          "2026-06-29",
+          11.05,
+          14.84,
+          26
+        ],
+        [
+          "2026-07-20",
+          11.72,
+          14.84,
+          21
+        ],
+        [
+          "2026-08-10",
+          6.19,
+          7.59,
+          18
+        ],
+        [
+          "2026-12-16",
+          5.31,
+          7.59,
+          30
+        ]
+      ],
+      "price_seen_count": 6,
+      "price_signal": "buy"
+    },
+    {
       "store": "Fantastico",
       "address": null,
       "new_price": 5.31,
@@ -301941,6 +308426,71 @@ const OFFERS_DATA = {
     {
       "store": "Kaufland",
       "address": null,
+      "new_price": 5.38,
+      "new_price_eur": 2.75,
+      "old_price": 7.69,
+      "old_price_eur": 3.93,
+      "discount_pct": 30,
+      "valid_from": "2026-11-23",
+      "valid_until": "2026-12-20",
+      "price_per_kg": 4.48,
+      "price_per_kg_eur": 2.29,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 5.38,
+          "price_eur": 2.75,
+          "old_price": 7.69,
+          "old_price_eur": 3.93,
+          "discount_pct": 30,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 5.38,
+      "comparison_count": 1,
+      "product_id": "kaufland-торта-с-бял-шоколад-и-ванилия-1200g",
+      "weight_grams": 1200,
+      "weight_raw": "1200 г",
+      "name": "Торта с бял шоколад и ванилия",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/326_20270834B_P-1?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "grain",
+      "emoji": "🌾",
+      "is_food": false,
+      "is_junk": true,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": true,
+      "avg_price": 5.54,
+      "lowest_price": 5.38,
+      "lowest_price_date": "2026-12-16",
+      "price_history": [
+        [
+          "2026-09-14",
+          5.69,
+          7.69,
+          26
+        ],
+        [
+          "2026-12-16",
+          5.38,
+          7.69,
+          30
+        ]
+      ],
+      "price_seen_count": 2,
+      "price_signal": "buy"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
       "new_price": 5.39,
       "new_price_eur": 2.76,
       "old_price": 10.22,
@@ -302148,6 +308698,77 @@ const OFFERS_DATA = {
       "price_seen_count": 1,
       "price_signal": "buy",
       "image": "https://media.kaufland.com/images/PPIM/KMO/BG300_20806204_P.jpg"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 5.42,
+      "new_price_eur": 2.77,
+      "old_price": 7.75,
+      "old_price_eur": 3.96,
+      "discount_pct": 30,
+      "valid_from": "2026-11-23",
+      "valid_until": "2026-12-20",
+      "price_per_kg": 6.53,
+      "price_per_kg_eur": 3.34,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 5.42,
+          "price_eur": 2.77,
+          "old_price": 7.75,
+          "old_price_eur": 3.96,
+          "discount_pct": 30,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 5.42,
+      "comparison_count": 1,
+      "product_id": "kaufland-baci-dolci-торта-тирамису-830g",
+      "weight_grams": 830,
+      "weight_raw": "830 г",
+      "name": "Baci Dolci Торта Тирамису",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/326_00047358C_P-1?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "grain",
+      "emoji": "🌾",
+      "is_food": false,
+      "is_junk": true,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": true,
+      "avg_price": 5.41,
+      "lowest_price": 5.39,
+      "lowest_price_date": "2026-10-19",
+      "price_history": [
+        [
+          "2026-10-08",
+          5.42,
+          7.75,
+          30
+        ],
+        [
+          "2026-10-19",
+          5.39,
+          7.75,
+          30
+        ],
+        [
+          "2026-12-16",
+          5.42,
+          7.75,
+          30
+        ]
+      ],
+      "price_seen_count": 3,
+      "price_signal": "buy"
     },
     {
       "store": "Kaufland",
@@ -305655,6 +312276,107 @@ const OFFERS_DATA = {
       "image": "https://kaufland.media.schwarz/is/image/schwarz/20833383_P?JGstbGVnYWN5LW9uc2l0ZS0zJA=="
     },
     {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 5.72,
+      "new_price_eur": 2.92,
+      "old_price": 8.18,
+      "old_price_eur": 4.18,
+      "discount_pct": 30,
+      "valid_from": "2026-11-23",
+      "valid_until": "2026-12-20",
+      "price_per_kg": 7.15,
+      "price_per_kg_eur": 3.66,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 5.72,
+          "price_eur": 2.92,
+          "old_price": 8.18,
+          "old_price_eur": 4.18,
+          "discount_pct": 30,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 5.72,
+      "comparison_count": 1,
+      "product_id": "kaufland-ида-чиизкеик-различни-видове-800g",
+      "weight_grams": 800,
+      "weight_raw": "800 г",
+      "name": "ИДА Чийзкейк различни видове",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/326_00088425_1_P-1?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "other",
+      "emoji": "🛒",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "avg_price": 5.44,
+      "lowest_price": 1.99,
+      "lowest_price_date": "2026-09-07",
+      "price_history": [
+        [
+          "2026-06-01",
+          3.89,
+          4.79,
+          19
+        ],
+        [
+          "2026-06-29",
+          10.93,
+          16.0,
+          32
+        ],
+        [
+          "2026-07-20",
+          3.89,
+          4.79,
+          19
+        ],
+        [
+          "2026-08-10",
+          5.59,
+          8.18,
+          32
+        ],
+        [
+          "2026-09-07",
+          1.99,
+          2.45,
+          19
+        ],
+        [
+          "2026-10-26",
+          5.59,
+          8.18,
+          32
+        ],
+        [
+          "2026-12-07",
+          1.99,
+          2.45,
+          19
+        ],
+        [
+          "2026-12-16",
+          5.72,
+          8.18,
+          30
+        ]
+      ],
+      "price_seen_count": 10,
+      "price_signal": "normal"
+    },
+    {
       "store": "Fantastico",
       "address": null,
       "new_price": 5.74,
@@ -306091,6 +312813,77 @@ const OFFERS_DATA = {
       "price_seen_count": 9,
       "price_signal": "normal",
       "image": "https://kaufland.media.schwarz/is/image/schwarz/3800218585729_BG_P?JGstbGVnYWN5LW9uc2l0ZS0yJA=="
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 5.78,
+      "new_price_eur": 2.96,
+      "old_price": 8.26,
+      "old_price_eur": 4.22,
+      "discount_pct": 30,
+      "valid_from": "2026-11-23",
+      "valid_until": "2026-12-20",
+      "price_per_kg": 6.42,
+      "price_per_kg_eur": 3.28,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 5.78,
+          "price_eur": 2.96,
+          "old_price": 8.26,
+          "old_price_eur": 4.22,
+          "discount_pct": 30,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 5.78,
+      "comparison_count": 1,
+      "product_id": "kaufland-елеи-торта-хавана-900g",
+      "weight_grams": 900,
+      "weight_raw": "900 г",
+      "name": "Елей Торта Хавана",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/325_00105481B_P-1?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "grain",
+      "emoji": "🌾",
+      "is_food": false,
+      "is_junk": true,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": true,
+      "avg_price": 7.34,
+      "lowest_price": 5.49,
+      "lowest_price_date": "2026-08-24",
+      "price_history": [
+        [
+          "2026-05-11",
+          10.74,
+          16.16,
+          34
+        ],
+        [
+          "2026-08-24",
+          5.49,
+          8.26,
+          34
+        ],
+        [
+          "2026-12-16",
+          5.78,
+          8.26,
+          30
+        ]
+      ],
+      "price_seen_count": 3,
+      "price_signal": "good"
     },
     {
       "store": "Kaufland",
@@ -307581,6 +314374,95 @@ const OFFERS_DATA = {
       ],
       "price_seen_count": 9,
       "price_signal": "wait"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 5.9,
+      "new_price_eur": 3.02,
+      "old_price": 8.43,
+      "old_price_eur": 4.31,
+      "discount_pct": 30,
+      "valid_from": "2026-11-23",
+      "valid_until": "2026-12-20",
+      "price_per_kg": 6.56,
+      "price_per_kg_eur": 3.35,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 5.9,
+          "price_eur": 3.02,
+          "old_price": 8.43,
+          "old_price_eur": 4.31,
+          "discount_pct": 30,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 5.9,
+      "comparison_count": 1,
+      "product_id": "kaufland-ида-торта-червено-кадифе-900g",
+      "weight_grams": 900,
+      "weight_raw": "900 г",
+      "name": "Ида Торта Червено кадифе",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/3800085558529_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "grain",
+      "emoji": "🌾",
+      "is_food": false,
+      "is_junk": true,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": true,
+      "avg_price": 7.97,
+      "lowest_price": 5.9,
+      "lowest_price_date": "2026-10-08",
+      "price_history": [
+        [
+          "2026-05-07",
+          12.03,
+          16.49,
+          27
+        ],
+        [
+          "2026-07-27",
+          11.72,
+          16.49,
+          29
+        ],
+        [
+          "2026-08-17",
+          6.15,
+          8.43,
+          27
+        ],
+        [
+          "2026-10-08",
+          5.9,
+          8.43,
+          30
+        ],
+        [
+          "2026-11-09",
+          6.15,
+          8.43,
+          27
+        ],
+        [
+          "2026-12-16",
+          5.9,
+          8.43,
+          30
+        ]
+      ],
+      "price_seen_count": 6,
+      "price_signal": "buy"
     },
     {
       "store": "T-Market",
@@ -312643,6 +319525,65 @@ const OFFERS_DATA = {
       "price_signal": "buy"
     },
     {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 6.25,
+      "new_price_eur": 3.2,
+      "old_price": 8.94,
+      "old_price_eur": 4.57,
+      "discount_pct": 30,
+      "valid_from": "2026-11-23",
+      "valid_until": "2026-12-20",
+      "price_per_kg": 10.42,
+      "price_per_kg_eur": 5.33,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 6.25,
+          "price_eur": 3.2,
+          "old_price": 8.94,
+          "old_price_eur": 4.57,
+          "discount_pct": 30,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 6.25,
+      "comparison_count": 1,
+      "product_id": "kaufland-baci-dolci-торта-шоколадова-целувка-600g",
+      "weight_grams": 600,
+      "weight_raw": "600 г",
+      "name": "Baci Dolci Торта Шоколадова целувка",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/20277466_P-1?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "grain",
+      "emoji": "🌾",
+      "is_food": false,
+      "is_junk": true,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": true,
+      "avg_price": 6.25,
+      "lowest_price": 6.25,
+      "lowest_price_date": "2026-12-16",
+      "price_history": [
+        [
+          "2026-12-16",
+          6.25,
+          8.94,
+          30
+        ]
+      ],
+      "price_seen_count": 1,
+      "price_signal": "buy"
+    },
+    {
       "store": "T-Market",
       "address": null,
       "new_price": 6.28,
@@ -312777,6 +319718,71 @@ const OFFERS_DATA = {
       "price_seen_count": 1,
       "price_signal": "buy",
       "image": "https://kaufland.media.schwarz/is/image/schwarz/00104521_P?JGstbGVnYWN5LW9uc2l0ZS0zJA=="
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 6.29,
+      "new_price_eur": 3.22,
+      "old_price": 8.99,
+      "old_price_eur": 4.6,
+      "discount_pct": 30,
+      "valid_from": "2026-11-23",
+      "valid_until": "2026-12-20",
+      "price_per_kg": 7.4,
+      "price_per_kg_eur": 3.78,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 6.29,
+          "price_eur": 3.22,
+          "old_price": 8.99,
+          "old_price_eur": 4.6,
+          "discount_pct": 30,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 6.29,
+      "comparison_count": 1,
+      "product_id": "kaufland-ида-чиизкеик-biscoff-850g",
+      "weight_grams": 850,
+      "weight_raw": "850 г",
+      "name": "ИДА Чийзкейк Biscoff",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/20985467_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "other",
+      "emoji": "🛒",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "avg_price": 6.64,
+      "lowest_price": 6.29,
+      "lowest_price_date": "2026-12-16",
+      "price_history": [
+        [
+          "2026-09-20",
+          6.99,
+          8.99,
+          22
+        ],
+        [
+          "2026-12-16",
+          6.29,
+          8.99,
+          30
+        ]
+      ],
+      "price_seen_count": 2,
+      "price_signal": "buy"
     },
     {
       "store": "Kaufland",
@@ -315284,6 +322290,65 @@ const OFFERS_DATA = {
       ],
       "price_seen_count": 5,
       "price_signal": "normal"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 6.44,
+      "new_price_eur": 3.29,
+      "old_price": 9.2,
+      "old_price_eur": 4.7,
+      "discount_pct": 30,
+      "valid_from": "2026-11-23",
+      "valid_until": "2026-12-20",
+      "price_per_kg": 7.16,
+      "price_per_kg_eur": 3.66,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 6.44,
+          "price_eur": 3.29,
+          "old_price": 9.2,
+          "old_price_eur": 4.7,
+          "discount_pct": 30,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 6.44,
+      "comparison_count": 1,
+      "product_id": "kaufland-ида-торта-черно-кадифе-900g",
+      "weight_grams": 900,
+      "weight_raw": "900 г",
+      "name": "Ида Торта Черно кадифе",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/20653277_P-1?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "grain",
+      "emoji": "🌾",
+      "is_food": false,
+      "is_junk": true,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": true,
+      "avg_price": 6.44,
+      "lowest_price": 6.44,
+      "lowest_price_date": "2026-12-16",
+      "price_history": [
+        [
+          "2026-12-16",
+          6.44,
+          9.2,
+          30
+        ]
+      ],
+      "price_seen_count": 1,
+      "price_signal": "buy"
     },
     {
       "store": "Kaufland",
@@ -318468,6 +325533,71 @@ const OFFERS_DATA = {
       "price_signal": "buy"
     },
     {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 6.85,
+      "new_price_eur": 3.5,
+      "old_price": 9.79,
+      "old_price_eur": 5.01,
+      "discount_pct": 30,
+      "valid_from": "2026-11-23",
+      "valid_until": "2026-12-20",
+      "price_per_kg": 5.71,
+      "price_per_kg_eur": 2.92,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 6.85,
+          "price_eur": 3.5,
+          "old_price": 9.79,
+          "old_price_eur": 5.01,
+          "discount_pct": 30,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 6.85,
+      "comparison_count": 1,
+      "product_id": "kaufland-кринос-торта-сахер-1200g",
+      "weight_grams": 1200,
+      "weight_raw": "1200 г",
+      "name": "КРИНОС Торта Сахер",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/326_00017998C_P-1?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "grain",
+      "emoji": "🌾",
+      "is_food": false,
+      "is_junk": true,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": true,
+      "avg_price": 7.22,
+      "lowest_price": 6.85,
+      "lowest_price_date": "2026-12-16",
+      "price_history": [
+        [
+          "2026-09-07",
+          7.59,
+          9.79,
+          22
+        ],
+        [
+          "2026-12-16",
+          6.85,
+          9.79,
+          30
+        ]
+      ],
+      "price_seen_count": 2,
+      "price_signal": "buy"
+    },
+    {
       "store": "Lidl",
       "address": null,
       "new_price": 6.87,
@@ -319589,6 +326719,77 @@ const OFFERS_DATA = {
       "price_seen_count": 17,
       "price_signal": "normal",
       "image": "https://kaufland.media.schwarz/is/image/schwarz/3800234271194_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA=="
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 6.93,
+      "new_price_eur": 3.54,
+      "old_price": 9.91,
+      "old_price_eur": 5.07,
+      "discount_pct": 30,
+      "valid_from": "2026-11-23",
+      "valid_until": "2026-12-20",
+      "price_per_kg": 7.7,
+      "price_per_kg_eur": 3.94,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 6.93,
+          "price_eur": 3.54,
+          "old_price": 9.91,
+          "old_price_eur": 5.07,
+          "discount_pct": 30,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 6.93,
+      "comparison_count": 1,
+      "product_id": "kaufland-елеи-торта-различни-вкусове-900g",
+      "weight_grams": 900,
+      "weight_raw": "900 г",
+      "name": "Елей Торта различни вкусове",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/00114100_P-2?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "grain",
+      "emoji": "🌾",
+      "is_food": false,
+      "is_junk": true,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": true,
+      "avg_price": 9.3,
+      "lowest_price": 6.93,
+      "lowest_price_date": "2026-12-16",
+      "price_history": [
+        [
+          "2026-06-22",
+          13.87,
+          19.38,
+          28
+        ],
+        [
+          "2026-10-19",
+          7.09,
+          9.91,
+          28
+        ],
+        [
+          "2026-12-16",
+          6.93,
+          9.91,
+          30
+        ]
+      ],
+      "price_seen_count": 3,
+      "price_signal": "buy"
     },
     {
       "store": "T-Market",
@@ -322566,6 +329767,307 @@ const OFFERS_DATA = {
       "address": null,
       "new_price": 7.15,
       "new_price_eur": 3.66,
+      "old_price": 10.22,
+      "old_price_eur": 5.23,
+      "discount_pct": 30,
+      "valid_from": "2026-11-23",
+      "valid_until": "2026-12-20",
+      "price_per_kg": 13.0,
+      "price_per_kg_eur": 6.65,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 7.15,
+          "price_eur": 3.66,
+          "old_price": 10.22,
+          "old_price_eur": 5.23,
+          "discount_pct": 30,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 7.15,
+      "comparison_count": 1,
+      "product_id": "kaufland-романтика-dess-торта-бианка-550g",
+      "weight_grams": 550,
+      "weight_raw": "550 г",
+      "name": "Романтика DESS торта Бианка",
+      "image": "https://media.kaufland.com/images/PPIM/KMO/BG300_20964806_P.jpg",
+      "category": "grain",
+      "emoji": "🌾",
+      "is_food": false,
+      "is_junk": true,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": true,
+      "avg_price": 7.15,
+      "lowest_price": 7.15,
+      "lowest_price_date": "2026-12-16",
+      "price_history": [
+        [
+          "2026-12-16",
+          7.15,
+          10.22,
+          30
+        ]
+      ],
+      "price_seen_count": 1,
+      "price_signal": "buy"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 7.15,
+      "new_price_eur": 3.66,
+      "old_price": 10.22,
+      "old_price_eur": 5.23,
+      "discount_pct": 30,
+      "valid_from": "2026-11-23",
+      "valid_until": "2026-12-20",
+      "price_per_kg": 13.0,
+      "price_per_kg_eur": 6.65,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 7.15,
+          "price_eur": 3.66,
+          "old_price": 10.22,
+          "old_price_eur": 5.23,
+          "discount_pct": 30,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 7.15,
+      "comparison_count": 1,
+      "product_id": "kaufland-романтика-dess-торта-леиди-дулс-550g",
+      "weight_grams": 550,
+      "weight_raw": "550 г",
+      "name": "Романтика DESS торта Лейди дулс",
+      "image": "https://media.kaufland.com/images/PPIM/KMO/BG300_20964803_P.jpg",
+      "category": "grain",
+      "emoji": "🌾",
+      "is_food": false,
+      "is_junk": true,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": true,
+      "avg_price": 7.15,
+      "lowest_price": 7.15,
+      "lowest_price_date": "2026-12-16",
+      "price_history": [
+        [
+          "2026-12-16",
+          7.15,
+          10.22,
+          30
+        ]
+      ],
+      "price_seen_count": 1,
+      "price_signal": "buy"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 7.15,
+      "new_price_eur": 3.66,
+      "old_price": 10.22,
+      "old_price_eur": 5.23,
+      "discount_pct": 30,
+      "valid_from": "2026-11-23",
+      "valid_until": "2026-12-20",
+      "price_per_kg": 13.0,
+      "price_per_kg_eur": 6.65,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 7.15,
+          "price_eur": 3.66,
+          "old_price": 10.22,
+          "old_price_eur": 5.23,
+          "discount_pct": 30,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 7.15,
+      "comparison_count": 1,
+      "product_id": "kaufland-романтика-dess-торта-хепи-550g",
+      "weight_grams": 550,
+      "weight_raw": "550 г",
+      "name": "Романтика DESS торта Хепи",
+      "image": "https://media.kaufland.com/images/PPIM/KMO/BG300_20964802_P.jpg",
+      "category": "grain",
+      "emoji": "🌾",
+      "is_food": false,
+      "is_junk": true,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": true,
+      "avg_price": 7.15,
+      "lowest_price": 7.15,
+      "lowest_price_date": "2026-12-16",
+      "price_history": [
+        [
+          "2026-12-16",
+          7.15,
+          10.22,
+          30
+        ]
+      ],
+      "price_seen_count": 1,
+      "price_signal": "buy"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 7.15,
+      "new_price_eur": 3.66,
+      "old_price": 10.22,
+      "old_price_eur": 5.23,
+      "discount_pct": 30,
+      "valid_from": "2026-11-23",
+      "valid_until": "2026-12-20",
+      "price_per_kg": 7.94,
+      "price_per_kg_eur": 4.06,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 7.15,
+          "price_eur": 3.66,
+          "old_price": 10.22,
+          "old_price_eur": 5.23,
+          "discount_pct": 30,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 7.15,
+      "comparison_count": 1,
+      "product_id": "kaufland-ида-торта-криспи-бискит-900g",
+      "weight_grams": 900,
+      "weight_raw": "900 г",
+      "name": "ИДА Торта Криспи Бискит",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/20766171A_P-1?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "grain",
+      "emoji": "🌾",
+      "is_food": false,
+      "is_junk": true,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": true,
+      "avg_price": 7.15,
+      "lowest_price": 7.15,
+      "lowest_price_date": "2026-12-16",
+      "price_history": [
+        [
+          "2026-12-16",
+          7.15,
+          10.22,
+          30
+        ]
+      ],
+      "price_seen_count": 1,
+      "price_signal": "buy"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 7.15,
+      "new_price_eur": 3.66,
+      "old_price": 10.22,
+      "old_price_eur": 5.23,
+      "discount_pct": 30,
+      "valid_from": "2026-11-23",
+      "valid_until": "2026-12-20",
+      "price_per_kg": 7.15,
+      "price_per_kg_eur": 3.66,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 7.15,
+          "price_eur": 3.66,
+          "old_price": 10.22,
+          "old_price_eur": 5.23,
+          "discount_pct": 30,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 7.15,
+      "comparison_count": 1,
+      "product_id": "kaufland-ида-торта-гранела-1000g",
+      "weight_grams": 1000,
+      "weight_raw": "1 кг",
+      "name": "Ида Торта Гранела",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/326_00102475_P-1?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "grain",
+      "emoji": "🌾",
+      "is_food": false,
+      "is_junk": true,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": true,
+      "avg_price": 10.57,
+      "lowest_price": 7.15,
+      "lowest_price_date": "2026-12-16",
+      "price_history": [
+        [
+          "2026-06-22",
+          13.98,
+          19.99,
+          30
+        ],
+        [
+          "2026-12-16",
+          7.15,
+          10.22,
+          30
+        ]
+      ],
+      "price_seen_count": 2,
+      "price_signal": "buy"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 7.15,
+      "new_price_eur": 3.66,
       "old_price": null,
       "old_price_eur": null,
       "discount_pct": null,
@@ -323421,6 +330923,83 @@ const OFFERS_DATA = {
       "price_seen_count": 13,
       "price_signal": "wait",
       "image": "https://kaufland.media.schwarz/is/image/schwarz/3800218585729_BG_P?JGstbGVnYWN5LW9uc2l0ZS0yJA=="
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 7.31,
+      "new_price_eur": 3.74,
+      "old_price": 10.45,
+      "old_price_eur": 5.34,
+      "discount_pct": 30,
+      "valid_from": "2026-11-23",
+      "valid_until": "2026-12-20",
+      "price_per_kg": 6.09,
+      "price_per_kg_eur": 3.11,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 7.31,
+          "price_eur": 3.74,
+          "old_price": 10.45,
+          "old_price_eur": 5.34,
+          "discount_pct": 30,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 7.31,
+      "comparison_count": 1,
+      "product_id": "kaufland-кринос-торта-гараш-1200g",
+      "weight_grams": 1200,
+      "weight_raw": "1200 г",
+      "name": "Кринос Торта Гараш",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/00017999_P-1?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "grain",
+      "emoji": "🌾",
+      "is_food": false,
+      "is_junk": true,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": true,
+      "avg_price": 11.45,
+      "lowest_price": 7.31,
+      "lowest_price_date": "2026-12-16",
+      "price_history": [
+        [
+          "2026-04-27",
+          13.98,
+          18.99,
+          26
+        ],
+        [
+          "2026-08-03",
+          16.21,
+          20.44,
+          21
+        ],
+        [
+          "2026-08-24",
+          8.29,
+          10.45,
+          21
+        ],
+        [
+          "2026-12-16",
+          7.31,
+          10.45,
+          30
+        ]
+      ],
+      "price_seen_count": 4,
+      "price_signal": "buy"
     },
     {
       "store": "Kaufland",
@@ -340179,6 +347758,99 @@ const OFFERS_DATA = {
       "price_seen_count": 10,
       "price_signal": "wait",
       "image": "https://kaufland.media.schwarz/is/image/schwarz/00104521_P?JGstbGVnYWN5LW9uc2l0ZS0zJA=="
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 9.79,
+      "new_price_eur": 5.01,
+      "old_price": 15.33,
+      "old_price_eur": 7.84,
+      "discount_pct": 36,
+      "valid_from": "2026-11-23",
+      "valid_until": "2026-12-20",
+      "price_per_kg": null,
+      "price_per_kg_eur": null,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 9.79,
+          "price_eur": 5.01,
+          "old_price": 15.33,
+          "old_price_eur": 7.84,
+          "discount_pct": 36,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 9.79,
+      "comparison_count": 1,
+      "product_id": "kaufland-milde-тоалетна-хартия-различни-видове",
+      "name": "Milde Тоалетна хартия различни видове",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/3800024027512_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "hygiene",
+      "emoji": "🧴",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": true,
+      "avg_price": 13.96,
+      "lowest_price": 9.79,
+      "lowest_price_date": "2026-11-05",
+      "price_history": [
+        [
+          "2026-04-27",
+          19.48,
+          null,
+          null
+        ],
+        [
+          "2026-05-18",
+          19.54,
+          29.98,
+          35
+        ],
+        [
+          "2026-07-20",
+          19.15,
+          29.98,
+          36
+        ],
+        [
+          "2026-08-10",
+          9.99,
+          null,
+          null
+        ],
+        [
+          "2026-11-05",
+          9.79,
+          15.33,
+          36
+        ],
+        [
+          "2026-11-23",
+          9.99,
+          null,
+          null
+        ],
+        [
+          "2026-12-16",
+          9.79,
+          15.33,
+          36
+        ]
+      ],
+      "price_seen_count": 7,
+      "price_signal": "buy"
     },
     {
       "store": "Kaufland",
@@ -370397,5 +378069,5 @@ const OFFERS_DATA = {
       "price_signal": "buy"
     }
   ],
-  "catalog_products": 63246
+  "catalog_products": 63266
 };
