@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T04:40:57.620830Z",
+  "generated_at": "2026-12-16T07:20:14.792577Z",
   "store_last_scraped": {
     "Billa": "2026-12-16",
     "Dar": "2026-12-16",
@@ -9,10 +9,10 @@
     "T-Market": "2026-12-16"
   },
   "unavailable_stores": [],
-  "content_hash": "342ee102ef929495caa68cd2bb360894",
-  "total_offers": 4347,
-  "promo_offers": 1712,
-  "assortment_offers": 2635,
+  "content_hash": "76b9cf69ec4cac8364d30f51039a4ebd",
+  "total_offers": 4349,
+  "promo_offers": 1710,
+  "assortment_offers": 2639,
   "stores": [
     "Billa",
     "Dar",
@@ -1505,112 +1505,6 @@
       "price_signal": "buy"
     },
     {
-      "store": "Dar",
-      "address": null,
-      "new_price": 6.99,
-      "new_price_eur": 3.57,
-      "old_price": 12.01,
-      "old_price_eur": 6.14,
-      "discount_pct": 42,
-      "valid_from": null,
-      "valid_until": null,
-      "price_per_kg": null,
-      "price_per_kg_eur": null,
-      "source_type": "promo",
-      "available_stores": [
-        "Dar"
-      ],
-      "store_prices": [
-        {
-          "store": "Dar",
-          "price": 6.99,
-          "price_eur": 3.57,
-          "old_price": 12.01,
-          "old_price_eur": 6.14,
-          "discount_pct": 42,
-          "source_type": "promo"
-        }
-      ],
-      "best_price_store": "Dar",
-      "best_price": 6.99,
-      "comparison_count": 1,
-      "product_id": "dar-ципура-чистена-пр-д-турция-кг-f-риба-дар",
-      "name": "ЦИПУРА ЧИСТЕНА ПР-Д ТУРЦИЯ КГ F РИБА ДАР",
-      "image": "https://tmarketonline.bg/cdn/img/products/47142/riba-cipura-cistena-na-kg-image_60b6117a5f589.jpeg?width=600&height=600&v=1777589943",
-      "category": "protein",
-      "emoji": "🍗",
-      "health_score": 10,
-      "is_food": true,
-      "is_junk": false,
-      "is_healthy": true,
-      "is_high_protein": true,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "macros": {
-        "kcal": 96,
-        "p": 19,
-        "f": 2,
-        "c": 0
-      },
-      "avg_price": 10.58,
-      "lowest_price": 6.99,
-      "lowest_price_date": "2026-12-12",
-      "price_history": [
-        [
-          "2026-10-23",
-          12.01,
-          null,
-          null
-        ],
-        [
-          "2026-10-29",
-          10.79,
-          12.01,
-          10
-        ],
-        [
-          "2026-11-06",
-          12.01,
-          null,
-          null
-        ],
-        [
-          "2026-11-19",
-          9.59,
-          12.01,
-          20
-        ],
-        [
-          "2026-11-26",
-          12.01,
-          null,
-          null
-        ],
-        [
-          "2026-12-04",
-          9.59,
-          12.01,
-          20
-        ],
-        [
-          "2026-12-09",
-          8.99,
-          12.01,
-          25
-        ],
-        [
-          "2026-12-12",
-          6.99,
-          12.01,
-          42
-        ]
-      ],
-      "price_seen_count": 22,
-      "price_signal": "buy"
-    },
-    {
       "store": "Kaufland",
       "address": null,
       "new_price": 7.99,
@@ -2406,6 +2300,112 @@
         ]
       ],
       "price_seen_count": 19,
+      "price_signal": "wait"
+    },
+    {
+      "store": "Dar",
+      "address": null,
+      "new_price": 12.01,
+      "new_price_eur": 6.14,
+      "old_price": null,
+      "old_price_eur": null,
+      "discount_pct": null,
+      "valid_from": null,
+      "valid_until": null,
+      "price_per_kg": null,
+      "price_per_kg_eur": null,
+      "source_type": "assortment",
+      "available_stores": [
+        "Dar"
+      ],
+      "store_prices": [
+        {
+          "store": "Dar",
+          "price": 12.01,
+          "price_eur": 6.14,
+          "old_price": null,
+          "old_price_eur": null,
+          "discount_pct": null,
+          "source_type": "assortment"
+        }
+      ],
+      "best_price_store": "Dar",
+      "best_price": 12.01,
+      "comparison_count": 1,
+      "product_id": "dar-ципура-чистена-пр-д-турция-кг-f-риба-дар",
+      "name": "ЦИПУРА ЧИСТЕНА ПР-Д ТУРЦИЯ КГ F РИБА ДАР",
+      "image": "https://tmarketonline.bg/cdn/img/products/47142/riba-cipura-cistena-na-kg-image_60b6117a5f589.jpeg?width=600&height=600&v=1777589943",
+      "category": "protein",
+      "emoji": "🍗",
+      "health_score": 10,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": true,
+      "is_high_protein": true,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "macros": {
+        "kcal": 96,
+        "p": 19,
+        "f": 2,
+        "c": 0
+      },
+      "avg_price": 10.64,
+      "lowest_price": 6.99,
+      "lowest_price_date": "2026-12-12",
+      "price_history": [
+        [
+          "2026-10-29",
+          10.79,
+          12.01,
+          10
+        ],
+        [
+          "2026-11-06",
+          12.01,
+          null,
+          null
+        ],
+        [
+          "2026-11-19",
+          9.59,
+          12.01,
+          20
+        ],
+        [
+          "2026-11-26",
+          12.01,
+          null,
+          null
+        ],
+        [
+          "2026-12-04",
+          9.59,
+          12.01,
+          20
+        ],
+        [
+          "2026-12-09",
+          8.99,
+          12.01,
+          25
+        ],
+        [
+          "2026-12-12",
+          6.99,
+          12.01,
+          42
+        ],
+        [
+          "2026-12-16",
+          12.01,
+          null,
+          null
+        ]
+      ],
+      "price_seen_count": 23,
       "price_signal": "wait"
     },
     {
@@ -12866,8 +12866,8 @@
       "best_price_store": "Dar",
       "best_price": 1.99,
       "comparison_count": 2,
-      "product_id": "fantastico-бутче-пиле-охладено-прясно-насипно-пилко-пр-д-б-я",
-      "name": "БУТЧЕ ПИЛЕ ОХЛАДЕНО /ПРЯСНО/ НАСИПНО ПИЛКО ПР-Д Б-Я",
+      "product_id": "fantastico-бутче-пиле-охладено-прясно-насипно-пилко-пр-д-българия",
+      "name": "БУТЧЕ ПИЛЕ ОХЛАДЕНО /ПРЯСНО/ НАСИПНО ПИЛКО ПР-Д БЪЛГАРИЯ",
       "image": "https://kaufland.media.schwarz/is/image/schwarz/2810800000000_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
       "category": "protein",
       "emoji": "🍗",
@@ -12890,61 +12890,19 @@
         "f": 3.6,
         "c": 0
       },
-      "avg_price": 2.34,
-      "lowest_price": 1.89,
-      "lowest_price_date": "2026-04-20",
+      "avg_price": 1.99,
+      "lowest_price": 1.99,
+      "lowest_price_date": "2026-12-16",
       "price_history": [
         [
-          "2026-10-08",
-          2.59,
-          null,
-          null
-        ],
-        [
-          "2026-10-15",
-          1.99,
-          2.59,
-          23
-        ],
-        [
-          "2026-10-22",
-          2.59,
-          null,
-          null
-        ],
-        [
-          "2026-10-29",
-          1.99,
-          2.59,
-          23
-        ],
-        [
-          "2026-11-05",
-          2.59,
-          null,
-          null
-        ],
-        [
-          "2026-11-26",
-          1.99,
-          2.59,
-          23
-        ],
-        [
-          "2026-12-04",
-          2.59,
-          null,
-          null
-        ],
-        [
-          "2026-12-10",
+          "2026-12-16",
           1.99,
           2.59,
           23
         ]
       ],
-      "price_seen_count": 28,
-      "price_signal": "good"
+      "price_seen_count": 1,
+      "price_signal": "buy"
     },
     {
       "store": "Fantastico",
@@ -39760,125 +39718,6 @@
       "price_signal": "good"
     },
     {
-      "store": "Fantastico",
-      "address": null,
-      "new_price": 0.78,
-      "new_price_eur": 0.4,
-      "old_price": null,
-      "old_price_eur": null,
-      "discount_pct": null,
-      "valid_from": null,
-      "valid_until": null,
-      "price_per_kg": null,
-      "price_per_kg_eur": null,
-      "source_type": "assortment",
-      "available_stores": [
-        "Dar",
-        "Fantastico"
-      ],
-      "store_prices": [
-        {
-          "store": "Dar",
-          "price": 0.78,
-          "price_eur": 0.4,
-          "old_price": null,
-          "old_price_eur": null,
-          "discount_pct": null,
-          "source_type": "assortment"
-        },
-        {
-          "store": "Fantastico",
-          "price": 0.78,
-          "price_eur": 0.4,
-          "old_price": null,
-          "old_price_eur": null,
-          "discount_pct": null,
-          "source_type": "assortment"
-        }
-      ],
-      "best_price_store": "Dar",
-      "best_price": 0.78,
-      "comparison_count": 2,
-      "product_id": "fantastico-моркови-произход-българия-опс",
-      "name": "МОРКОВИ ПРОИЗХОД БЪЛГАРИЯ ОПС",
-      "image": "https://kaufland.media.schwarz/is/image/schwarz/09702481_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
-      "category": "vegetable",
-      "emoji": "🥦",
-      "health_score": 7,
-      "is_food": true,
-      "is_junk": false,
-      "is_healthy": true,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "diet_tags": [
-        "mediterranean"
-      ],
-      "macros": {
-        "kcal": 41,
-        "p": 0.9,
-        "f": 0.2,
-        "c": 10
-      },
-      "avg_price": 0.72,
-      "lowest_price": 0.45,
-      "lowest_price_date": "2026-12-04",
-      "price_history": [
-        [
-          "2026-08-27",
-          0.86,
-          null,
-          null
-        ],
-        [
-          "2026-09-10",
-          0.78,
-          null,
-          null
-        ],
-        [
-          "2026-10-08",
-          0.59,
-          0.78,
-          24
-        ],
-        [
-          "2026-10-15",
-          0.78,
-          null,
-          null
-        ],
-        [
-          "2026-11-05",
-          0.54,
-          0.78,
-          31
-        ],
-        [
-          "2026-11-12",
-          0.78,
-          null,
-          null
-        ],
-        [
-          "2026-12-04",
-          0.45,
-          0.78,
-          42
-        ],
-        [
-          "2026-12-09",
-          0.78,
-          null,
-          null
-        ]
-      ],
-      "price_seen_count": 11,
-      "price_signal": "wait"
-    },
-    {
       "store": "Kaufland",
       "address": null,
       "new_price": 0.79,
@@ -40342,6 +40181,125 @@
       ],
       "price_seen_count": 1,
       "price_signal": "buy"
+    },
+    {
+      "store": "Fantastico",
+      "address": null,
+      "new_price": 0.84,
+      "new_price_eur": 0.43,
+      "old_price": null,
+      "old_price_eur": null,
+      "discount_pct": null,
+      "valid_from": null,
+      "valid_until": null,
+      "price_per_kg": null,
+      "price_per_kg_eur": null,
+      "source_type": "assortment",
+      "available_stores": [
+        "Dar",
+        "Fantastico"
+      ],
+      "store_prices": [
+        {
+          "store": "Dar",
+          "price": 0.84,
+          "price_eur": 0.43,
+          "old_price": null,
+          "old_price_eur": null,
+          "discount_pct": null,
+          "source_type": "assortment"
+        },
+        {
+          "store": "Fantastico",
+          "price": 0.84,
+          "price_eur": 0.43,
+          "old_price": null,
+          "old_price_eur": null,
+          "discount_pct": null,
+          "source_type": "assortment"
+        }
+      ],
+      "best_price_store": "Dar",
+      "best_price": 0.84,
+      "comparison_count": 2,
+      "product_id": "fantastico-моркови-произход-българия-опс",
+      "name": "МОРКОВИ ПРОИЗХОД БЪЛГАРИЯ ОПС",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/09702481_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "vegetable",
+      "emoji": "🥦",
+      "health_score": 7,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": true,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "diet_tags": [
+        "mediterranean"
+      ],
+      "macros": {
+        "kcal": 41,
+        "p": 0.9,
+        "f": 0.2,
+        "c": 10
+      },
+      "avg_price": 0.73,
+      "lowest_price": 0.45,
+      "lowest_price_date": "2026-12-04",
+      "price_history": [
+        [
+          "2026-09-10",
+          0.78,
+          null,
+          null
+        ],
+        [
+          "2026-10-08",
+          0.59,
+          0.78,
+          24
+        ],
+        [
+          "2026-10-15",
+          0.78,
+          null,
+          null
+        ],
+        [
+          "2026-11-05",
+          0.54,
+          0.78,
+          31
+        ],
+        [
+          "2026-11-12",
+          0.78,
+          null,
+          null
+        ],
+        [
+          "2026-12-04",
+          0.45,
+          0.78,
+          42
+        ],
+        [
+          "2026-12-09",
+          0.78,
+          null,
+          null
+        ],
+        [
+          "2026-12-16",
+          0.84,
+          null,
+          null
+        ]
+      ],
+      "price_seen_count": 12,
+      "price_signal": "wait"
     },
     {
       "store": "Kaufland",
@@ -58131,6 +58089,80 @@
       "price_per_kg_eur": null,
       "source_type": "assortment",
       "available_stores": [
+        "Dar",
+        "Fantastico"
+      ],
+      "store_prices": [
+        {
+          "store": "Dar",
+          "price": 2.85,
+          "price_eur": 1.46,
+          "old_price": null,
+          "old_price_eur": null,
+          "discount_pct": null,
+          "source_type": "assortment"
+        },
+        {
+          "store": "Fantastico",
+          "price": 2.85,
+          "price_eur": 1.46,
+          "old_price": null,
+          "old_price_eur": null,
+          "discount_pct": null,
+          "source_type": "assortment"
+        }
+      ],
+      "best_price_store": "Dar",
+      "best_price": 2.85,
+      "comparison_count": 2,
+      "product_id": "fantastico-краставици-произход-гърция-опс",
+      "name": "КРАСТАВИЦИ ПРОИЗХОД ГЪРЦИЯ ОПС",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/2830240000000_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "vegetable",
+      "emoji": "🥦",
+      "health_score": 7,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": true,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "macros": {
+        "kcal": 15,
+        "p": 0.7,
+        "f": 0.1,
+        "c": 3.6
+      },
+      "avg_price": 2.85,
+      "lowest_price": 2.85,
+      "lowest_price_date": "2026-12-16",
+      "price_history": [
+        [
+          "2026-12-16",
+          2.85,
+          null,
+          null
+        ]
+      ],
+      "price_seen_count": 1,
+      "price_signal": "buy"
+    },
+    {
+      "store": "Fantastico",
+      "address": null,
+      "new_price": 2.85,
+      "new_price_eur": 1.46,
+      "old_price": null,
+      "old_price_eur": null,
+      "discount_pct": null,
+      "valid_from": null,
+      "valid_until": null,
+      "price_per_kg": null,
+      "price_per_kg_eur": null,
+      "source_type": "assortment",
+      "available_stores": [
         "Fantastico"
       ],
       "store_prices": [
@@ -58369,6 +58401,76 @@
       ],
       "price_seen_count": 2,
       "price_signal": "buy"
+    },
+    {
+      "store": "Dar",
+      "address": null,
+      "new_price": 2.89,
+      "new_price_eur": 1.48,
+      "old_price": null,
+      "old_price_eur": null,
+      "discount_pct": null,
+      "valid_from": null,
+      "valid_until": null,
+      "price_per_kg": null,
+      "price_per_kg_eur": null,
+      "source_type": "assortment",
+      "available_stores": [
+        "Dar"
+      ],
+      "store_prices": [
+        {
+          "store": "Dar",
+          "price": 2.89,
+          "price_eur": 1.48,
+          "old_price": null,
+          "old_price_eur": null,
+          "discount_pct": null,
+          "source_type": "assortment"
+        }
+      ],
+      "best_price_store": "Dar",
+      "best_price": 2.89,
+      "comparison_count": 1,
+      "product_id": "dar-ябълки-зелени-клас-i-пр-д-италия-кг-дар",
+      "name": "ЯБЪЛКИ ЗЕЛЕНИ КЛАС I ПР-Д ИТАЛИЯ КГ ДАР",
+      "image": "https://tmarketonline.bg/cdn/img/products/50940/abalki-zeleni-italia-br-klas-i-64672321493cf.jpeg?width=600&height=600&v=1777589974",
+      "category": "vegetable",
+      "emoji": "🥦",
+      "health_score": 7,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": true,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": true,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "macros": {
+        "kcal": 52,
+        "p": 0.3,
+        "f": 0.2,
+        "c": 14
+      },
+      "avg_price": 2.61,
+      "lowest_price": 2.33,
+      "lowest_price_date": "2026-04-20",
+      "price_history": [
+        [
+          "2026-04-20",
+          2.33,
+          null,
+          null
+        ],
+        [
+          "2026-12-16",
+          2.89,
+          null,
+          null
+        ]
+      ],
+      "price_seen_count": 2,
+      "price_signal": "wait"
     },
     {
       "store": "T-Market",
@@ -65203,106 +65305,6 @@
     {
       "store": "Fantastico",
       "address": null,
-      "new_price": 4.99,
-      "new_price_eur": 2.55,
-      "old_price": 5.68,
-      "old_price_eur": 2.9,
-      "discount_pct": 12,
-      "valid_from": null,
-      "valid_until": null,
-      "price_per_kg": 12.47,
-      "price_per_kg_eur": 6.38,
-      "source_type": "promo",
-      "available_stores": [
-        "Fantastico"
-      ],
-      "store_prices": [
-        {
-          "store": "Fantastico",
-          "price": 4.99,
-          "price_eur": 2.55,
-          "old_price": 5.68,
-          "old_price_eur": 2.9,
-          "discount_pct": 12,
-          "source_type": "promo"
-        }
-      ],
-      "best_price_store": "Fantastico",
-      "best_price": 4.99,
-      "comparison_count": 1,
-      "product_id": "fantastico-сирене-от-краве-мляко-беленско-400-гр-вакуум-400g",
-      "weight_grams": 400,
-      "weight_raw": "400 гр",
-      "name": "СИРЕНЕ ОТ КРАВЕ МЛЯКО БЕЛЕНСКО 400 ГР ВАКУУМ",
-      "image": "https://tmarketonline.bg/cdn/img/products/48215/kaskaval-ot-krave-mlako-bulgarce-400gr-image_620bb1499db0e.png?width=1920&height=1920&v=1777589952",
-      "category": "dairy",
-      "emoji": "🥛",
-      "health_score": 7,
-      "is_food": true,
-      "is_junk": false,
-      "is_healthy": true,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": true,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "diet_tags": [
-        "keto",
-        "vegetarian"
-      ],
-      "macros": {
-        "kcal": 264,
-        "p": 14,
-        "f": 22,
-        "c": 2
-      },
-      "avg_price": 4.77,
-      "lowest_price": 2.99,
-      "lowest_price_date": "2026-04-14",
-      "price_history": [
-        [
-          "2026-04-14",
-          2.99,
-          5.99,
-          50
-        ],
-        [
-          "2026-04-20",
-          5.99,
-          null,
-          null
-        ],
-        [
-          "2026-07-16",
-          2.99,
-          5.98,
-          50
-        ],
-        [
-          "2026-08-06",
-          5.98,
-          null,
-          null
-        ],
-        [
-          "2026-08-27",
-          5.68,
-          null,
-          null
-        ],
-        [
-          "2026-12-10",
-          4.99,
-          5.68,
-          12
-        ]
-      ],
-      "price_seen_count": 6,
-      "price_signal": "normal"
-    },
-    {
-      "store": "Fantastico",
-      "address": null,
       "new_price": 5.0,
       "new_price_eur": 2.56,
       "old_price": 5.62,
@@ -65760,118 +65762,6 @@
         ]
       ],
       "price_seen_count": 11,
-      "price_signal": "normal"
-    },
-    {
-      "store": "Fantastico",
-      "address": null,
-      "new_price": 5.24,
-      "new_price_eur": 2.68,
-      "old_price": null,
-      "old_price_eur": null,
-      "discount_pct": null,
-      "valid_from": null,
-      "valid_until": null,
-      "price_per_kg": 11.64,
-      "price_per_kg_eur": 5.95,
-      "source_type": "assortment",
-      "available_stores": [
-        "Fantastico"
-      ],
-      "store_prices": [
-        {
-          "store": "Fantastico",
-          "price": 5.24,
-          "price_eur": 2.68,
-          "old_price": null,
-          "old_price_eur": null,
-          "discount_pct": null,
-          "source_type": "assortment"
-        }
-      ],
-      "best_price_store": "Fantastico",
-      "best_price": 5.24,
-      "comparison_count": 1,
-      "product_id": "fantastico-сирене-от-краве-мляко-пършевица-450-гр-кутия-рп-450g",
-      "weight_grams": 450,
-      "weight_raw": "450 гр",
-      "name": "СИРЕНЕ ОТ КРАВЕ МЛЯКО ПЪРШЕВИЦА 450 ГР КУТИЯ РП",
-      "image": "https://kaufland.media.schwarz/is/image/schwarz/4049726005582_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
-      "category": "dairy",
-      "emoji": "🥛",
-      "health_score": 7,
-      "is_food": true,
-      "is_junk": false,
-      "is_healthy": true,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": false,
-      "is_long_lasting": false,
-      "diet_tags": [
-        "keto",
-        "vegetarian"
-      ],
-      "macros": {
-        "kcal": 264,
-        "p": 14,
-        "f": 22,
-        "c": 2
-      },
-      "avg_price": 5.08,
-      "lowest_price": 4.69,
-      "lowest_price_date": "2026-04-25",
-      "price_history": [
-        [
-          "2026-05-07",
-          5.36,
-          null,
-          null
-        ],
-        [
-          "2026-05-21",
-          4.69,
-          5.36,
-          12
-        ],
-        [
-          "2026-06-04",
-          5.36,
-          null,
-          null
-        ],
-        [
-          "2026-06-25",
-          4.69,
-          5.36,
-          12
-        ],
-        [
-          "2026-07-09",
-          5.36,
-          null,
-          null
-        ],
-        [
-          "2026-07-23",
-          4.69,
-          5.36,
-          12
-        ],
-        [
-          "2026-08-06",
-          5.36,
-          null,
-          null
-        ],
-        [
-          "2026-09-03",
-          5.24,
-          null,
-          null
-        ]
-      ],
-      "price_seen_count": 10,
       "price_signal": "normal"
     },
     {
@@ -66883,6 +66773,112 @@
     {
       "store": "Fantastico",
       "address": null,
+      "new_price": 5.68,
+      "new_price_eur": 2.9,
+      "old_price": null,
+      "old_price_eur": null,
+      "discount_pct": null,
+      "valid_from": null,
+      "valid_until": null,
+      "price_per_kg": 14.2,
+      "price_per_kg_eur": 7.26,
+      "source_type": "assortment",
+      "available_stores": [
+        "Fantastico"
+      ],
+      "store_prices": [
+        {
+          "store": "Fantastico",
+          "price": 5.68,
+          "price_eur": 2.9,
+          "old_price": null,
+          "old_price_eur": null,
+          "discount_pct": null,
+          "source_type": "assortment"
+        }
+      ],
+      "best_price_store": "Fantastico",
+      "best_price": 5.68,
+      "comparison_count": 1,
+      "product_id": "fantastico-сирене-от-краве-мляко-беленско-400-гр-вакуум-400g",
+      "weight_grams": 400,
+      "weight_raw": "400 гр",
+      "name": "СИРЕНЕ ОТ КРАВЕ МЛЯКО БЕЛЕНСКО 400 ГР ВАКУУМ",
+      "image": "https://tmarketonline.bg/cdn/img/products/48215/kaskaval-ot-krave-mlako-bulgarce-400gr-image_620bb1499db0e.png?width=1920&height=1920&v=1777589952",
+      "category": "dairy",
+      "emoji": "🥛",
+      "health_score": 7,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": true,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": true,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "diet_tags": [
+        "keto",
+        "vegetarian"
+      ],
+      "macros": {
+        "kcal": 264,
+        "p": 14,
+        "f": 22,
+        "c": 2
+      },
+      "avg_price": 4.9,
+      "lowest_price": 2.99,
+      "lowest_price_date": "2026-04-14",
+      "price_history": [
+        [
+          "2026-04-14",
+          2.99,
+          5.99,
+          50
+        ],
+        [
+          "2026-04-20",
+          5.99,
+          null,
+          null
+        ],
+        [
+          "2026-07-16",
+          2.99,
+          5.98,
+          50
+        ],
+        [
+          "2026-08-06",
+          5.98,
+          null,
+          null
+        ],
+        [
+          "2026-08-27",
+          5.68,
+          null,
+          null
+        ],
+        [
+          "2026-12-10",
+          4.99,
+          5.68,
+          12
+        ],
+        [
+          "2026-12-16",
+          5.68,
+          null,
+          null
+        ]
+      ],
+      "price_seen_count": 7,
+      "price_signal": "wait"
+    },
+    {
+      "store": "Fantastico",
+      "address": null,
       "new_price": 5.69,
       "new_price_eur": 2.91,
       "old_price": 7.15,
@@ -66995,6 +66991,118 @@
       ],
       "price_seen_count": 16,
       "price_signal": "buy"
+    },
+    {
+      "store": "Fantastico",
+      "address": null,
+      "new_price": 5.69,
+      "new_price_eur": 2.91,
+      "old_price": null,
+      "old_price_eur": null,
+      "discount_pct": null,
+      "valid_from": null,
+      "valid_until": null,
+      "price_per_kg": 12.64,
+      "price_per_kg_eur": 6.46,
+      "source_type": "assortment",
+      "available_stores": [
+        "Fantastico"
+      ],
+      "store_prices": [
+        {
+          "store": "Fantastico",
+          "price": 5.69,
+          "price_eur": 2.91,
+          "old_price": null,
+          "old_price_eur": null,
+          "discount_pct": null,
+          "source_type": "assortment"
+        }
+      ],
+      "best_price_store": "Fantastico",
+      "best_price": 5.69,
+      "comparison_count": 1,
+      "product_id": "fantastico-сирене-от-краве-мляко-пършевица-450-гр-кутия-рп-450g",
+      "weight_grams": 450,
+      "weight_raw": "450 гр",
+      "name": "СИРЕНЕ ОТ КРАВЕ МЛЯКО ПЪРШЕВИЦА 450 ГР КУТИЯ РП",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/4049726005582_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "dairy",
+      "emoji": "🥛",
+      "health_score": 7,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": true,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "diet_tags": [
+        "keto",
+        "vegetarian"
+      ],
+      "macros": {
+        "kcal": 264,
+        "p": 14,
+        "f": 22,
+        "c": 2
+      },
+      "avg_price": 5.14,
+      "lowest_price": 4.69,
+      "lowest_price_date": "2026-04-25",
+      "price_history": [
+        [
+          "2026-05-21",
+          4.69,
+          5.36,
+          12
+        ],
+        [
+          "2026-06-04",
+          5.36,
+          null,
+          null
+        ],
+        [
+          "2026-06-25",
+          4.69,
+          5.36,
+          12
+        ],
+        [
+          "2026-07-09",
+          5.36,
+          null,
+          null
+        ],
+        [
+          "2026-07-23",
+          4.69,
+          5.36,
+          12
+        ],
+        [
+          "2026-08-06",
+          5.36,
+          null,
+          null
+        ],
+        [
+          "2026-09-03",
+          5.24,
+          null,
+          null
+        ],
+        [
+          "2026-12-16",
+          5.69,
+          null,
+          null
+        ]
+      ],
+      "price_seen_count": 11,
+      "price_signal": "wait"
     },
     {
       "store": "Fantastico",
@@ -114240,19 +114348,9 @@
       "price_per_kg_eur": 0.69,
       "source_type": "promo",
       "available_stores": [
-        "Dar",
         "Fantastico"
       ],
       "store_prices": [
-        {
-          "store": "Dar",
-          "price": 1.35,
-          "price_eur": 0.69,
-          "old_price": 2.0,
-          "old_price_eur": 1.02,
-          "discount_pct": 32,
-          "source_type": "promo"
-        },
         {
           "store": "Fantastico",
           "price": 1.35,
@@ -114263,9 +114361,9 @@
           "source_type": "promo"
         }
       ],
-      "best_price_store": "Dar",
+      "best_price_store": "Fantastico",
       "best_price": 1.35,
-      "comparison_count": 2,
+      "comparison_count": 1,
       "product_id": "fantastico-мляко-прясно-балкан-3-1-л-1000g",
       "weight_grams": 1000,
       "weight_raw": "1 л",
@@ -127145,109 +127243,6 @@
       "discount_pct": null,
       "valid_from": null,
       "valid_until": null,
-      "price_per_kg": 2.04,
-      "price_per_kg_eur": 1.04,
-      "source_type": "assortment",
-      "available_stores": [
-        "Dar",
-        "Fantastico"
-      ],
-      "store_prices": [
-        {
-          "store": "Dar",
-          "price": 2.04,
-          "price_eur": 1.04,
-          "old_price": null,
-          "old_price_eur": null,
-          "discount_pct": null,
-          "source_type": "assortment"
-        },
-        {
-          "store": "Fantastico",
-          "price": 2.04,
-          "price_eur": 1.04,
-          "old_price": null,
-          "old_price_eur": null,
-          "discount_pct": null,
-          "source_type": "assortment"
-        }
-      ],
-      "best_price_store": "Dar",
-      "best_price": 2.04,
-      "comparison_count": 2,
-      "product_id": "fantastico-олио-слънчогледово-калиакра-първа-преса-1-л-1000g",
-      "weight_grams": 1000,
-      "weight_raw": "1 л",
-      "name": "ОЛИО СЛЪНЧОГЛЕДОВО КАЛИАКРА ПЪРВА ПРЕСА 1 Л",
-      "image": "https://kaufland.media.schwarz/is/image/schwarz/00039341_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
-      "category": "fat",
-      "emoji": "🫒",
-      "health_score": 5,
-      "is_food": true,
-      "is_junk": false,
-      "is_healthy": true,
-      "is_high_protein": false,
-      "is_good_carb": false,
-      "is_good_fat": false,
-      "is_bulk_worthy": true,
-      "is_long_lasting": true,
-      "diet_tags": [
-        "budget"
-      ],
-      "macros": {
-        "kcal": 584,
-        "p": 21,
-        "f": 51,
-        "c": 20
-      },
-      "avg_price": 1.87,
-      "lowest_price": 1.42,
-      "lowest_price_date": "2026-06-18",
-      "price_history": [
-        [
-          "2026-04-20",
-          2.04,
-          null,
-          null
-        ],
-        [
-          "2026-06-18",
-          1.42,
-          2.04,
-          30
-        ],
-        [
-          "2026-06-25",
-          2.04,
-          null,
-          null
-        ],
-        [
-          "2026-12-11",
-          1.79,
-          2.04,
-          12
-        ],
-        [
-          "2026-12-16",
-          2.04,
-          null,
-          null
-        ]
-      ],
-      "price_seen_count": 5,
-      "price_signal": "wait"
-    },
-    {
-      "store": "Fantastico",
-      "address": null,
-      "new_price": 2.04,
-      "new_price_eur": 1.04,
-      "old_price": null,
-      "old_price_eur": null,
-      "discount_pct": null,
-      "valid_from": null,
-      "valid_until": null,
       "price_per_kg": 4.08,
       "price_per_kg_eur": 2.09,
       "source_type": "assortment",
@@ -127693,6 +127688,109 @@
       ],
       "price_seen_count": 3,
       "price_signal": "normal"
+    },
+    {
+      "store": "Fantastico",
+      "address": null,
+      "new_price": 2.06,
+      "new_price_eur": 1.05,
+      "old_price": null,
+      "old_price_eur": null,
+      "discount_pct": null,
+      "valid_from": null,
+      "valid_until": null,
+      "price_per_kg": 2.06,
+      "price_per_kg_eur": 1.05,
+      "source_type": "assortment",
+      "available_stores": [
+        "Dar",
+        "Fantastico"
+      ],
+      "store_prices": [
+        {
+          "store": "Dar",
+          "price": 2.06,
+          "price_eur": 1.05,
+          "old_price": null,
+          "old_price_eur": null,
+          "discount_pct": null,
+          "source_type": "assortment"
+        },
+        {
+          "store": "Fantastico",
+          "price": 2.06,
+          "price_eur": 1.05,
+          "old_price": null,
+          "old_price_eur": null,
+          "discount_pct": null,
+          "source_type": "assortment"
+        }
+      ],
+      "best_price_store": "Dar",
+      "best_price": 2.06,
+      "comparison_count": 2,
+      "product_id": "fantastico-олио-слънчогледово-калиакра-първа-преса-1-л-1000g",
+      "weight_grams": 1000,
+      "weight_raw": "1 л",
+      "name": "ОЛИО СЛЪНЧОГЛЕДОВО КАЛИАКРА ПЪРВА ПРЕСА 1 Л",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/00039341_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+      "category": "fat",
+      "emoji": "🫒",
+      "health_score": 5,
+      "is_food": true,
+      "is_junk": false,
+      "is_healthy": true,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": true,
+      "is_long_lasting": true,
+      "diet_tags": [
+        "budget"
+      ],
+      "macros": {
+        "kcal": 584,
+        "p": 21,
+        "f": 51,
+        "c": 20
+      },
+      "avg_price": 1.87,
+      "lowest_price": 1.42,
+      "lowest_price_date": "2026-06-18",
+      "price_history": [
+        [
+          "2026-04-20",
+          2.04,
+          null,
+          null
+        ],
+        [
+          "2026-06-18",
+          1.42,
+          2.04,
+          30
+        ],
+        [
+          "2026-06-25",
+          2.04,
+          null,
+          null
+        ],
+        [
+          "2026-12-11",
+          1.79,
+          2.04,
+          12
+        ],
+        [
+          "2026-12-16",
+          2.04,
+          null,
+          null
+        ]
+      ],
+      "price_seen_count": 5,
+      "price_signal": "wait"
     },
     {
       "store": "Kaufland",
@@ -134131,19 +134229,9 @@
       "price_per_kg_eur": 3.73,
       "source_type": "promo",
       "available_stores": [
-        "Dar",
         "Fantastico"
       ],
       "store_prices": [
-        {
-          "store": "Dar",
-          "price": 2.92,
-          "price_eur": 1.49,
-          "old_price": 5.84,
-          "old_price_eur": 2.99,
-          "discount_pct": 50,
-          "source_type": "promo"
-        },
         {
           "store": "Fantastico",
           "price": 2.92,
@@ -134154,9 +134242,9 @@
           "source_type": "promo"
         }
       ],
-      "best_price_store": "Dar",
+      "best_price_store": "Fantastico",
       "best_price": 2.92,
-      "comparison_count": 2,
+      "comparison_count": 1,
       "product_id": "fantastico-кашкавал-от-краве-мляко-беленско-400-гр-вакуум-400g",
       "weight_grams": 400,
       "weight_raw": "400 гр",
@@ -143987,19 +144075,9 @@
       "price_per_kg_eur": 8.77,
       "source_type": "promo",
       "available_stores": [
-        "Dar",
         "Fantastico"
       ],
       "store_prices": [
-        {
-          "store": "Dar",
-          "price": 4.29,
-          "price_eur": 2.19,
-          "old_price": 5.78,
-          "old_price_eur": 2.96,
-          "discount_pct": 26,
-          "source_type": "promo"
-        },
         {
           "store": "Fantastico",
           "price": 4.29,
@@ -144010,9 +144088,9 @@
           "source_type": "promo"
         }
       ],
-      "best_price_store": "Dar",
+      "best_price_store": "Fantastico",
       "best_price": 4.29,
-      "comparison_count": 2,
+      "comparison_count": 1,
       "product_id": "fantastico-кафе-dallmayr-prodomo-250-г-мляно-вакуум-21001-250g",
       "weight_grams": 250,
       "weight_raw": "250 г",
@@ -177545,19 +177623,9 @@
       "price_per_kg_eur": 7.66,
       "source_type": "promo",
       "available_stores": [
-        "Dar",
         "Fantastico"
       ],
       "store_prices": [
-        {
-          "store": "Dar",
-          "price": 14.99,
-          "price_eur": 7.66,
-          "old_price": 21.98,
-          "old_price_eur": 11.24,
-          "discount_pct": 32,
-          "source_type": "promo"
-        },
         {
           "store": "Fantastico",
           "price": 14.99,
@@ -177568,9 +177636,9 @@
           "source_type": "promo"
         }
       ],
-      "best_price_store": "Dar",
+      "best_price_store": "Fantastico",
       "best_price": 14.99,
-      "comparison_count": 2,
+      "comparison_count": 1,
       "product_id": "fantastico-кафе-bianchi-nero-fine-aroma-1-кг-зърна-1000g",
       "weight_grams": 1000,
       "weight_raw": "1 кг",

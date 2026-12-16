@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-16T05:46:51.158576Z",
-  "total_products": 63270,
+  "generated_at": "2026-12-16T07:20:12.698740Z",
+  "total_products": 63272,
   "products": [
     {
       "name": "Пушена риба тон",
@@ -9370,11 +9370,19 @@
           "price_eur": 2.55,
           "old_price": 5.68,
           "discount_pct": 12
+        },
+        {
+          "date": "2026-12-16",
+          "store": "Fantastico",
+          "price": 5.68,
+          "price_eur": 2.9,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 2.99,
       "lowest_price_date": "2026-04-14",
-      "avg_price": 4.77
+      "avg_price": 4.9
     },
     {
       "name": "РОЛЦА МИНИ FILOSOPHY БУТЕР СЪС СИРЕНЕ ФЕТА 500 ГР *",
@@ -100634,11 +100642,19 @@
           "price_eur": 3.57,
           "old_price": 12.01,
           "discount_pct": 42
+        },
+        {
+          "date": "2026-12-16",
+          "store": "Dar",
+          "price": 12.01,
+          "price_eur": 6.14,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 6.99,
       "lowest_price_date": "2026-12-12",
-      "avg_price": 10.58
+      "avg_price": 10.64
     },
     {
       "name": "Замразена треска DANEL 97 филе на грамаж",
@@ -169689,7 +169705,7 @@
       "is_good_fat": true,
       "image": "images/foods/apple.svg",
       "product_id": "dar-ябълки-зелени-клас-i-пр-д-италия-кг-дар",
-      "last_seen": "2026-05-28",
+      "last_seen": "2026-12-16",
       "first_seen": "2026-04-20",
       "price_history": [
         {
@@ -169699,11 +169715,19 @@
           "price_eur": 1.19,
           "old_price": null,
           "discount_pct": null
+        },
+        {
+          "date": "2026-12-16",
+          "store": "Dar",
+          "price": 2.89,
+          "price_eur": 1.48,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 2.33,
       "lowest_price_date": "2026-04-20",
-      "avg_price": 2.33
+      "avg_price": 2.61
     },
     {
       "name": "Синьо сирене CHANSON DU FROMAGE 50% 100 г",
@@ -185967,11 +185991,19 @@
           "price_eur": 2.68,
           "old_price": null,
           "discount_pct": null
+        },
+        {
+          "date": "2026-12-16",
+          "store": "Fantastico",
+          "price": 5.69,
+          "price_eur": 2.91,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 4.69,
       "lowest_price_date": "2026-04-25",
-      "avg_price": 5.08
+      "avg_price": 5.14
     },
     {
       "name": "Сирене котидж PHILADELPHIA 200г",
@@ -2208309,11 +2208341,19 @@
           "price_eur": 0.4,
           "old_price": null,
           "discount_pct": null
+        },
+        {
+          "date": "2026-12-16",
+          "store": "Fantastico",
+          "price": 0.84,
+          "price_eur": 0.43,
+          "old_price": null,
+          "discount_pct": null
         }
       ],
       "lowest_price": 0.45,
       "lowest_price_date": "2026-12-04",
-      "avg_price": 0.72
+      "avg_price": 0.73
     },
     {
       "name": "Billa Кисело мляко 3,6% 400 г",
@@ -2618727,6 +2618767,93 @@
       "lowest_price": 9.99,
       "lowest_price_date": "2026-12-16",
       "avg_price": 9.99
+    },
+    {
+      "name": "БУТЧЕ ПИЛЕ ОХЛАДЕНО /ПРЯСНО/ НАСИПНО ПИЛКО ПР-Д БЪЛГАРИЯ",
+      "store": "Fantastico",
+      "emoji": "🍗",
+      "category": "protein",
+      "weight_raw": null,
+      "weight_grams": null,
+      "shelf_life": "малотраен",
+      "is_food": true,
+      "is_healthy": true,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "health_score": 9,
+      "diet_tags": [
+        "high_protein",
+        "keto"
+      ],
+      "macros": {
+        "kcal": 165,
+        "p": 31,
+        "f": 3.6,
+        "c": 0
+      },
+      "is_junk": false,
+      "is_high_protein": true,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "image": "images/foods/chicken.svg",
+      "product_id": "fantastico-бутче-пиле-охладено-прясно-насипно-пилко-пр-д-българия",
+      "last_seen": "2026-12-16",
+      "first_seen": "2026-12-16",
+      "price_history": [
+        {
+          "date": "2026-12-16",
+          "store": "Fantastico",
+          "price": 1.99,
+          "price_eur": 1.02,
+          "old_price": 2.59,
+          "discount_pct": 23
+        }
+      ],
+      "lowest_price": 1.99,
+      "lowest_price_date": "2026-12-16",
+      "avg_price": 1.99
+    },
+    {
+      "name": "КРАСТАВИЦИ ПРОИЗХОД ГЪРЦИЯ ОПС",
+      "store": "Fantastico",
+      "emoji": "🥦",
+      "category": "vegetable",
+      "weight_raw": null,
+      "weight_grams": null,
+      "shelf_life": "малотраен",
+      "is_food": true,
+      "is_healthy": true,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "health_score": 7,
+      "diet_tags": [],
+      "macros": {
+        "kcal": 15,
+        "p": 0.7,
+        "f": 0.1,
+        "c": 3.6
+      },
+      "is_junk": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "image": "images/foods/apple.svg",
+      "product_id": "fantastico-краставици-произход-гърция-опс",
+      "last_seen": "2026-12-16",
+      "first_seen": "2026-12-16",
+      "price_history": [
+        {
+          "date": "2026-12-16",
+          "store": "Fantastico",
+          "price": 2.85,
+          "price_eur": 1.46,
+          "old_price": null,
+          "discount_pct": null
+        }
+      ],
+      "lowest_price": 2.85,
+      "lowest_price_date": "2026-12-16",
+      "avg_price": 2.85
     }
   ]
 }
