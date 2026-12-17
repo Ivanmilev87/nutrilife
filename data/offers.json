@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T10:40:34.100950Z",
+  "generated_at": "2026-12-17T14:53:40.663645Z",
   "store_last_scraped": {
     "Billa": "2026-12-17",
     "Dar": "2026-12-17",
@@ -9,9 +9,9 @@
     "T-Market": "2026-12-16"
   },
   "unavailable_stores": [],
-  "content_hash": "189a8f2792e7e8ec6e290ea428daf4ad",
-  "total_offers": 4325,
-  "promo_offers": 1698,
+  "content_hash": "425aec9a23f453f977661962b01b6d18",
+  "total_offers": 4333,
+  "promo_offers": 1706,
   "assortment_offers": 2627,
   "stores": [
     "Billa",
@@ -28868,11 +28868,11 @@
       "best_price_store": "Kaufland",
       "best_price": 4.99,
       "comparison_count": 1,
-      "product_id": "kaufland-bubbles-rosello-пенливо-вино-праскова",
-      "name": "Bubbles Rosello Пенливо вино праскова",
+      "product_id": "kaufland-bubbles-rosello-пенлива-напитка-праскова",
+      "name": "Bubbles Rosello Пенлива напитка праскова",
       "image": "https://kaufland.media.schwarz/is/image/schwarz/00030124_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
-      "category": "vegetable",
-      "emoji": "🥦",
+      "category": "bread",
+      "emoji": "🍞",
       "health_score": 8,
       "is_food": true,
       "is_junk": false,
@@ -51546,11 +51546,11 @@
       "best_price_store": "Kaufland",
       "best_price": 4.99,
       "comparison_count": 1,
-      "product_id": "kaufland-bubbles-frutello-пенливо-вино-зелена-ябълка-бъз",
-      "name": "Bubbles Frutello Пенливо вино зелена ябълка&бъз",
+      "product_id": "kaufland-bubbles-frutello-пенлива-напитка-зелена-ябълка-бъз",
+      "name": "Bubbles Frutello Пенлива напитка зелена ябълка&бъз",
       "image": "https://kaufland.media.schwarz/is/image/schwarz/00030120_p?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
-      "category": "vegetable",
-      "emoji": "🥦",
+      "category": "bread",
+      "emoji": "🍞",
       "health_score": 7,
       "is_food": true,
       "is_junk": false,
@@ -177926,6 +177926,63 @@
       "best_price_store": "Kaufland",
       "best_price": 1.19,
       "comparison_count": 1,
+      "product_id": "kaufland-luminarc-десертна-чиния-diwali",
+      "name": "Luminarc Десертна чиния Diwali",
+      "image": "https://media.kaufland.com/images/PPIM/KMO/BG300_20817686_P.jpg",
+      "category": "other",
+      "emoji": "🛒",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "avg_price": 1.19,
+      "lowest_price": 1.19,
+      "lowest_price_date": "2026-12-17",
+      "price_history": [
+        [
+          "2026-12-17",
+          1.19,
+          2.45,
+          51
+        ]
+      ],
+      "price_seen_count": 1,
+      "price_signal": "buy"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 1.19,
+      "new_price_eur": 0.61,
+      "old_price": 2.45,
+      "old_price_eur": 1.25,
+      "discount_pct": 51,
+      "valid_from": "2026-11-23",
+      "valid_until": "2026-12-20",
+      "price_per_kg": null,
+      "price_per_kg_eur": null,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 1.19,
+          "price_eur": 0.61,
+          "old_price": 2.45,
+          "old_price_eur": 1.25,
+          "discount_pct": 51,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 1.19,
+      "comparison_count": 1,
       "product_id": "kaufland-luminarc-десертна-чиния-купа-diwali",
       "name": "Luminarc Десертна чиния / Купа Diwali",
       "image": "https://kaufland.media.schwarz/is/image/schwarz/00110771_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
@@ -181646,6 +181703,120 @@
         ]
       ],
       "price_seen_count": 6,
+      "price_signal": "buy"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 1.35,
+      "new_price_eur": 0.69,
+      "old_price": 2.76,
+      "old_price_eur": 1.41,
+      "discount_pct": 51,
+      "valid_from": "2026-11-23",
+      "valid_until": "2026-12-20",
+      "price_per_kg": null,
+      "price_per_kg_eur": null,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 1.35,
+          "price_eur": 0.69,
+          "old_price": 2.76,
+          "old_price_eur": 1.41,
+          "discount_pct": 51,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 1.35,
+      "comparison_count": 1,
+      "product_id": "kaufland-luminarc-дълбока-чиния-diwali",
+      "name": "Luminarc Дълбока чиния Diwali",
+      "image": "https://media.kaufland.com/images/PPIM/KMO/BG300_20817685_P.jpg",
+      "category": "other",
+      "emoji": "🛒",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "avg_price": 1.35,
+      "lowest_price": 1.35,
+      "lowest_price_date": "2026-12-17",
+      "price_history": [
+        [
+          "2026-12-17",
+          1.35,
+          2.76,
+          51
+        ]
+      ],
+      "price_seen_count": 1,
+      "price_signal": "buy"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 1.35,
+      "new_price_eur": 0.69,
+      "old_price": 2.76,
+      "old_price_eur": 1.41,
+      "discount_pct": 51,
+      "valid_from": "2026-11-23",
+      "valid_until": "2026-12-20",
+      "price_per_kg": null,
+      "price_per_kg_eur": null,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 1.35,
+          "price_eur": 0.69,
+          "old_price": 2.76,
+          "old_price_eur": 1.41,
+          "discount_pct": 51,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 1.35,
+      "comparison_count": 1,
+      "product_id": "kaufland-luminarc-основна-чиния-diwali",
+      "name": "Luminarc Основна чиния Diwali",
+      "image": "https://media.kaufland.com/images/PPIM/KMO/BG300_20817684_P.jpg",
+      "category": "other",
+      "emoji": "🛒",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "avg_price": 1.35,
+      "lowest_price": 1.35,
+      "lowest_price_date": "2026-12-17",
+      "price_history": [
+        [
+          "2026-12-17",
+          1.35,
+          2.76,
+          51
+        ]
+      ],
+      "price_seen_count": 1,
       "price_signal": "buy"
     },
     {
@@ -245105,6 +245276,63 @@
       "address": null,
       "new_price": 4.49,
       "new_price_eur": 2.3,
+      "old_price": 7.66,
+      "old_price_eur": 3.92,
+      "discount_pct": 41,
+      "valid_from": "2026-11-23",
+      "valid_until": "2026-12-20",
+      "price_per_kg": null,
+      "price_per_kg_eur": null,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 4.49,
+          "price_eur": 2.3,
+          "old_price": 7.66,
+          "old_price_eur": 3.92,
+          "discount_pct": 41,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 4.49,
+      "comparison_count": 1,
+      "product_id": "kaufland-lyre-червено-вино-мерло",
+      "name": "Lyre Червено вино Мерло",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/20602709_p?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "drinks",
+      "emoji": "🍺",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "avg_price": 4.49,
+      "lowest_price": 4.49,
+      "lowest_price_date": "2026-12-17",
+      "price_history": [
+        [
+          "2026-12-17",
+          4.49,
+          7.66,
+          41
+        ]
+      ],
+      "price_seen_count": 1,
+      "price_signal": "buy"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 4.49,
+      "new_price_eur": 2.3,
       "old_price": 6.39,
       "old_price_eur": 3.27,
       "discount_pct": 30,
@@ -245900,6 +246128,63 @@
       "price_history": [
         [
           "2026-12-14",
+          4.59,
+          9.19,
+          50
+        ]
+      ],
+      "price_seen_count": 1,
+      "price_signal": "buy"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 4.59,
+      "new_price_eur": 2.35,
+      "old_price": 9.19,
+      "old_price_eur": 4.7,
+      "discount_pct": 50,
+      "valid_from": "2026-11-23",
+      "valid_until": "2026-12-20",
+      "price_per_kg": null,
+      "price_per_kg_eur": null,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 4.59,
+          "price_eur": 2.35,
+          "old_price": 9.19,
+          "old_price_eur": 4.7,
+          "discount_pct": 50,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 4.59,
+      "comparison_count": 1,
+      "product_id": "kaufland-maxell-батерии-aaa",
+      "name": "MAXELL Батерии AAA",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/20744151?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "household",
+      "emoji": "🧹",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": true,
+      "is_long_lasting": true,
+      "avg_price": 4.59,
+      "lowest_price": 4.59,
+      "lowest_price_date": "2026-12-17",
+      "price_history": [
+        [
+          "2026-12-17",
           4.59,
           9.19,
           50
@@ -283821,6 +284106,120 @@
       "price_signal": "buy"
     },
     {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 8.59,
+      "new_price_eur": 4.39,
+      "old_price": 10.89,
+      "old_price_eur": 5.57,
+      "discount_pct": 21,
+      "valid_from": "2026-11-23",
+      "valid_until": "2026-12-20",
+      "price_per_kg": null,
+      "price_per_kg_eur": null,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 8.59,
+          "price_eur": 4.39,
+          "old_price": 10.89,
+          "old_price_eur": 5.57,
+          "discount_pct": 21,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 8.59,
+      "comparison_count": 1,
+      "product_id": "kaufland-terra-tangra-червено-вино-малбек-каберне-совиньон",
+      "name": "Terra Tangra Червено вино Малбек&Каберне совиньон",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/3800214933074_BG_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "drinks",
+      "emoji": "🍺",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "avg_price": 8.59,
+      "lowest_price": 8.59,
+      "lowest_price_date": "2026-12-17",
+      "price_history": [
+        [
+          "2026-12-17",
+          8.59,
+          10.89,
+          21
+        ]
+      ],
+      "price_seen_count": 1,
+      "price_signal": "buy"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 8.59,
+      "new_price_eur": 4.39,
+      "old_price": 10.89,
+      "old_price_eur": 5.57,
+      "discount_pct": 21,
+      "valid_from": "2026-11-23",
+      "valid_until": "2026-12-20",
+      "price_per_kg": null,
+      "price_per_kg_eur": null,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 8.59,
+          "price_eur": 4.39,
+          "old_price": 10.89,
+          "old_price_eur": 5.57,
+          "discount_pct": 21,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 8.59,
+      "comparison_count": 1,
+      "product_id": "kaufland-теrrа-tangra-бяло-вино-тамянка",
+      "name": "Теrrа Tangra Бяло вино Тамянка",
+      "image": "https://media.kaufland.com/images/PPIM/KMO/BG300_20894960_P.jpg",
+      "category": "drinks",
+      "emoji": "🍺",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "avg_price": 8.59,
+      "lowest_price": 8.59,
+      "lowest_price_date": "2026-12-17",
+      "price_history": [
+        [
+          "2026-12-17",
+          8.59,
+          10.89,
+          21
+        ]
+      ],
+      "price_seen_count": 1,
+      "price_signal": "buy"
+    },
+    {
       "store": "Fantastico",
       "address": null,
       "new_price": 8.59,
@@ -285559,6 +285958,63 @@
       "price_history": [
         [
           "2026-12-14",
+          8.99,
+          17.99,
+          50
+        ]
+      ],
+      "price_seen_count": 1,
+      "price_signal": "buy"
+    },
+    {
+      "store": "Kaufland",
+      "address": null,
+      "new_price": 8.99,
+      "new_price_eur": 4.6,
+      "old_price": 17.99,
+      "old_price_eur": 9.2,
+      "discount_pct": 50,
+      "valid_from": "2026-11-23",
+      "valid_until": "2026-12-20",
+      "price_per_kg": null,
+      "price_per_kg_eur": null,
+      "source_type": "promo",
+      "available_stores": [
+        "Kaufland"
+      ],
+      "store_prices": [
+        {
+          "store": "Kaufland",
+          "price": 8.99,
+          "price_eur": 4.6,
+          "old_price": 17.99,
+          "old_price_eur": 9.2,
+          "discount_pct": 50,
+          "source_type": "promo"
+        }
+      ],
+      "best_price_store": "Kaufland",
+      "best_price": 8.99,
+      "comparison_count": 1,
+      "product_id": "kaufland-brio-уок-тиган-red-hot-ø24-см",
+      "name": "BRIO Уок тиган Red Hot Ø24 см",
+      "image": "https://kaufland.media.schwarz/is/image/schwarz/20912351_P?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "category": "other",
+      "emoji": "🛒",
+      "is_food": false,
+      "is_junk": false,
+      "is_healthy": false,
+      "is_high_protein": false,
+      "is_good_carb": false,
+      "is_good_fat": false,
+      "is_bulk_worthy": false,
+      "is_long_lasting": false,
+      "avg_price": 8.99,
+      "lowest_price": 8.99,
+      "lowest_price_date": "2026-12-17",
+      "price_history": [
+        [
+          "2026-12-17",
           8.99,
           17.99,
           50
