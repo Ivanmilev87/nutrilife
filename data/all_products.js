@@ -1,5 +1,5 @@
 const ALL_PRODUCTS_DATA = {
-  "generated_at": "2026-12-17T19:36:48.632682Z",
+  "generated_at": "2026-12-17T21:00:50.507480Z",
   "total_products": 63313,
   "products": [
     {
@@ -647002,7 +647002,7 @@ const ALL_PRODUCTS_DATA = {
       "is_high_protein": false,
       "is_good_carb": false,
       "is_good_fat": true,
-      "image": "https://kaufland.media.schwarz/is/image/schwarz/09902123G_P-1?JGstbGVnYWN5LW9uc2l0ZS0zJA==",
+      "image": "/etc.clientlibs/kaufland/clientlibs/clientlib-klsite/resources/frontend/assets/img/fallback-2afd874ba0.png",
       "product_id": "kaufland-орхидея-фаленопсис-ø12-см",
       "last_seen": "2026-12-17",
       "first_seen": "2026-05-07",
